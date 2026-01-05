@@ -1,0 +1,8 @@
+*.log
+*.db
+*.pdf
+*.xlsx
+*.csv
+data/*_raw.json
+data/austria_gemeinden.geojson
+__pycache__/

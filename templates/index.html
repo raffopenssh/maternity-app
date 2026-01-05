@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geburtshilfe-Erreichbarkeit in Österreich</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f5f5;
+        }
+        .container {
+            display: flex;
+            height: 100vh;
+        }
+        .sidebar {
+            width: 380px;
+            background: white;
+            box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+            overflow-y: auto;
+            z-index: 1000;
+        }
+        .sidebar h1 {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            color: white;
+            padding: 20px;
+            font-size: 1.3em;
+            line-height: 1.3;
+        }
+        .sidebar h1 small {
+            display: block;
+            font-weight: normal;
+            font-size: 0.7em;
+            opacity: 0.9;
+            margin-top: 5px;
+        }
+        .stats-panel {
+            padding: 15px;
+            background: #f8f9fa;
+            border-bottom: 1px solid #e9ecef;
+        }
+        .stats-panel h3 {
+            color: #495057;
+            font-size: 0.9em;
+            margin-bottom: 10px;
+        }
+        .stat-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 5px 0;
+            font-size: 0.85em;
+        }
+        .stat-label {
+            color: #6c757d;
+        }
+        .stat-value {
+            font-weight: 600;
+            color: #212529;
+        }
+        .stat-value.warning {
+            color: #e67e22;
+        }
+        .stat-value.danger {
+            color: #e74c3c;
+        }
+        .wards-panel {
+            padding: 15px;
+        }
+        .wards-panel h3 {
+            color: #495057;
+            font-size: 0.9em;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .reset-btn {
+            background: #6c757d;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.8em;
+        }
+        .reset-btn:hover {
+            background: #5a6268;
+        }
+        .bundesland {
+            margin-bottom: 10px;
+        }
+        .bundesland-header {
+            background: #e9ecef;
+            padding: 8px 10px;
+            font-weight: 600;
+            font-size: 0.85em;
+            color: #495057;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .bundesland-header:hover {
+            background: #dee2e6;
+        }
+        .bundesland-count {
+            background: #6c757d;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 0.75em;
+        }
+        .ward-list {
+            display: none;
+        }
+        .ward-list.expanded {
+            display: block;
+        }
+        .ward-item {
+            display: flex;
+            align-items: center;
+            padding: 8px 10px;
+            border-bottom: 1px solid #f1f1f1;
+            font-size: 0.8em;
+        }
+        .ward-item:hover {
+            background: #f8f9fa;
+        }
+        .ward-checkbox {
+            margin-right: 10px;
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+        }
+        .ward-name {
+            flex: 1;
+        }
+        .ward-beds {
+            color: #6c757d;
+            font-size: 0.9em;
+        }
+        .ward-item.closed {
+            background: #fee;
+            text-decoration: line-through;
+            color: #999;
+        }
+        #map {
+            flex: 1;
+            height: 100%;
+        }
+        .legend {
+            background: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            line-height: 1.8;
+        }
+        .legend h4 {
+            margin-bottom: 8px;
+            font-size: 0.9em;
+            color: #333;
+        }
+        .legend-item {
+            display: flex;
+            align-items: center;
+            font-size: 0.8em;
+        }
+        .legend-color {
+            width: 20px;
+            height: 15px;
+            margin-right: 8px;
+            border: 1px solid #ccc;
+        }
+        .closure-stats {
+            padding: 15px;
+            background: #fff3cd;
+            border-top: 1px solid #ffc107;
+        }
+        .closure-stats h3 {
+            color: #856404;
+            font-size: 0.9em;
+            margin-bottom: 10px;
+        }
+        .closure-stat-item {
+            font-size: 0.8em;
+            padding: 3px 0;
+            color: #856404;
+        }
+        .info-panel {
+            padding: 10px 15px;
+            background: #e7f3ff;
+            border-bottom: 1px solid #b8daff;
+            font-size: 0.8em;
+            color: #004085;
+        }
+        .hospital-popup {
+            min-width: 200px;
+        }
+        .hospital-popup h4 {
+            color: #e74c3c;
+            margin-bottom: 5px;
+        }
+        .hospital-popup .address {
+            color: #666;
+            font-size: 0.9em;
+        }
+        .hospital-popup .beds {
+            margin-top: 5px;
+            font-weight: bold;
+        }
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+            .sidebar {
+                width: 100%;
+                height: 40vh;
+            }
+            #map {
+                height: 60vh;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <h1>
+                Geburtshilfe-Erreichbarkeit
+                <small>Fahrzeiten zu Entbindungsstationen in Österreich</small>
+            </h1>
+            
+            <div class="info-panel">
+                <strong>Anleitung:</strong> Deaktivieren Sie Entbindungsstationen, um zu sehen, wie sich die Erreichbarkeit verändert.
+            </div>
+            
+            <div class="stats-panel">
+                <h3>📊 Aktuelle Statistik</h3>
+                <div class="stat-row">
+                    <span class="stat-label">Aktive Stationen:</span>
+                    <span class="stat-value" id="stat-active">-</span>
+                </div>
+                <div class="stat-row">
+                    <span class="stat-label">Ø Fahrzeit:</span>
+                    <span class="stat-value" id="stat-avg">-</span>
+                </div>
+                <div class="stat-row">
+                    <span class="stat-label">Ø Fahrzeit (bev.-gewichtet):</span>
+                    <span class="stat-value" id="stat-pop-avg">-</span>
+                </div>
+                <div class="stat-row">
+                    <span class="stat-label">Max. Fahrzeit:</span>
+                    <span class="stat-value" id="stat-max">-</span>
+                </div>
+                <div class="stat-row">
+                    <span class="stat-label">Gemeinden >30 Min:</span>
+                    <span class="stat-value warning" id="stat-above30">-</span>
+                </div>
+                <div class="stat-row">
+                    <span class="stat-label">Gemeinden >45 Min:</span>
+                    <span class="stat-value danger" id="stat-above45">-</span>
+                </div>
+                <div class="stat-row">
+                    <span class="stat-label">Bevölkerung >45 Min:</span>
+                    <span class="stat-value danger" id="stat-pop45">-</span>
+                </div>
+            </div>
+            
+            <div class="wards-panel">
+                <h3>
+                    🏥 Entbindungsstationen
+                    <button class="reset-btn" onclick="resetWards()">Alle aktivieren</button>
+                </h3>
+                <div id="wards-list"></div>
+            </div>
+            
+            <div class="closure-stats" id="closure-stats" style="display:none">
+                <h3>📈 Schließungs-Simulationen</h3>
+                <div id="closure-stats-list"></div>
+            </div>
+        </div>
+        
+        <div id="map"></div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+        // Data
+        let wards = [];
+        let municipalities = [];
+        let geojson = null;
+        let geojsonLayer = null;
+        let wardMarkers = [];
+        let closedWards = new Set();
+        
+        // Initialize map
+        const map = L.map('map').setView([47.5, 13.5], 7);
+        
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '© OpenStreetMap contributors'
+        }).addTo(map);
+        
+        // Color scale for travel times
+        function getColor(minutes) {
+            if (minutes <= 15) return '#1a9641';
+            if (minutes <= 20) return '#7fbc41';
+            if (minutes <= 25) return '#c4e687';
+            if (minutes <= 30) return '#ffffbf';
+            if (minutes <= 40) return '#fec980';
+            if (minutes <= 50) return '#f46d43';
+            return '#d73027';
+        }
+        
+        // Style function for municipalities
+        function styleFeature(feature) {
+            const gkz = feature.properties.iso;
+            const muni = municipalities.find(m => m.gkz === gkz);
+            const time = muni ? muni.time_min : 30;
+            
+            return {
+                fillColor: getColor(time),
+                weight: 0.5,
+                opacity: 1,
+                color: '#666',
+                fillOpacity: 0.7
+            };
+        }
+        
+        // Popup for municipalities
+        function onEachFeature(feature, layer) {
+            const gkz = feature.properties.iso;
+            const muni = municipalities.find(m => m.gkz === gkz);
+            
+            if (muni) {
+                const nearestWard = wards.find(w => w.id === muni.nearest_ward);
+                layer.bindPopup(`
+                    <strong>${muni.name}</strong><br>
+                    Bevölkerung: ${muni.population.toLocaleString('de-DE')}<br>
+                    <br>
+                    <strong>Fahrzeit: ${muni.time_min} Min</strong><br>
+                    Entfernung: ${muni.distance_km} km<br>
+                    Nächste Station: ${nearestWard ? nearestWard.name : '-'}
+                `);
+            }
+        }
+        
+        // Create legend
+        const legend = L.control({position: 'bottomright'});
+        legend.onAdd = function(map) {
+            const div = L.DomUtil.create('div', 'legend');
+            const grades = [0, 15, 20, 25, 30, 40, 50];
+            const labels = ['≤15', '15-20', '20-25', '25-30', '30-40', '40-50', '>50'];
+            
+            div.innerHTML = '<h4>Fahrzeit (Min)</h4>';
+            
+            for (let i = 0; i < grades.length; i++) {
+                div.innerHTML += `
+                    <div class="legend-item">
+                        <div class="legend-color" style="background:${getColor(grades[i] + 1)}"></div>
+                        ${labels[i]}
+                    </div>
+                `;
+            }
+            
+            return div;
+        };
+        legend.addTo(map);
+        
+        // Group wards by Bundesland
+        function groupByBundesland(wards) {
+            const groups = {
+                'Wien': [],
+                'Niederösterreich': [],
+                'Burgenland': [],
+                'Steiermark': [],
+                'Kärnten': [],
+                'Oberösterreich': [],
+                'Salzburg': [],
+                'Tirol': [],
+                'Vorarlberg': []
+            };
+            
+            for (const ward of wards) {
+                const plz = ward.plz;
+                let bl = 'Wien';
+                
+                if (plz.startsWith('1')) bl = 'Wien';
+                else if (plz.startsWith('2') || plz.startsWith('3')) bl = 'Niederösterreich';
+                else if (plz.startsWith('7')) bl = 'Burgenland';
+                else if (plz.startsWith('8')) bl = 'Steiermark';
+                else if (plz.startsWith('9')) {
+                    if (parseInt(plz) >= 9800) bl = 'Kärnten';
+                    else if (parseInt(plz) >= 9500) bl = 'Kärnten';
+                    else if (parseInt(plz) >= 9400) bl = 'Kärnten';
+                    else if (parseInt(plz) >= 9300) bl = 'Kärnten';
+                    else if (parseInt(plz) >= 9020) bl = 'Kärnten';
+                    else bl = 'Tirol';  // 9900 Lienz
+                }
+                else if (plz.startsWith('4')) bl = 'Oberösterreich';
+                else if (plz.startsWith('5')) bl = 'Salzburg';
+                else if (plz.startsWith('6')) bl = 'Tirol';
+                
+                // Special cases
+                if (ward.city && ward.city.includes('Klagenfurt')) bl = 'Kärnten';
+                if (ward.city && ward.city.includes('Villach')) bl = 'Kärnten';
+                if (ward.city && ward.city.includes('Wolfsberg')) bl = 'Kärnten';
+                if (ward.city && ward.city.includes('Spittal')) bl = 'Kärnten';
+                if (ward.city && ward.city.includes('Veit')) bl = 'Kärnten';
+                if (ward.city && ward.city.includes('Lienz')) bl = 'Tirol';
+                if (plz.startsWith('69') || plz.startsWith('68') || plz.startsWith('67')) bl = 'Vorarlberg';
+                
+                groups[bl].push(ward);
+            }
+            
+            return groups;
+        }
+        
+        // Render wards list
+        function renderWardsList() {
+            const groups = groupByBundesland(wards);
+            const container = document.getElementById('wards-list');
+            container.innerHTML = '';
+            
+            for (const [bl, blWards] of Object.entries(groups)) {
+                if (blWards.length === 0) continue;
+                
+                const activeCount = blWards.filter(w => !closedWards.has(w.id)).length;
+                
+                const div = document.createElement('div');
+                div.className = 'bundesland';
+                div.innerHTML = `
+                    <div class="bundesland-header" onclick="toggleBundesland(this)">
+                        ${bl}
+                        <span class="bundesland-count">${activeCount}/${blWards.length}</span>
+                    </div>
+                    <div class="ward-list">
+                        ${blWards.map(w => `
+                            <div class="ward-item ${closedWards.has(w.id) ? 'closed' : ''}">
+                                <input type="checkbox" class="ward-checkbox" 
+                                    ${closedWards.has(w.id) ? '' : 'checked'}
+                                    onchange="toggleWard('${w.id}')">
+                                <span class="ward-name">${w.name}</span>
+                                <span class="ward-beds">${w.beds} Betten</span>
+                            </div>
+                        `).join('')}
+                    </div>
+                `;
+                container.appendChild(div);
+            }
+        }
+        
+        function toggleBundesland(header) {
+            const list = header.nextElementSibling;
+            list.classList.toggle('expanded');
+        }
+        
+        function toggleWard(wardId) {
+            if (closedWards.has(wardId)) {
+                closedWards.delete(wardId);
+            } else {
+                closedWards.add(wardId);
+            }
+            updateMap();
+        }
+        
+        function resetWards() {
+            closedWards.clear();
+            updateMap();
+        }
+        
+        // Update map with new calculations
+        async function updateMap() {
+            const response = await fetch('/api/calculate', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({closed_wards: Array.from(closedWards)})
+            });
+            
+            const data = await response.json();
+            municipalities = data.municipalities;
+            
+            // Update stats
+            document.getElementById('stat-active').textContent = 
+                `${data.stats.active_wards} / ${data.stats.total_wards}`;
+            document.getElementById('stat-avg').textContent = `${data.stats.avg_time} Min`;
+            document.getElementById('stat-pop-avg').textContent = `${data.stats.pop_weighted_avg} Min`;
+            document.getElementById('stat-max').textContent = `${data.stats.max_time} Min`;
+            document.getElementById('stat-above30').textContent = data.stats.above_30_min;
+            document.getElementById('stat-above45').textContent = data.stats.above_45_min;
+            document.getElementById('stat-pop45').textContent = 
+                data.stats.pop_above_45_min.toLocaleString('de-DE');
+            
+            // Update GeoJSON layer
+            if (geojsonLayer) {
+                geojsonLayer.setStyle(styleFeature);
+            }
+            
+            // Update ward markers
+            updateWardMarkers();
+            
+            // Update wards list
+            renderWardsList();
+            
+            // Load closure stats
+            loadClosureStats();
+        }
+        
+        // Update ward markers on map
+        function updateWardMarkers() {
+            // Remove existing markers
+            wardMarkers.forEach(m => map.removeLayer(m));
+            wardMarkers = [];
+            
+            // Add markers for active wards
+            for (const ward of wards) {
+                if (!ward.lat || !ward.lon) continue;
+                
+                const isActive = !closedWards.has(ward.id);
+                const icon = L.divIcon({
+                    className: 'ward-marker',
+                    html: `<div style="
+                        background: ${isActive ? '#e74c3c' : '#999'};
+                        width: 12px;
+                        height: 12px;
+                        border-radius: 50%;
+                        border: 2px solid white;
+                        box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+                    "></div>`,
+                    iconSize: [16, 16],
+                    iconAnchor: [8, 8]
+                });
+                
+                const marker = L.marker([ward.lat, ward.lon], {icon})
+                    .bindPopup(`
+                        <div class="hospital-popup">
+                            <h4>${ward.name}</h4>
+                            <div class="address">${ward.street}<br>${ward.plz} ${ward.city}</div>
+                            <div class="beds">${ward.beds} Betten</div>
+                            <div style="margin-top:10px">
+                                <strong>Status: ${isActive ? '✅ Aktiv' : '❌ Geschlossen'}</strong>
+                            </div>
+                        </div>
+                    `);
+                
+                marker.addTo(map);
+                wardMarkers.push(marker);
+            }
+        }
+        
+        // Load closure statistics
+        async function loadClosureStats() {
+            const response = await fetch('/api/closure_stats');
+            const stats = await response.json();
+            
+            const container = document.getElementById('closure-stats');
+            const list = document.getElementById('closure-stats-list');
+            
+            if (stats.length > 0) {
+                container.style.display = 'block';
+                list.innerHTML = stats.slice(0, 5).map(s => `
+                    <div class="closure-stat-item">
+                        ${s.ward_name}: ${s.attempts}x simuliert
+                    </div>
+                `).join('');
+            }
+        }
+        
+        // Initialize
+        async function init() {
+            // Load wards
+            const wardsResp = await fetch('/api/wards');
+            wards = await wardsResp.json();
+            
+            // Load GeoJSON
+            const geoResp = await fetch('/api/geojson');
+            geojson = await geoResp.json();
+            
+            // Create GeoJSON layer
+            geojsonLayer = L.geoJSON(geojson, {
+                style: styleFeature,
+                onEachFeature: onEachFeature
+            }).addTo(map);
+            
+            // Initial calculation
+            await updateMap();
+        }
+        
+        init();
+    </script>
+</body>
+</html>

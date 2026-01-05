@@ -1,0 +1,15 @@
+[Unit]
+Description=Austrian Maternity Ward Accessibility Map
+After=network.target
+
+[Service]
+Type=simple
+User=exedev
+WorkingDirectory=/home/exedev/maternity-app
+ExecStart=/usr/bin/python3 /home/exedev/maternity-app/app.py
+Restart=always
+RestartSec=5
+Environment=FLASK_ENV=production
+
+[Install]
+WantedBy=multi-user.target
