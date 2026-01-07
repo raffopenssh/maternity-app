@@ -33,16 +33,24 @@ def haversine(lat1, lon1, lat2, lon2):
     c = 2 * math.asin(math.sqrt(a))
     return R * c
 
-def estimate_travel_time(dist_km):
-    """Estimate travel time in minutes from distance"""
-    # Average speed varies by distance (longer distances = more highway)
-    if dist_km < 10:
-        speed = 30  # Urban/local roads
-    elif dist_km < 30:
-        speed = 45  # Mix of roads
-    else:
-        speed = 60  # More highway
-    return (dist_km / speed) * 60
+# Calibration from OSRM sampling of 100 Austrian municipalities
+# Roads are ~1.56x longer than straight-line, average speed ~49 km/h
+CALIBRATION = {
+    'dist_ratio': 1.56,      # Driving distance / straight-line distance
+    'avg_speed_kmh': 49,     # Average driving speed in Austria
+    'min_per_km': 1.92       # Minutes per km of straight-line distance
+}
+
+def estimate_travel_time(straight_dist_km):
+    """Estimate travel time in minutes from straight-line distance.
+    
+    Based on OSRM calibration:
+    - Austrian roads are ~1.56x longer than straight-line (mountains, valleys)
+    - Average driving speed is ~49 km/h (not 60+ as often assumed)
+    - This gives ~1.92 minutes per km of straight-line distance
+    """
+    # Apply calibrated conversion factor
+    return straight_dist_km * CALIBRATION['min_per_km']
 
 def init_db():
     """Initialize the database for tracking closure attempts"""
