@@ -267,18 +267,87 @@
         .ward-stats .stat-item span {
             color: #666;
         }
-        .sources-link {
-            padding: 10px 15px;
-            text-align: center;
-            border-top: 1px solid #e9ecef;
+        .info-links {
+            margin-top: 8px;
+            display: flex;
+            gap: 15px;
+            font-size: 0.8em;
         }
-        .sources-link a {
-            color: #6c757d;
-            font-size: 0.75em;
+        .info-links a {
+            color: rgba(255,255,255,0.9);
             text-decoration: none;
+            cursor: pointer;
         }
-        .sources-link a:hover {
+        .info-links a:hover {
             text-decoration: underline;
+        }
+        /* Modal styles */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.5);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+        }
+        .modal-overlay.active {
+            display: flex;
+        }
+        .modal {
+            background: white;
+            border-radius: 8px;
+            max-width: 500px;
+            max-height: 80vh;
+            overflow-y: auto;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+        .modal-header {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .modal-header h2 {
+            margin: 0;
+            font-size: 1.1em;
+        }
+        .modal-close {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5em;
+            cursor: pointer;
+            padding: 0;
+            line-height: 1;
+        }
+        .modal-body {
+            padding: 20px;
+            font-size: 0.85em;
+            line-height: 1.5;
+        }
+        .modal-body h3 {
+            color: #495057;
+            font-size: 0.95em;
+            margin: 15px 0 8px 0;
+        }
+        .modal-body h3:first-child {
+            margin-top: 0;
+        }
+        .modal-body ul {
+            margin: 0;
+            padding-left: 18px;
+        }
+        .modal-body li {
+            margin-bottom: 5px;
+        }
+        .modal-body a {
+            color: #e74c3c;
         }
         .critical-marker {
             background: #000;
@@ -313,6 +382,10 @@
             <div class="info-panel">
                 <strong>Anleitung:</strong> Deaktivieren Sie Entbindungsstationen, um zu sehen, wie sich die Erreichbarkeit verändert.<br>
                 <small style="opacity:0.8">Fahrzeiten sind Schätzungen basierend auf OSRM-Routing-Kalibrierung (Ø 49 km/h, Wegfaktor 1.56x). Tatsächliche Zeiten können abweichen.</small>
+                <div class="info-links">
+                    <a onclick="showMethodsModal()">📋 Quellen & Methodik</a>
+                    <a onclick="downloadGeoPackage()">📥 Download GeoPackage</a>
+                </div>
             </div>
             
             <div class="stats-panel">
@@ -363,13 +436,42 @@
                 <h3>📈 Schließungs-Simulationen</h3>
                 <div id="closure-stats-list"></div>
             </div>
-            
-            <div class="sources-link">
-                <a href="/quellen" target="_blank">Quellen & Methodik</a>
-            </div>
         </div>
         
         <div id="map"></div>
+    </div>
+    
+    <!-- Methods Modal -->
+    <div class="modal-overlay" id="methods-modal">
+        <div class="modal">
+            <div class="modal-header">
+                <h2>Quellen & Methodik</h2>
+                <button class="modal-close" onclick="closeMethodsModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <h3>Datenquellen</h3>
+                <ul>
+                    <li><strong>Bevölkerung:</strong> Statistik Austria, Gemeindeverzeichnis 2021</li>
+                    <li><strong>Krankenhäuser:</strong> Österreichischer Strukturplan Gesundheit (ÖSG)</li>
+                    <li><strong>Gemeindegrenzen:</strong> OpenStreetMap / Statistik Austria</li>
+                </ul>
+                
+                <h3>Fahrzeit-Berechnung</h3>
+                <ul>
+                    <li><strong>Wegfaktor:</strong> 1,56× (Straßen vs. Luftlinie)</li>
+                    <li><strong>Geschwindigkeit:</strong> Ø 49 km/h (OSRM-Kalibrierung)</li>
+                    <li><strong>Umrechnung:</strong> ~1,92 Min/km Luftlinie</li>
+                </ul>
+                <p style="color:#6c757d; font-size:0.9em; margin-top:10px;">
+                    Hinweis: Schätzwerte – Verkehr, Wetter und Tageszeit nicht berücksichtigt.
+                </p>
+                
+                <h3>Stationen</h3>
+                <p>74 Geburtshilfe-Stationen (Stand 2024): öffentliche Krankenhäuser und Ordensspitäler.</p>
+                
+                <p style="color:#999; font-size:0.8em; margin-top:15px;">Letzte Aktualisierung: Januar 2025</p>
+            </div>
+        </div>
     </div>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
@@ -588,35 +690,8 @@
             document.getElementById('stat-pop45').textContent = 
                 data.stats.pop_above_45_min.toLocaleString('de-DE');
             
-            // Show affected municipalities list
-            const affectedDiv = document.getElementById('affected-municipalities');
-            const affectedList = document.getElementById('affected-list');
-            
-            if (data.stats.above_45_list && data.stats.above_45_list.length > 0) {
-                affectedDiv.style.display = 'block';
-                affectedList.innerHTML = data.stats.above_45_list.map(m => 
-                    `<div style="padding:2px 0; border-bottom:1px solid #eee;">
-                        <strong>${m.name}</strong>: ${m.time_min} Min 
-                        <span style="color:#999;">(${m.population.toLocaleString('de-DE')} Einw.)</span>
-                    </div>`
-                ).join('');
-            } else if (data.stats.worst_municipalities && data.stats.worst_municipalities.length > 0) {
-                // Show worst even if below 45 min
-                const worst = data.stats.worst_municipalities.slice(0, 5);
-                if (worst[0].time_min > 30) {
-                    affectedDiv.style.display = 'block';
-                    affectedList.innerHTML = worst.map(m => 
-                        `<div style="padding:2px 0; border-bottom:1px solid #eee;">
-                            <strong>${m.name}</strong>: ${m.time_min} Min 
-                            <span style="color:#999;">(${m.population.toLocaleString('de-DE')} Einw.)</span>
-                        </div>`
-                    ).join('');
-                } else {
-                    affectedDiv.style.display = 'none';
-                }
-            } else {
-                affectedDiv.style.display = 'none';
-            }
+            // Update worst municipalities list (will be filtered by view)
+            updateWorstMunicipalitiesList();
             
             // Update GeoJSON layer
             if (geojsonLayer) {
@@ -730,7 +805,7 @@
             clearConstituencyHighlight();
         }
         
-        // Highlight ward constituency on map
+        // Highlight ward constituency on map with semi-transparent overlay and zoom to fit
         function highlightConstituency(wardId) {
             clearConstituencyHighlight();
             
@@ -740,17 +815,41 @@
             selectedWardId = wardId;
             const constituencyGkzs = new Set(stats.municipalities);
             
-            // Create a new layer with highlighted boundaries
-            constituencyLayer = L.geoJSON(geojson, {
+            // Create a semi-transparent overlay for non-constituency areas
+            constituencyLayer = L.layerGroup();
+            
+            // Add darkening layer for areas OUTSIDE the constituency
+            const darkenLayer = L.geoJSON(geojson, {
+                style: (feature) => {
+                    const gkz = feature.properties.iso;
+                    if (!constituencyGkzs.has(gkz)) {
+                        return {
+                            fillColor: '#000',
+                            fillOpacity: 0.4,
+                            weight: 0,
+                            opacity: 0
+                        };
+                    }
+                    return {
+                        fillOpacity: 0,
+                        weight: 0,
+                        opacity: 0
+                    };
+                }
+            });
+            
+            // Add highlight border for constituency municipalities and collect bounds
+            const boundsGroup = L.featureGroup();
+            const borderLayer = L.geoJSON(geojson, {
                 style: (feature) => {
                     const gkz = feature.properties.iso;
                     if (constituencyGkzs.has(gkz)) {
                         return {
                             fillColor: 'transparent',
-                            weight: 3,
+                            fillOpacity: 0,
+                            weight: 2,
                             opacity: 1,
-                            color: '#2c3e50',
-                            fillOpacity: 0
+                            color: '#2980b9'
                         };
                     }
                     return {
@@ -759,10 +858,25 @@
                         opacity: 0
                     };
                 },
-                filter: (feature) => {
-                    return constituencyGkzs.has(feature.properties.iso);
+                filter: (feature) => constituencyGkzs.has(feature.properties.iso),
+                onEachFeature: (feature, layer) => {
+                    boundsGroup.addLayer(layer);
                 }
-            }).addTo(map);
+            });
+            
+            constituencyLayer.addLayer(darkenLayer);
+            constituencyLayer.addLayer(borderLayer);
+            constituencyLayer.addTo(map);
+            
+            // Smoothly zoom to fit the constituency bounds with padding
+            if (boundsGroup.getLayers().length > 0) {
+                const bounds = boundsGroup.getBounds();
+                map.flyToBounds(bounds, {
+                    padding: [50, 50],
+                    duration: 0.8,
+                    easeLinearity: 0.5
+                });
+            }
         }
         
         // Clear constituency highlight
@@ -781,6 +895,55 @@
                 clearConstituencyHighlight();
             }
         });
+        
+        // Update worst municipalities list when map view changes
+        map.on('moveend', () => {
+            updateWorstMunicipalitiesList();
+        });
+        
+        // Update the "Gemeinden mit längster Fahrzeit" list based on visible map bounds
+        function updateWorstMunicipalitiesList() {
+            const affectedDiv = document.getElementById('affected-municipalities');
+            const affectedList = document.getElementById('affected-list');
+            
+            if (!municipalities || municipalities.length === 0) {
+                affectedDiv.style.display = 'none';
+                return;
+            }
+            
+            const bounds = map.getBounds();
+            
+            // Filter municipalities that are visible in current map view
+            const visibleMunicipalities = municipalities.filter(m => {
+                if (!m.lat || !m.lon) return false;
+                return bounds.contains([m.lat, m.lon]);
+            });
+            
+            // Sort by travel time descending and take top entries
+            const sorted = visibleMunicipalities.sort((a, b) => b.time_min - a.time_min);
+            const worst = sorted.slice(0, 8);
+            
+            if (worst.length > 0 && worst[0].time_min > 30) {
+                affectedDiv.style.display = 'block';
+                affectedList.innerHTML = worst.map(m => 
+                    `<div style="padding:2px 0; border-bottom:1px solid #eee; cursor:pointer;" 
+                         onclick="panToMunicipality(${m.lat}, ${m.lon}, '${m.name.replace(/'/g, "\\'")}')">
+                        <strong>${m.name}</strong>: ${m.time_min} Min 
+                        <span style="color:#999;">(${m.population.toLocaleString('de-DE')} Einw.)</span>
+                    </div>`
+                ).join('');
+            } else {
+                affectedDiv.style.display = 'none';
+            }
+        }
+        
+        // Pan to a municipality when clicked in the list
+        function panToMunicipality(lat, lon, name) {
+            map.flyTo([lat, lon], 11, {
+                duration: 0.8,
+                easeLinearity: 0.5
+            });
+        }
         
         // Update critical municipality markers - only show NEWLY affected by closure
         function updateCriticalMarkers() {
@@ -857,6 +1020,33 @@
             for (const muni of municipalities) {
                 baselineTimes[muni.gkz] = muni.time_min;
             }
+        }
+        
+        // Modal functions
+        function showMethodsModal() {
+            document.getElementById('methods-modal').classList.add('active');
+        }
+        
+        function closeMethodsModal() {
+            document.getElementById('methods-modal').classList.remove('active');
+        }
+        
+        // Close modal on overlay click
+        document.getElementById('methods-modal').addEventListener('click', (e) => {
+            if (e.target.classList.contains('modal-overlay')) {
+                closeMethodsModal();
+            }
+        });
+        
+        // Download GeoPackage
+        async function downloadGeoPackage() {
+            const closedList = Array.from(closedWards);
+            const params = new URLSearchParams();
+            if (closedList.length > 0) {
+                params.set('closed', closedList.join(','));
+            }
+            const url = '/api/download/geopackage' + (params.toString() ? '?' + params : '');
+            window.location.href = url;
         }
         
         init();
