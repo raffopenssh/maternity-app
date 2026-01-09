@@ -231,6 +231,21 @@ def closure_stats():
 # Gravity model parameters
 GRAVITY_BETA = 1.5  # Distance decay exponent
 
+def get_max_births_per_bed(beds):
+    """Get capacity limit based on hospital size.
+    
+    Larger hospitals (especially university/tertiary centers) have lower
+    throughput per bed due to handling complex cases.
+    """
+    if beds >= 100:  # Very large (tertiary centers like AKH)
+        return 26
+    elif beds >= 80:  # Large university hospitals
+        return 38
+    elif beds >= 50:  # Medium hospitals  
+        return 38
+    else:  # Smaller regional hospitals
+        return 45
+
 def calculate_gravity_shares(muni, active_wards):
     """Calculate probability share for each ward using gravity model.
     
@@ -256,13 +271,69 @@ def calculate_gravity_shares(muni, active_wards):
         return {wid: att/total for wid, att in attractions.items()}
     return {}
 
+def calculate_capacity_constrained_births(active_wards, municipalities_data):
+    """Calculate births with capacity constraints.
+    
+    Uses gravity model for initial allocation, then caps hospitals
+    at realistic capacity and redistributes overflow.
+    """
+    ward_births = {w['id']: 0 for w in active_wards}
+    ward_women = {w['id']: 0 for w in active_wards}
+    
+    # Step 1: Initial gravity allocation
+    for m in municipalities_data:
+        births = m.get('expected_births', 0)
+        women = m.get('women_15_44', 0)
+        shares = calculate_gravity_shares(m, active_wards)
+        
+        for wid, share in shares.items():
+            ward_births[wid] += births * share
+            ward_women[wid] += women * share
+    
+    # Step 2: Apply capacity constraints iteratively
+    ward_capacity = {w['id']: w['beds'] * get_max_births_per_bed(w['beds']) for w in active_wards}
+    
+    for iteration in range(20):
+        overflow_total = 0
+        capped_wards = set()
+        
+        for wid, births in ward_births.items():
+            if births > ward_capacity[wid]:
+                overflow_total += births - ward_capacity[wid]
+                capped_wards.add(wid)
+        
+        if overflow_total < 10:  # Converged
+            break
+        
+        uncapped_wards = [w for w in active_wards if w['id'] not in capped_wards 
+                         and ward_births[w['id']] < ward_capacity[w['id']]]
+        
+        if not uncapped_wards:
+            break
+            
+        total_available = sum(ward_capacity[w['id']] - ward_births[w['id']] for w in uncapped_wards)
+        
+        for wid in list(capped_wards):
+            excess = ward_births[wid] - ward_capacity[wid]
+            excess_ratio = excess / ward_births[wid] if ward_births[wid] > 0 else 0
+            
+            ward_births[wid] = ward_capacity[wid]
+            ward_women[wid] *= (1 - excess_ratio)  # Proportionally reduce women too
+            
+            for w in uncapped_wards:
+                available = ward_capacity[w['id']] - ward_births[w['id']]
+                share = available / total_available if total_available > 0 else 0
+                ward_births[w['id']] += excess * share
+                ward_women[w['id']] += (excess * share / 0.0437) if excess > 0 else 0  # Approx women
+    
+    return ward_births, ward_women
+
 @app.route('/api/ward_stats', methods=['POST'])
 def ward_stats():
-    """Calculate statistics for each ward using gravity model.
+    """Calculate statistics for each ward using capacity-constrained gravity model.
     
-    Uses a gravity model where attraction = beds / distance^beta.
-    This distributes births proportionally based on both hospital size
-    and proximity, reflecting real-world patient behavior.
+    Uses a gravity model where attraction = beds / distance^beta,
+    with capacity constraints to ensure realistic births per bed.
     """
     data = request.json
     closed_wards = set(data.get('closed_wards', []))
@@ -270,56 +341,40 @@ def ward_stats():
     # Filter active wards
     active_wards = [w for w in MATERNITY_WARDS if w['id'] not in closed_wards]
     
-    # Initialize ward statistics
-    ward_data = {w['id']: {
-        'women_15_44': 0,
-        'expected_births': 0,
-        'municipalities': [],
-        'max_time': 0
-    } for w in active_wards}
+    # Calculate capacity-constrained births
+    ward_births, ward_women = calculate_capacity_constrained_births(active_wards, MUNICIPALITIES)
     
-    # Calculate gravity-weighted distribution for each municipality
+    # Calculate constituency (primary ward) for each municipality
+    ward_municipalities = {w['id']: [] for w in active_wards}
+    ward_max_time = {w['id']: 0 for w in active_wards}
+    
     for m in MUNICIPALITIES:
         shares = calculate_gravity_shares(m, active_wards)
-        women = m.get('women_15_44', 0)
-        births = m.get('expected_births', 0)
-        
-        # Find primary ward (highest share) for constituency mapping
         if shares:
             primary_ward = max(shares.keys(), key=lambda k: shares[k])
+            ward_municipalities[primary_ward].append(m['gkz'])
             
-            # Calculate travel time to primary ward
+            # Calculate travel time
             ward = next((w for w in active_wards if w['id'] == primary_ward), None)
             if ward and 'lat' in ward:
                 dist = haversine(m['lat'], m['lon'], ward['lat'], ward['lon'])
                 time_min = round(estimate_travel_time(dist), 0)
-                
-                # Add to primary ward's constituency
-                ward_data[primary_ward]['municipalities'].append(m['gkz'])
-                ward_data[primary_ward]['max_time'] = max(
-                    ward_data[primary_ward]['max_time'], time_min
-                )
-        
-        # Distribute women and births by gravity shares
-        for ward_id, share in shares.items():
-            ward_data[ward_id]['women_15_44'] += women * share
-            ward_data[ward_id]['expected_births'] += births * share
+                ward_max_time[primary_ward] = max(ward_max_time[primary_ward], time_min)
     
     # Build response
     result = {}
     for ward in active_wards:
         wid = ward['id']
-        wd = ward_data[wid]
         
         result[wid] = {
             'ward_name': ward['name'],
             'beds': ward['beds'],
-            'municipality_count': len(wd['municipalities']),
-            'municipalities': wd['municipalities'],
-            'total_women_15_44': round(wd['women_15_44']),
-            'expected_births_year': round(wd['expected_births']),
-            'max_travel_time': wd['max_time'],
-            'births_per_bed': round(wd['expected_births'] / ward['beds'], 1) if ward['beds'] > 0 else 0
+            'municipality_count': len(ward_municipalities[wid]),
+            'municipalities': ward_municipalities[wid],
+            'total_women_15_44': round(ward_women[wid]),
+            'expected_births_year': round(ward_births[wid]),
+            'max_travel_time': ward_max_time[wid],
+            'births_per_bed': round(ward_births[wid] / ward['beds'], 1) if ward['beds'] > 0 else 0
         }
     
     return jsonify(result)
