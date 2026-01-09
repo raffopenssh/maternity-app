@@ -381,8 +381,9 @@
         let geojsonLayer = null;
         let wardMarkers = [];
         let closedWards = new Set();
-        let criticalMarkers = [];  // Red dots for >60min municipalities
+        let criticalMarkers = [];  // Red dots for newly affected municipalities
         let isSimulationActive = false;
+        let baselineTimes = {};  // Baseline times with all wards open
         let wardStats = {};  // Ward constituency statistics
         let selectedWardId = null;  // Currently selected ward for highlighting
         let constituencyLayer = null;  // Layer for highlighting constituency
@@ -781,7 +782,7 @@
             }
         });
         
-        // Update critical municipality markers (>60 min)
+        // Update critical municipality markers - only show NEWLY affected by closure
         function updateCriticalMarkers() {
             // Remove existing critical markers
             criticalMarkers.forEach(m => map.removeLayer(m));
@@ -790,19 +791,25 @@
             // Only show during simulation (when wards are closed)
             if (!isSimulationActive) return;
             
-            // Add tiny red dots for municipalities >60 min
-            const critical = municipalities.filter(m => m.time_min > 60);
+            // Add tiny red dots for municipalities that are NEWLY >45 min due to closure
+            // (were <=45 min at baseline, but now >45 min)
+            const newlyAffected = municipalities.filter(m => {
+                const baseline = baselineTimes[m.gkz] || 0;
+                return baseline <= 45 && m.time_min > 45;
+            });
             
-            for (const muni of critical) {
+            for (const muni of newlyAffected) {
+                const baseline = baselineTimes[muni.gkz] || 0;
+                const increase = muni.time_min - baseline;
                 const icon = L.divIcon({
                     className: 'critical-marker-icon',
-                    html: `<div class="critical-marker" title="${muni.name}: ${muni.time_min} Min"></div>`,
+                    html: `<div class="critical-marker" title="${muni.name}: ${muni.time_min} Min (+${increase.toFixed(0)} Min)"></div>`,
                     iconSize: [6, 6],
                     iconAnchor: [3, 3]
                 });
                 
                 const marker = L.marker([muni.lat, muni.lon], {icon, zIndexOffset: 1000})
-                    .bindTooltip(`${muni.name}: ${muni.time_min} Min`, {permanent: false, direction: 'top'});
+                    .bindTooltip(`${muni.name}: ${muni.time_min} Min (+${increase.toFixed(0)} Min)`, {permanent: false, direction: 'top'});
                 
                 marker.addTo(map);
                 criticalMarkers.push(marker);
@@ -843,8 +850,13 @@
                 onEachFeature: onEachFeature
             }).addTo(map);
             
-            // Initial calculation
+            // Initial calculation and store baseline
             await updateMap();
+            
+            // Store baseline times (with all wards open)
+            for (const muni of municipalities) {
+                baselineTimes[muni.gkz] = muni.time_min;
+            }
         }
         
         init();
