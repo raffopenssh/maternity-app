@@ -403,7 +403,7 @@
                     <strong>Anleitung:</strong> Deaktivieren Sie Entbindungsstationen, um zu sehen, wie sich die Erreichbarkeit verändert.
                 </div>
                 <div style="color: #6c757d; font-size: 0.9em; margin-top: 5px;">
-                    Fahrzeiten sind Schätzungen basierend auf OSRM-Routing-Kalibrierung (Ø 49 km/h, Wegfaktor 1.56x). Tatsächliche Zeiten können abweichen.
+                    Fahrzeiten basieren auf OSRM-Routing (Open Source Routing Machine) mit realen Straßendaten von OpenStreetMap.
                 </div>
                 <div class="info-links">
                     <a onclick="showMethodsModal()">📋 Quellen & Methodik</a>
@@ -485,12 +485,13 @@
                 
                 <h3>Fahrzeit-Berechnung</h3>
                 <ul>
-                    <li><strong>Wegfaktor:</strong> 1,56× (Straßen vs. Luftlinie)</li>
-                    <li><strong>Geschwindigkeit:</strong> Ø 49 km/h (OSRM-Kalibrierung)</li>
-                    <li><strong>Umrechnung:</strong> ~1,92 Min/km Luftlinie</li>
+                    <li><strong>Routing-Engine:</strong> <a href="https://project-osrm.org/" target="_blank" style="color:#e74c3c;">OSRM</a> (Open Source Routing Machine)</li>
+                    <li><strong>Straßendaten:</strong> OpenStreetMap (aktuell)</li>
+                    <li><strong>Routentyp:</strong> Schnellste Autoroute</li>
+                    <li><strong>Startpunkt:</strong> Gemeindezentroid → nächste Entbindungsstation</li>
                 </ul>
                 <p style="color:#6c757d; font-size:0.9em; margin-top:10px;">
-                    Hinweis: Schätzwerte – Verkehr, Wetter und Tageszeit nicht berücksichtigt.
+                    Hinweis: OSRM berechnet optimale Fahrzeiten ohne Verkehr. Tatsächliche Zeiten können je nach Verkehrslage, Wetter und Tageszeit abweichen.
                 </p>
                 
                 <h3>Stationen</h3>
