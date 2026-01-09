@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quellen & Methodik - Geburtshilfe-Erreichbarkeit</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            line-height: 1.6;
+            color: #333;
+        }
+        h1 {
+            color: #c0392b;
+            border-bottom: 2px solid #e74c3c;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #495057;
+            margin-top: 30px;
+        }
+        a {
+            color: #e74c3c;
+        }
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #6c757d;
+            text-decoration: none;
+        }
+        .back-link:hover {
+            text-decoration: underline;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .note {
+            background: #f8f9fa;
+            border-left: 4px solid #6c757d;
+            padding: 15px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <a href="/" class="back-link">← Zurück zur Karte</a>
+    
+    <h1>Quellen & Methodik</h1>
+    
+    <h2>Datenquellen</h2>
+    <ul>
+        <li><strong>Bevölkerungsdaten:</strong> Statistik Austria, Gemeindeverzeichnis Stand 1.1.2021<br>
+            <a href="https://www.statistik.at/fileadmin/publications/Gemeindeverzeichnis_Stand_1.1.2021.pdf" target="_blank">Download (PDF)</a>
+        </li>
+        <li><strong>Krankenhaus-Standorte:</strong> Österreichischer Strukturplan Gesundheit (ÖSG), 
+            Krankenanstalten-Statistik, ergänzt durch manuelle Recherche
+        </li>
+        <li><strong>Gemeindegrenzen:</strong> OpenStreetMap / Statistik Austria
+        </li>
+        <li><strong>Kartendaten:</strong> © OpenStreetMap contributors
+        </li>
+    </ul>
+    
+    <h2>Methodik</h2>
+    
+    <h3>Fahrzeit-Berechnung</h3>
+    <p>Die Fahrzeiten werden auf Basis einer Kalibrierung mit dem OSRM (Open Source Routing Machine) berechnet:</p>
+    <ul>
+        <li><strong>Wegfaktor:</strong> 1,56× – Straßenentfernungen sind im Durchschnitt 56% länger als die Luftlinie (Gebirge, Täler, Umwege)</li>
+        <li><strong>Durchschnittsgeschwindigkeit:</strong> 49 km/h – Basierend auf OSRM-Routing-Daten für österreichische Gemeinden</li>
+        <li><strong>Umrechnungsfaktor:</strong> ~1,92 Minuten pro Kilometer Luftlinie</li>
+    </ul>
+    
+    <div class="note">
+        <strong>Hinweis:</strong> Die berechneten Fahrzeiten sind Schätzungen und können von tatsächlichen Fahrzeiten abweichen. 
+        Faktoren wie Verkehr, Tageszeit, Witterung und individuelle Routenwahl werden nicht berücksichtigt.
+    </div>
+    
+    <h3>Simulation</h3>
+    <p>Bei der Simulation von Schließungen wird für jede Gemeinde die nächstgelegene <em>verbleibende</em> 
+    Geburtshilfe-Station ermittelt. Die Karte zeigt dann die neuen Fahrzeiten.</p>
+    
+    <h2>Entbindungsstationen</h2>
+    <p>Die Daten umfassen 74 Geburtshilfe-Stationen in Österreich (Stand: 2024). 
+    Erfasst sind öffentliche Krankenhäuser und Ordensspitaler mit Geburtshilfe-Abteilung.</p>
+    
+    <h2>Kontakt</h2>
+    <p>Bei Fragen oder Anmerkungen zu den Daten wenden Sie sich bitte an den Betreiber dieser Website.</p>
+    
+    <p style="margin-top: 40px; color: #6c757d; font-size: 0.9em;">
+        Letzte Aktualisierung: Januar 2025
+    </p>
+</body>
+</html>

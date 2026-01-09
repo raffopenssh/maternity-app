@@ -3,7 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Geburtshilfe-Erreichbarkeit in Österreich</title>
+    <title>Geburtshilfe-Erreichbarkeit in Österreich - Fahrzeit-Simulation</title>
+    <meta name="description" content="Interaktive Karte zur Simulation von Fahrzeiten zu Geburtshilfe-Stationen in Österreich. Analysieren Sie die Auswirkungen von Schließungen auf die Erreichbarkeit.">
+    <meta name="keywords" content="Geburtshilfe, Österreich, Krankenhaus, Entbindung, Fahrzeit, Erreichbarkeit">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://maternity-ward-closure.exe.xyz:8000/">
+    <meta property="og:title" content="Geburtshilfe-Erreichbarkeit in Österreich">
+    <meta property="og:description" content="Interaktive Karte zur Simulation von Fahrzeiten zu Geburtshilfe-Stationen. Analysieren Sie die Auswirkungen von Schließungen.">
+    <meta property="og:image" content="https://maternity-ward-closure.exe.xyz:8000/static/og-image.png">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://maternity-ward-closure.exe.xyz:8000/">
+    <meta property="twitter:title" content="Geburtshilfe-Erreichbarkeit in Österreich">
+    <meta property="twitter:description" content="Interaktive Karte zur Simulation von Fahrzeiten zu Geburtshilfe-Stationen.">
+    <meta property="twitter:image" content="https://maternity-ward-closure.exe.xyz:8000/static/og-image.png">
+    
+    <link rel="canonical" href="https://maternity-ward-closure.exe.xyz:8000/">
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
     <style>
         * {
@@ -214,6 +232,46 @@
             margin-top: 5px;
             font-weight: bold;
         }
+        .hospital-popup .toggle-btn {
+            margin-top: 10px;
+            padding: 8px 16px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.9em;
+            width: 100%;
+        }
+        .hospital-popup .toggle-btn.deactivate {
+            background: #e74c3c;
+            color: white;
+        }
+        .hospital-popup .toggle-btn.activate {
+            background: #27ae60;
+            color: white;
+        }
+        .hospital-popup .toggle-btn:hover {
+            opacity: 0.9;
+        }
+        .sources-link {
+            padding: 10px 15px;
+            text-align: center;
+            border-top: 1px solid #e9ecef;
+        }
+        .sources-link a {
+            color: #6c757d;
+            font-size: 0.75em;
+            text-decoration: none;
+        }
+        .sources-link a:hover {
+            text-decoration: underline;
+        }
+        .critical-marker {
+            background: #d73027;
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            border: 1px solid #a00;
+        }
         @media (max-width: 768px) {
             .container {
                 flex-direction: column;
@@ -271,6 +329,10 @@
                     <span class="stat-label">Bevölkerung >45 Min:</span>
                     <span class="stat-value danger" id="stat-pop45">-</span>
                 </div>
+                <div id="affected-municipalities" style="display:none; margin-top:10px; padding-top:10px; border-top:1px solid #e9ecef;">
+                    <div style="font-size:0.8em; color:#495057; margin-bottom:5px;"><strong>Gemeinden mit längster Fahrzeit:</strong></div>
+                    <div id="affected-list" style="font-size:0.75em; color:#666; max-height:150px; overflow-y:auto;"></div>
+                </div>
             </div>
             
             <div class="wards-panel">
@@ -284,6 +346,10 @@
             <div class="closure-stats" id="closure-stats" style="display:none">
                 <h3>📈 Schließungs-Simulationen</h3>
                 <div id="closure-stats-list"></div>
+            </div>
+            
+            <div class="sources-link">
+                <a href="/quellen" target="_blank">Quellen & Methodik</a>
             </div>
         </div>
         
@@ -299,6 +365,8 @@
         let geojsonLayer = null;
         let wardMarkers = [];
         let closedWards = new Set();
+        let criticalMarkers = [];  // Red dots for >60min municipalities
+        let isSimulationActive = false;
         
         // Initialize map
         const map = L.map('map').setView([47.5, 13.5], 7);
@@ -486,6 +554,9 @@
             const data = await response.json();
             municipalities = data.municipalities;
             
+            // Track if simulation is active (any wards closed)
+            isSimulationActive = closedWards.size > 0;
+            
             // Update stats
             document.getElementById('stat-active').textContent = 
                 `${data.stats.active_wards} / ${data.stats.total_wards}`;
@@ -497,6 +568,36 @@
             document.getElementById('stat-pop45').textContent = 
                 data.stats.pop_above_45_min.toLocaleString('de-DE');
             
+            // Show affected municipalities list
+            const affectedDiv = document.getElementById('affected-municipalities');
+            const affectedList = document.getElementById('affected-list');
+            
+            if (data.stats.above_45_list && data.stats.above_45_list.length > 0) {
+                affectedDiv.style.display = 'block';
+                affectedList.innerHTML = data.stats.above_45_list.map(m => 
+                    `<div style="padding:2px 0; border-bottom:1px solid #eee;">
+                        <strong>${m.name}</strong>: ${m.time_min} Min 
+                        <span style="color:#999;">(${m.population.toLocaleString('de-DE')} Einw.)</span>
+                    </div>`
+                ).join('');
+            } else if (data.stats.worst_municipalities && data.stats.worst_municipalities.length > 0) {
+                // Show worst even if below 45 min
+                const worst = data.stats.worst_municipalities.slice(0, 5);
+                if (worst[0].time_min > 30) {
+                    affectedDiv.style.display = 'block';
+                    affectedList.innerHTML = worst.map(m => 
+                        `<div style="padding:2px 0; border-bottom:1px solid #eee;">
+                            <strong>${m.name}</strong>: ${m.time_min} Min 
+                            <span style="color:#999;">(${m.population.toLocaleString('de-DE')} Einw.)</span>
+                        </div>`
+                    ).join('');
+                } else {
+                    affectedDiv.style.display = 'none';
+                }
+            } else {
+                affectedDiv.style.display = 'none';
+            }
+            
             // Update GeoJSON layer
             if (geojsonLayer) {
                 geojsonLayer.setStyle(styleFeature);
@@ -504,6 +605,9 @@
             
             // Update ward markers
             updateWardMarkers();
+            
+            // Update critical markers (>60 min municipalities)
+            updateCriticalMarkers();
             
             // Update wards list
             renderWardsList();
@@ -532,25 +636,67 @@
                         border-radius: 50%;
                         border: 2px solid white;
                         box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+                        cursor: pointer;
                     "></div>`,
                     iconSize: [16, 16],
                     iconAnchor: [8, 8]
                 });
                 
-                const marker = L.marker([ward.lat, ward.lon], {icon})
-                    .bindPopup(`
+                const marker = L.marker([ward.lat, ward.lon], {icon});
+                marker.wardId = ward.id;
+                
+                marker.bindPopup(() => {
+                    const currentlyActive = !closedWards.has(ward.id);
+                    const btnClass = currentlyActive ? 'deactivate' : 'activate';
+                    const btnText = currentlyActive ? '❌ Deaktivieren' : '✅ Aktivieren';
+                    return `
                         <div class="hospital-popup">
                             <h4>${ward.name}</h4>
                             <div class="address">${ward.street}<br>${ward.plz} ${ward.city}</div>
                             <div class="beds">${ward.beds} Betten</div>
-                            <div style="margin-top:10px">
-                                <strong>Status: ${isActive ? '✅ Aktiv' : '❌ Geschlossen'}</strong>
-                            </div>
+                            <button class="toggle-btn ${btnClass}" onclick="toggleWardFromPopup('${ward.id}')">
+                                ${btnText}
+                            </button>
                         </div>
-                    `);
+                    `;
+                });
                 
                 marker.addTo(map);
                 wardMarkers.push(marker);
+            }
+        }
+        
+        // Toggle ward from popup click
+        function toggleWardFromPopup(wardId) {
+            toggleWard(wardId);
+            map.closePopup();
+        }
+        
+        // Update critical municipality markers (>60 min)
+        function updateCriticalMarkers() {
+            // Remove existing critical markers
+            criticalMarkers.forEach(m => map.removeLayer(m));
+            criticalMarkers = [];
+            
+            // Only show during simulation (when wards are closed)
+            if (!isSimulationActive) return;
+            
+            // Add tiny red dots for municipalities >60 min
+            const critical = municipalities.filter(m => m.time_min > 60);
+            
+            for (const muni of critical) {
+                const icon = L.divIcon({
+                    className: 'critical-marker-icon',
+                    html: `<div class="critical-marker" title="${muni.name}: ${muni.time_min} Min"></div>`,
+                    iconSize: [6, 6],
+                    iconAnchor: [3, 3]
+                });
+                
+                const marker = L.marker([muni.lat, muni.lon], {icon, zIndexOffset: 1000})
+                    .bindTooltip(`${muni.name}: ${muni.time_min} Min`, {permanent: false, direction: 'top'});
+                
+                marker.addTo(map);
+                criticalMarkers.push(marker);
             }
         }
         

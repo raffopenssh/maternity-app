@@ -874,5 +874,17 @@
     "gemeinde_code": "92101 Wien 21., Floridsdorf",
     "lat": 48.270136,
     "lon": 16.404719
+  },
+  {
+    "id": "K634",
+    "name": "LKH Südweststeiermark / Deutschlandsberg",
+    "plz": "8530",
+    "city": "Deutschlandsberg",
+    "street": "Radlpass Str. 29",
+    "address": "Radlpass Str. 29, 8530 Deutschlandsberg, Austria",
+    "beds": 15,
+    "gemeinde_code": "60301 Deutschlandsberg",
+    "lat": 46.8120436,
+    "lon": 15.230605
   }
 ]

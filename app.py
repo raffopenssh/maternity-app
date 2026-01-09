@@ -7,6 +7,9 @@ German-language web app showing travel times to closest maternity ward
 import json
 import math
 import os
+import threading
+import time
+import requests
 from datetime import datetime
 from flask import Flask, render_template, jsonify, request
 import sqlite3
@@ -93,9 +96,114 @@ def get_closure_stats():
     conn.close()
     return [{'ward_id': r[0], 'ward_name': r[1], 'attempts': r[2]} for r in results]
 
+# OSRM travel time calculation
+OSRM_STATUS = {
+    'running': False,
+    'progress': 0,
+    'total': 0,
+    'completed': False,
+    'error': None
+}
+
+def get_osrm_travel_time(lat1, lon1, lat2, lon2):
+    """Get actual travel time from OSRM"""
+    try:
+        url = f"http://router.project-osrm.org/route/v1/driving/{lon1},{lat1};{lon2},{lat2}?overview=false"
+        resp = requests.get(url, timeout=10)
+        if resp.status_code == 200:
+            data = resp.json()
+            if data.get('routes'):
+                duration_sec = data['routes'][0]['duration']
+                return round(duration_sec / 60, 1)  # Convert to minutes
+    except Exception as e:
+        pass
+    return None
+
+def calculate_osrm_times_background():
+    """Background task to calculate OSRM travel times for all municipalities"""
+    global OSRM_STATUS, MUNICIPALITIES
+    
+    OSRM_STATUS['running'] = True
+    OSRM_STATUS['completed'] = False
+    OSRM_STATUS['error'] = None
+    OSRM_STATUS['total'] = len(MUNICIPALITIES)
+    OSRM_STATUS['progress'] = 0
+    
+    try:
+        updated_munis = []
+        for i, muni in enumerate(MUNICIPALITIES):
+            # Find nearest ward
+            min_time = float('inf')
+            nearest_id = None
+            
+            for ward in MATERNITY_WARDS:
+                if 'lat' not in ward or 'lon' not in ward:
+                    continue
+                
+                # Get OSRM time
+                osrm_time = get_osrm_travel_time(
+                    muni['lat'], muni['lon'],
+                    ward['lat'], ward['lon']
+                )
+                
+                if osrm_time and osrm_time < min_time:
+                    min_time = osrm_time
+                    nearest_id = ward['id']
+                
+                # Rate limit: be nice to the public OSRM server
+                time.sleep(0.1)
+            
+            updated_muni = muni.copy()
+            if nearest_id and min_time < float('inf'):
+                updated_muni['osrm_time_min'] = min_time
+                updated_muni['osrm_nearest_ward'] = nearest_id
+            
+            updated_munis.append(updated_muni)
+            OSRM_STATUS['progress'] = i + 1
+            
+            # Save progress periodically
+            if (i + 1) % 50 == 0:
+                with open('data/municipalities_osrm_partial.json', 'w', encoding='utf-8') as f:
+                    json.dump(updated_munis, f, ensure_ascii=False)
+        
+        # Save final results
+        with open('data/municipalities_osrm.json', 'w', encoding='utf-8') as f:
+            json.dump(updated_munis, f, ensure_ascii=False, indent=2)
+        
+        # Update in-memory data
+        MUNICIPALITIES = updated_munis
+        
+        OSRM_STATUS['completed'] = True
+        
+    except Exception as e:
+        OSRM_STATUS['error'] = str(e)
+    finally:
+        OSRM_STATUS['running'] = False
+
 @app.route('/')
 def index():
     return render_template('index.html')
+
+@app.route('/quellen')
+def sources():
+    return render_template('sources.html')
+
+@app.route('/sitemap.xml')
+def sitemap():
+    xml = '''<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://maternity-ward-closure.exe.xyz:8000/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://maternity-ward-closure.exe.xyz:8000/quellen</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>'''
+    return xml, 200, {'Content-Type': 'application/xml'}
 
 @app.route('/api/wards')
 def get_wards():
@@ -145,6 +253,8 @@ def calculate_times():
             'gkz': m['gkz'],
             'name': m['name'],
             'population': m['population'],
+            'lat': m['lat'],
+            'lon': m['lon'],
             'nearest_ward': nearest,
             'distance_km': round(min_dist, 1),
             'time_min': time_min
@@ -163,6 +273,19 @@ def calculate_times():
     pop_above_45 = sum(p for t, p in zip(times, populations) if t > 45)
     pop_above_60 = sum(p for t, p in zip(times, populations) if t > 60)
     
+    # Get list of municipalities with longest travel times (for display)
+    sorted_results = sorted(results, key=lambda x: -x['time_min'])
+    worst_municipalities = [
+        {'name': r['name'], 'time_min': r['time_min'], 'population': r['population']}
+        for r in sorted_results[:10]
+    ]
+    
+    # Municipalities newly above 45 min threshold
+    above_45_list = [
+        {'name': r['name'], 'time_min': r['time_min'], 'population': r['population']}
+        for r in sorted_results if r['time_min'] > 45
+    ][:15]  # Limit to 15 for display
+    
     return jsonify({
         'municipalities': results,
         'stats': {
@@ -176,7 +299,9 @@ def calculate_times():
             'pop_above_45_min': pop_above_45,
             'pop_above_60_min': pop_above_60,
             'active_wards': len(active_wards),
-            'total_wards': len(MATERNITY_WARDS)
+            'total_wards': len(MATERNITY_WARDS),
+            'worst_municipalities': worst_municipalities,
+            'above_45_list': above_45_list
         }
     })
 
@@ -184,6 +309,23 @@ def calculate_times():
 def closure_stats():
     """Return statistics on closure attempts"""
     return jsonify(get_closure_stats())
+
+@app.route('/api/osrm/start', methods=['POST'])
+def start_osrm_calculation():
+    """Start background OSRM calculation"""
+    if OSRM_STATUS['running']:
+        return jsonify({'error': 'Calculation already running'}), 400
+    
+    thread = threading.Thread(target=calculate_osrm_times_background)
+    thread.daemon = True
+    thread.start()
+    
+    return jsonify({'status': 'started'})
+
+@app.route('/api/osrm/status')
+def osrm_status():
+    """Get OSRM calculation status"""
+    return jsonify(OSRM_STATUS)
 
 if __name__ == '__main__':
     init_db()
