@@ -211,11 +211,15 @@
             color: #856404;
         }
         .info-panel {
-            padding: 10px 15px;
-            background: #e7f3ff;
-            border-bottom: 1px solid #b8daff;
-            font-size: 0.8em;
-            color: #004085;
+            padding: 12px 15px;
+            background: #f8f9fa;
+            border-bottom: 1px solid #e9ecef;
+            font-size: 0.85em;
+            color: #495057;
+            line-height: 1.5;
+        }
+        .info-panel .anleitung-text {
+            color: #495057;
         }
         .hospital-popup {
             min-width: 200px;
@@ -268,18 +272,27 @@
             color: #666;
         }
         .info-links {
-            margin-top: 8px;
+            margin-top: 10px;
             display: flex;
-            gap: 15px;
-            font-size: 0.8em;
+            gap: 12px;
+            flex-wrap: wrap;
         }
         .info-links a {
-            color: rgba(255,255,255,0.9);
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 6px 12px;
+            background: #e74c3c;
+            color: white;
             text-decoration: none;
             cursor: pointer;
+            border-radius: 4px;
+            font-size: 0.85em;
+            font-weight: 500;
+            transition: background 0.2s;
         }
         .info-links a:hover {
-            text-decoration: underline;
+            background: #c0392b;
         }
         /* Modal styles */
         .modal-overlay {
@@ -380,8 +393,12 @@
             </h1>
             
             <div class="info-panel">
-                <strong>Anleitung:</strong> Deaktivieren Sie Entbindungsstationen, um zu sehen, wie sich die Erreichbarkeit verändert.<br>
-                <small style="opacity:0.8">Fahrzeiten sind Schätzungen basierend auf OSRM-Routing-Kalibrierung (Ø 49 km/h, Wegfaktor 1.56x). Tatsächliche Zeiten können abweichen.</small>
+                <div class="anleitung-text">
+                    <strong>Anleitung:</strong> Deaktivieren Sie Entbindungsstationen, um zu sehen, wie sich die Erreichbarkeit verändert.
+                </div>
+                <div style="color: #6c757d; font-size: 0.9em; margin-top: 5px;">
+                    Fahrzeiten sind Schätzungen basierend auf OSRM-Routing-Kalibrierung (Ø 49 km/h, Wegfaktor 1.56x). Tatsächliche Zeiten können abweichen.
+                </div>
                 <div class="info-links">
                     <a onclick="showMethodsModal()">📋 Quellen & Methodik</a>
                     <a onclick="downloadGeoPackage()">📥 Download GeoPackage</a>
@@ -421,6 +438,10 @@
                 <div id="affected-municipalities" style="display:none; margin-top:10px; padding-top:10px; border-top:1px solid #e9ecef;">
                     <div style="font-size:0.8em; color:#495057; margin-bottom:5px;"><strong>Gemeinden mit längster Fahrzeit:</strong></div>
                     <div id="affected-list" style="font-size:0.75em; color:#666; max-height:150px; overflow-y:auto;"></div>
+                </div>
+                <div id="newly-affected-section" style="display:none; margin-top:10px; padding-top:10px; border-top:1px solid #e9ecef;">
+                    <div style="font-size:0.8em; color:#c0392b; margin-bottom:5px;"><strong>⚫ Gemeinden jetzt länger als 45 Min:</strong></div>
+                    <div id="newly-affected-list" style="font-size:0.75em; color:#666; max-height:150px; overflow-y:auto;"></div>
                 </div>
             </div>
             
@@ -925,15 +946,53 @@
             
             if (worst.length > 0 && worst[0].time_min > 30) {
                 affectedDiv.style.display = 'block';
-                affectedList.innerHTML = worst.map(m => 
-                    `<div style="padding:2px 0; border-bottom:1px solid #eee; cursor:pointer;" 
+                affectedList.innerHTML = worst.map(m => {
+                    const women = m.women_15_44 || 0;
+                    return `<div style="padding:2px 0; border-bottom:1px solid #eee; cursor:pointer;" 
                          onclick="panToMunicipality(${m.lat}, ${m.lon}, '${m.name.replace(/'/g, "\\'")}')">
                         <strong>${m.name}</strong>: ${m.time_min} Min 
-                        <span style="color:#999;">(${m.population.toLocaleString('de-DE')} Einw.)</span>
-                    </div>`
-                ).join('');
+                        <span style="color:#999;">(${women.toLocaleString('de-DE')} Frauen 15-44)</span>
+                    </div>`;
+                }).join('');
             } else {
                 affectedDiv.style.display = 'none';
+            }
+            
+            // Update newly affected section (municipalities that crossed 45 min threshold due to closure)
+            updateNewlyAffectedList();
+        }
+        
+        // Update list of municipalities newly above 45 min due to closure
+        function updateNewlyAffectedList() {
+            const newlyAffectedSection = document.getElementById('newly-affected-section');
+            const newlyAffectedList = document.getElementById('newly-affected-list');
+            
+            // Only show during simulation (when wards are closed)
+            if (!isSimulationActive) {
+                newlyAffectedSection.style.display = 'none';
+                return;
+            }
+            
+            // Find municipalities that are NEWLY >45 min due to closure
+            const newlyAffected = municipalities.filter(m => {
+                const baseline = baselineTimes[m.gkz] || 0;
+                return baseline <= 45 && m.time_min > 45;
+            }).sort((a, b) => b.time_min - a.time_min);
+            
+            if (newlyAffected.length > 0) {
+                newlyAffectedSection.style.display = 'block';
+                newlyAffectedList.innerHTML = newlyAffected.slice(0, 10).map(m => {
+                    const baseline = baselineTimes[m.gkz] || 0;
+                    const increase = m.time_min - baseline;
+                    const women = m.women_15_44 || 0;
+                    return `<div style="padding:2px 0; border-bottom:1px solid #eee; cursor:pointer;" 
+                         onclick="panToMunicipality(${m.lat}, ${m.lon}, '${m.name.replace(/'/g, "\\'")}')">
+                        <strong>${m.name}</strong>: ${m.time_min} Min <span style="color:#c0392b;">(+${increase.toFixed(0)})</span>
+                        <span style="color:#999;">(${women.toLocaleString('de-DE')} Frauen 15-44)</span>
+                    </div>`;
+                }).join('');
+            } else {
+                newlyAffectedSection.style.display = 'none';
             }
         }
         

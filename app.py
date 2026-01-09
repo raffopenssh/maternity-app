@@ -7,7 +7,9 @@ German-language web app showing travel times to closest maternity ward
 import json
 import math
 import os
-from flask import Flask, render_template, jsonify, request
+import tempfile
+import subprocess
+from flask import Flask, render_template, jsonify, request, send_file, Response
 import sqlite3
 
 app = Flask(__name__)
@@ -194,13 +196,15 @@ def calculate_times():
     # Get list of municipalities with longest travel times (for display)
     sorted_results = sorted(results, key=lambda x: -x['time_min'])
     worst_municipalities = [
-        {'name': r['name'], 'time_min': r['time_min'], 'population': r['population']}
+        {'name': r['name'], 'time_min': r['time_min'], 'population': r['population'], 
+         'women_15_44': r.get('women_15_44', 0), 'lat': r['lat'], 'lon': r['lon'], 'gkz': r['gkz']}
         for r in sorted_results[:10]
     ]
     
-    # Municipalities newly above 45 min threshold
+    # Municipalities above 45 min threshold
     above_45_list = [
-        {'name': r['name'], 'time_min': r['time_min'], 'population': r['population']}
+        {'name': r['name'], 'time_min': r['time_min'], 'population': r['population'],
+         'women_15_44': r.get('women_15_44', 0), 'lat': r['lat'], 'lon': r['lon'], 'gkz': r['gkz']}
         for r in sorted_results if r['time_min'] > 45
     ][:15]  # Limit to 15 for display
     
@@ -395,6 +399,102 @@ def osrm_status():
     except:
         pass
     return jsonify({'completed': 0, 'total': len(MUNICIPALITIES), 'percent': 0})
+
+@app.route('/api/download/geopackage')
+def download_geopackage():
+    """Download current data as GeoPackage"""
+    closed_param = request.args.get('closed', '')
+    closed_wards = set(closed_param.split(',')) if closed_param else set()
+    
+    # Get active wards
+    active_wards = [w for w in WARDS if w['id'] not in closed_wards]
+    
+    # Calculate current state for all municipalities
+    muni_data = []
+    for m in MUNICIPALITIES:
+        nearest, dist = find_nearest_ward(m, active_wards)
+        time_min = round(estimate_travel_time(dist), 1)
+        muni_data.append({
+            'gkz': m['gkz'],
+            'name': m['name'],
+            'population': m['population'],
+            'women_15_44': m['women_15_44'],
+            'lat': m['lat'],
+            'lon': m['lon'],
+            'nearest_ward': nearest,
+            'distance_km': round(dist, 1),
+            'time_min': time_min
+        })
+    
+    # Create GeoJSON with properties
+    features = []
+    muni_lookup = {m['gkz']: m for m in muni_data}
+    
+    for feature in GEOJSON['features']:
+        gkz = feature['properties'].get('iso')
+        muni = muni_lookup.get(gkz)
+        if muni:
+            new_feature = {
+                'type': 'Feature',
+                'geometry': feature['geometry'],
+                'properties': {
+                    'gkz': gkz,
+                    'name': muni['name'],
+                    'population': muni['population'],
+                    'women_15_44': muni['women_15_44'],
+                    'nearest_ward': muni['nearest_ward'],
+                    'distance_km': muni['distance_km'],
+                    'time_min': muni['time_min']
+                }
+            }
+            features.append(new_feature)
+    
+    geojson_data = {
+        'type': 'FeatureCollection',
+        'features': features
+    }
+    
+    # Create temporary files for conversion
+    with tempfile.TemporaryDirectory() as tmpdir:
+        geojson_path = os.path.join(tmpdir, 'data.geojson')
+        gpkg_path = os.path.join(tmpdir, 'maternity_accessibility.gpkg')
+        
+        # Write GeoJSON
+        with open(geojson_path, 'w') as f:
+            json.dump(geojson_data, f)
+        
+        # Convert to GeoPackage using ogr2ogr
+        try:
+            result = subprocess.run(
+                ['ogr2ogr', '-f', 'GPKG', gpkg_path, geojson_path, '-nln', 'municipalities'],
+                capture_output=True,
+                text=True,
+                timeout=30
+            )
+            if result.returncode != 0:
+                # Fall back to GeoJSON if ogr2ogr fails
+                return Response(
+                    json.dumps(geojson_data),
+                    mimetype='application/geo+json',
+                    headers={'Content-Disposition': 'attachment; filename=maternity_accessibility.geojson'}
+                )
+            
+            # Read and return the GeoPackage
+            with open(gpkg_path, 'rb') as f:
+                gpkg_data = f.read()
+            
+            return Response(
+                gpkg_data,
+                mimetype='application/geopackage+sqlite3',
+                headers={'Content-Disposition': 'attachment; filename=maternity_accessibility.gpkg'}
+            )
+        except (subprocess.TimeoutExpired, FileNotFoundError):
+            # Fall back to GeoJSON if ogr2ogr not available or times out
+            return Response(
+                json.dumps(geojson_data),
+                mimetype='application/geo+json',
+                headers={'Content-Disposition': 'attachment; filename=maternity_accessibility.geojson'}
+            )
 
 if __name__ == '__main__':
     init_db()
