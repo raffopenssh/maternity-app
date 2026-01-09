@@ -157,6 +157,23 @@ def calculate_times():
     # Calculate new travel times
     results = []
     for m in MUNICIPALITIES:
+        # If no closures and we have pre-calculated OSRM time, use it
+        if not closed_wards and 'time_min' in m:
+            results.append({
+                'gkz': m['gkz'],
+                'name': m['name'],
+                'population': m['population'],
+                'women_15_44': m.get('women_15_44', 0),
+                'expected_births': m.get('expected_births', 0),
+                'lat': m['lat'],
+                'lon': m['lon'],
+                'nearest_ward': m.get('nearest_ward'),
+                'distance_km': m.get('nearest_dist_km', 0),
+                'time_min': m['time_min']
+            })
+            continue
+            
+        # Otherwise, calculate based on active wards
         min_dist = float('inf')
         nearest = None
         for w in active_wards:
