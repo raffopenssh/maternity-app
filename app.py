@@ -402,32 +402,40 @@ def osrm_status():
 
 @app.route('/api/download/geopackage')
 def download_geopackage():
-    """Download current data as GeoPackage"""
+    """Download current data as GeoPackage with municipalities and wards"""
     closed_param = request.args.get('closed', '')
     closed_wards = set(closed_param.split(',')) if closed_param else set()
     
     # Get active wards
-    active_wards = [w for w in WARDS if w['id'] not in closed_wards]
+    active_wards = [w for w in MATERNITY_WARDS if w['id'] not in closed_wards]
     
     # Calculate current state for all municipalities
     muni_data = []
     for m in MUNICIPALITIES:
-        nearest, dist = find_nearest_ward(m, active_wards)
-        time_min = round(estimate_travel_time(dist), 1)
+        min_dist = float('inf')
+        nearest = None
+        for w in active_wards:
+            if 'lat' in w and 'lon' in w:
+                dist = haversine(m['lat'], m['lon'], w['lat'], w['lon'])
+                if dist < min_dist:
+                    min_dist = dist
+                    nearest = w['id']
+        
+        time_min = round(estimate_travel_time(min_dist), 1)
         muni_data.append({
             'gkz': m['gkz'],
             'name': m['name'],
             'population': m['population'],
-            'women_15_44': m['women_15_44'],
+            'women_15_44': m.get('women_15_44', 0),
             'lat': m['lat'],
             'lon': m['lon'],
             'nearest_ward': nearest,
-            'distance_km': round(dist, 1),
+            'distance_km': round(min_dist, 1),
             'time_min': time_min
         })
     
-    # Create GeoJSON with properties
-    features = []
+    # Create GeoJSON for municipalities
+    muni_features = []
     muni_lookup = {m['gkz']: m for m in muni_data}
     
     for feature in GEOJSON['features']:
@@ -447,37 +455,81 @@ def download_geopackage():
                     'time_min': muni['time_min']
                 }
             }
-            features.append(new_feature)
+            muni_features.append(new_feature)
     
-    geojson_data = {
+    muni_geojson = {
         'type': 'FeatureCollection',
-        'features': features
+        'features': muni_features
+    }
+    
+    # Create GeoJSON for wards (point layer)
+    ward_features = []
+    for w in MATERNITY_WARDS:
+        if not w.get('lat') or not w.get('lon'):
+            continue
+        is_active = w['id'] not in closed_wards
+        ward_features.append({
+            'type': 'Feature',
+            'geometry': {
+                'type': 'Point',
+                'coordinates': [w['lon'], w['lat']]
+            },
+            'properties': {
+                'id': w['id'],
+                'name': w['name'],
+                'beds': w['beds'],
+                'street': w.get('street', ''),
+                'plz': w.get('plz', ''),
+                'city': w.get('city', ''),
+                'active': 1 if is_active else 0,
+                'status': 'aktiv' if is_active else 'geschlossen'
+            }
+        })
+    
+    wards_geojson = {
+        'type': 'FeatureCollection',
+        'features': ward_features
     }
     
     # Create temporary files for conversion
     with tempfile.TemporaryDirectory() as tmpdir:
-        geojson_path = os.path.join(tmpdir, 'data.geojson')
+        muni_geojson_path = os.path.join(tmpdir, 'municipalities.geojson')
+        wards_geojson_path = os.path.join(tmpdir, 'wards.geojson')
         gpkg_path = os.path.join(tmpdir, 'maternity_accessibility.gpkg')
         
-        # Write GeoJSON
-        with open(geojson_path, 'w') as f:
-            json.dump(geojson_data, f)
+        # Write GeoJSON files
+        with open(muni_geojson_path, 'w') as f:
+            json.dump(muni_geojson, f)
+        with open(wards_geojson_path, 'w') as f:
+            json.dump(wards_geojson, f)
         
         # Convert to GeoPackage using ogr2ogr
         try:
+            # Add municipalities layer
             result = subprocess.run(
-                ['ogr2ogr', '-f', 'GPKG', gpkg_path, geojson_path, '-nln', 'municipalities'],
+                ['ogr2ogr', '-f', 'GPKG', gpkg_path, muni_geojson_path, '-nln', 'gemeinden'],
                 capture_output=True,
                 text=True,
                 timeout=30
             )
             if result.returncode != 0:
-                # Fall back to GeoJSON if ogr2ogr fails
-                return Response(
-                    json.dumps(geojson_data),
-                    mimetype='application/geo+json',
-                    headers={'Content-Disposition': 'attachment; filename=maternity_accessibility.geojson'}
-                )
+                raise Exception(f"ogr2ogr failed: {result.stderr}")
+            
+            # Add wards layer to existing GeoPackage
+            result = subprocess.run(
+                ['ogr2ogr', '-f', 'GPKG', '-update', '-append', gpkg_path, wards_geojson_path, '-nln', 'entbindungsstationen'],
+                capture_output=True,
+                text=True,
+                timeout=30
+            )
+            if result.returncode != 0:
+                raise Exception(f"ogr2ogr failed adding wards: {result.stderr}")
+            
+            # Generate filename with simulation info
+            if closed_wards:
+                filename = f'geburtshilfe_simulation_{len(closed_wards)}_geschlossen.gpkg'
+            else:
+                filename = 'geburtshilfe_erreichbarkeit.gpkg'
             
             # Read and return the GeoPackage
             with open(gpkg_path, 'rb') as f:
@@ -486,14 +538,25 @@ def download_geopackage():
             return Response(
                 gpkg_data,
                 mimetype='application/geopackage+sqlite3',
-                headers={'Content-Disposition': 'attachment; filename=maternity_accessibility.gpkg'}
+                headers={'Content-Disposition': f'attachment; filename={filename}'}
             )
-        except (subprocess.TimeoutExpired, FileNotFoundError):
-            # Fall back to GeoJSON if ogr2ogr not available or times out
+        except (subprocess.TimeoutExpired, FileNotFoundError, Exception) as e:
+            # Fall back to GeoJSON if ogr2ogr not available or fails
+            # Combine both layers in a simple structure
+            combined = {
+                'municipalities': muni_geojson,
+                'wards': wards_geojson,
+                'metadata': {
+                    'closed_wards': list(closed_wards),
+                    'active_wards_count': len(active_wards),
+                    'total_wards_count': len(MATERNITY_WARDS)
+                }
+            }
+            filename = 'geburtshilfe_erreichbarkeit.json' if not closed_wards else f'geburtshilfe_simulation_{len(closed_wards)}_geschlossen.json'
             return Response(
-                json.dumps(geojson_data),
-                mimetype='application/geo+json',
-                headers={'Content-Disposition': 'attachment; filename=maternity_accessibility.geojson'}
+                json.dumps(combined),
+                mimetype='application/json',
+                headers={'Content-Disposition': f'attachment; filename={filename}'}
             )
 
 if __name__ == '__main__':
