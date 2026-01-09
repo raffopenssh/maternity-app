@@ -1,0 +1,8370 @@
+{
+  "10101": {
+    "name": "Eisenstadt",
+    "women_15_44": 2878
+  },
+  "10201": {
+    "name": "Rust",
+    "women_15_44": 289
+  },
+  "10301": {
+    "name": "Breitenbrunn am Neusiedler See",
+    "women_15_44": 257
+  },
+  "10302": {
+    "name": "Donnerskirchen",
+    "women_15_44": 289
+  },
+  "10303": {
+    "name": "Großhöflein",
+    "women_15_44": 345
+  },
+  "10304": {
+    "name": "Hornstein",
+    "women_15_44": 522
+  },
+  "10305": {
+    "name": "Klingenbach",
+    "women_15_44": 184
+  },
+  "10306": {
+    "name": "Leithaprodersdorf",
+    "women_15_44": 212
+  },
+  "10307": {
+    "name": "Mörbisch am See",
+    "women_15_44": 299
+  },
+  "10308": {
+    "name": "Müllendorf",
+    "women_15_44": 254
+  },
+  "10309": {
+    "name": "Neufeld an der Leitha",
+    "women_15_44": 596
+  },
+  "10310": {
+    "name": "Oggau am Neusiedler See",
+    "women_15_44": 251
+  },
+  "10311": {
+    "name": "Oslip",
+    "women_15_44": 191
+  },
+  "10312": {
+    "name": "Purbach am Neusiedler See",
+    "women_15_44": 436
+  },
+  "10313": {
+    "name": "Sankt Margarethen im Burgenland",
+    "women_15_44": 402
+  },
+  "10314": {
+    "name": "Schützen am Gebirge",
+    "women_15_44": 215
+  },
+  "10315": {
+    "name": "Siegendorf",
+    "women_15_44": 532
+  },
+  "10316": {
+    "name": "Steinbrunn",
+    "women_15_44": 494
+  },
+  "10317": {
+    "name": "Trausdorf an der Wulka",
+    "women_15_44": 317
+  },
+  "10318": {
+    "name": "Wimpassing an der Leitha",
+    "women_15_44": 302
+  },
+  "10319": {
+    "name": "Wulkaprodersdorf",
+    "women_15_44": 313
+  },
+  "10320": {
+    "name": "Loretto",
+    "women_15_44": 72
+  },
+  "10321": {
+    "name": "Stotzing",
+    "women_15_44": 119
+  },
+  "10322": {
+    "name": "Zillingtal",
+    "women_15_44": 186
+  },
+  "10323": {
+    "name": "Zagersdorf",
+    "women_15_44": 183
+  },
+  "10401": {
+    "name": "Bocksdorf",
+    "women_15_44": 131
+  },
+  "10402": {
+    "name": "Burgauberg-Neudauberg",
+    "women_15_44": 221
+  },
+  "10403": {
+    "name": "Eberau",
+    "women_15_44": 119
+  },
+  "10404": {
+    "name": "Gerersdorf-Sulz",
+    "women_15_44": 143
+  },
+  "10405": {
+    "name": "Güssing",
+    "women_15_44": 464
+  },
+  "10406": {
+    "name": "Güttenbach",
+    "women_15_44": 112
+  },
+  "10407": {
+    "name": "Heiligenbrunn",
+    "women_15_44": 75
+  },
+  "10408": {
+    "name": "Kukmirn",
+    "women_15_44": 271
+  },
+  "10409": {
+    "name": "Neuberg im Burgenland",
+    "women_15_44": 147
+  },
+  "10410": {
+    "name": "Neustift bei Güssing",
+    "women_15_44": 44
+  },
+  "10411": {
+    "name": "Olbendorf",
+    "women_15_44": 211
+  },
+  "10412": {
+    "name": "Ollersdorf im Burgenland",
+    "women_15_44": 124
+  },
+  "10413": {
+    "name": "Sankt Michael im Burgenland",
+    "women_15_44": 140
+  },
+  "10414": {
+    "name": "Stegersbach",
+    "women_15_44": 437
+  },
+  "10415": {
+    "name": "Stinatz",
+    "women_15_44": 168
+  },
+  "10416": {
+    "name": "Strem",
+    "women_15_44": 103
+  },
+  "10417": {
+    "name": "Tobaj",
+    "women_15_44": 201
+  },
+  "10418": {
+    "name": "Hackerberg",
+    "women_15_44": 59
+  },
+  "10419": {
+    "name": "Wörterberg",
+    "women_15_44": 87
+  },
+  "10420": {
+    "name": "Großmürbisch",
+    "women_15_44": 21
+  },
+  "10421": {
+    "name": "Inzenhof",
+    "women_15_44": 43
+  },
+  "10422": {
+    "name": "Kleinmürbisch",
+    "women_15_44": 35
+  },
+  "10423": {
+    "name": "Tschanigraben",
+    "women_15_44": 6
+  },
+  "10424": {
+    "name": "Heugraben",
+    "women_15_44": 23
+  },
+  "10425": {
+    "name": "Rohr im Burgenland",
+    "women_15_44": 50
+  },
+  "10426": {
+    "name": "Bildein",
+    "women_15_44": 49
+  },
+  "10427": {
+    "name": "Rauchwart",
+    "women_15_44": 67
+  },
+  "10428": {
+    "name": "Moschendorf",
+    "women_15_44": 46
+  },
+  "10501": {
+    "name": "Deutsch Kaltenbrunn",
+    "women_15_44": 250
+  },
+  "10502": {
+    "name": "Eltendorf",
+    "women_15_44": 109
+  },
+  "10503": {
+    "name": "Heiligenkreuz im Lafnitztal",
+    "women_15_44": 170
+  },
+  "10504": {
+    "name": "Jennersdorf",
+    "women_15_44": 591
+  },
+  "10505": {
+    "name": "Minihof-Liebau",
+    "women_15_44": 147
+  },
+  "10506": {
+    "name": "Mogersdorf",
+    "women_15_44": 170
+  },
+  "10507": {
+    "name": "Neuhaus am Klausenbach",
+    "women_15_44": 115
+  },
+  "10508": {
+    "name": "Rudersdorf",
+    "women_15_44": 362
+  },
+  "10509": {
+    "name": "Sankt Martin an der Raab",
+    "women_15_44": 262
+  },
+  "10510": {
+    "name": "Weichselbaum",
+    "women_15_44": 86
+  },
+  "10511": {
+    "name": "Königsdorf",
+    "women_15_44": 112
+  },
+  "10512": {
+    "name": "Mühlgraben",
+    "women_15_44": 52
+  },
+  "10601": {
+    "name": "Draßburg",
+    "women_15_44": 176
+  },
+  "10602": {
+    "name": "Forchtenstein",
+    "women_15_44": 431
+  },
+  "10603": {
+    "name": "Hirm",
+    "women_15_44": 188
+  },
+  "10604": {
+    "name": "Loipersbach im Burgenland",
+    "women_15_44": 188
+  },
+  "10605": {
+    "name": "Marz",
+    "women_15_44": 326
+  },
+  "10606": {
+    "name": "Mattersburg",
+    "women_15_44": 1341
+  },
+  "10607": {
+    "name": "Neudörfl",
+    "women_15_44": 904
+  },
+  "10608": {
+    "name": "Pöttelsdorf",
+    "women_15_44": 130
+  },
+  "10609": {
+    "name": "Pöttsching",
+    "women_15_44": 512
+  },
+  "10610": {
+    "name": "Rohrbach bei Mattersburg",
+    "women_15_44": 446
+  },
+  "10611": {
+    "name": "Bad Sauerbrunn",
+    "women_15_44": 390
+  },
+  "10612": {
+    "name": "Schattendorf",
+    "women_15_44": 388
+  },
+  "10613": {
+    "name": "Sieggraben",
+    "women_15_44": 181
+  },
+  "10614": {
+    "name": "Sigleß",
+    "women_15_44": 184
+  },
+  "10615": {
+    "name": "Wiesen",
+    "women_15_44": 458
+  },
+  "10616": {
+    "name": "Antau",
+    "women_15_44": 152
+  },
+  "10617": {
+    "name": "Baumgarten",
+    "women_15_44": 147
+  },
+  "10618": {
+    "name": "Zemendorf-Stöttera",
+    "women_15_44": 231
+  },
+  "10619": {
+    "name": "Krensdorf",
+    "women_15_44": 104
+  },
+  "10701": {
+    "name": "Andau",
+    "women_15_44": 306
+  },
+  "10702": {
+    "name": "Apetlon",
+    "women_15_44": 231
+  },
+  "10703": {
+    "name": "Bruckneudorf",
+    "women_15_44": 582
+  },
+  "10704": {
+    "name": "Deutsch Jahrndorf",
+    "women_15_44": 102
+  },
+  "10705": {
+    "name": "Frauenkirchen",
+    "women_15_44": 452
+  },
+  "10706": {
+    "name": "Gattendorf",
+    "women_15_44": 264
+  },
+  "10707": {
+    "name": "Gols",
+    "women_15_44": 653
+  },
+  "10708": {
+    "name": "Halbturn",
+    "women_15_44": 260
+  },
+  "10709": {
+    "name": "Illmitz",
+    "women_15_44": 319
+  },
+  "10710": {
+    "name": "Jois",
+    "women_15_44": 256
+  },
+  "10711": {
+    "name": "Kittsee",
+    "women_15_44": 660
+  },
+  "10712": {
+    "name": "Mönchhof",
+    "women_15_44": 333
+  },
+  "10713": {
+    "name": "Neusiedl am See",
+    "women_15_44": 1587
+  },
+  "10714": {
+    "name": "Nickelsdorf",
+    "women_15_44": 272
+  },
+  "10715": {
+    "name": "Pama",
+    "women_15_44": 222
+  },
+  "10716": {
+    "name": "Pamhagen",
+    "women_15_44": 210
+  },
+  "10717": {
+    "name": "Parndorf",
+    "women_15_44": 1044
+  },
+  "10718": {
+    "name": "Podersdorf am See",
+    "women_15_44": 305
+  },
+  "10719": {
+    "name": "Sankt Andrä am Zicksee",
+    "women_15_44": 194
+  },
+  "10720": {
+    "name": "Tadten",
+    "women_15_44": 156
+  },
+  "10721": {
+    "name": "Wallern im Burgenland",
+    "women_15_44": 222
+  },
+  "10722": {
+    "name": "Weiden am See",
+    "women_15_44": 396
+  },
+  "10723": {
+    "name": "Winden am See",
+    "women_15_44": 216
+  },
+  "10724": {
+    "name": "Zurndorf",
+    "women_15_44": 321
+  },
+  "10725": {
+    "name": "Neudorf",
+    "women_15_44": 155
+  },
+  "10726": {
+    "name": "Potzneusiedl",
+    "women_15_44": 111
+  },
+  "10727": {
+    "name": "Edelstal",
+    "women_15_44": 125
+  },
+  "10801": {
+    "name": "Deutschkreutz",
+    "women_15_44": 446
+  },
+  "10802": {
+    "name": "Draßmarkt",
+    "women_15_44": 202
+  },
+  "10803": {
+    "name": "Frankenau-Unterpullendorf",
+    "women_15_44": 140
+  },
+  "10804": {
+    "name": "Großwarasdorf",
+    "women_15_44": 157
+  },
+  "10805": {
+    "name": "Horitschon",
+    "women_15_44": 279
+  },
+  "10806": {
+    "name": "Kaisersdorf",
+    "women_15_44": 83
+  },
+  "10807": {
+    "name": "Kobersdorf",
+    "women_15_44": 278
+  },
+  "10808": {
+    "name": "Lackenbach",
+    "women_15_44": 163
+  },
+  "10809": {
+    "name": "Lockenhaus",
+    "women_15_44": 321
+  },
+  "10810": {
+    "name": "Lutzmannsburg",
+    "women_15_44": 127
+  },
+  "10811": {
+    "name": "Mannersdorf an der Rabnitz",
+    "women_15_44": 243
+  },
+  "10812": {
+    "name": "Markt Sankt Martin",
+    "women_15_44": 204
+  },
+  "10813": {
+    "name": "Neckenmarkt",
+    "women_15_44": 243
+  },
+  "10814": {
+    "name": "Neutal",
+    "women_15_44": 179
+  },
+  "10815": {
+    "name": "Nikitsch",
+    "women_15_44": 151
+  },
+  "10816": {
+    "name": "Oberpullendorf",
+    "women_15_44": 555
+  },
+  "10817": {
+    "name": "Pilgersdorf",
+    "women_15_44": 207
+  },
+  "10818": {
+    "name": "Piringsdorf",
+    "women_15_44": 118
+  },
+  "10819": {
+    "name": "Raiding",
+    "women_15_44": 137
+  },
+  "10820": {
+    "name": "Ritzing",
+    "women_15_44": 120
+  },
+  "10821": {
+    "name": "Steinberg-Dörfl",
+    "women_15_44": 201
+  },
+  "10822": {
+    "name": "Stoob",
+    "women_15_44": 210
+  },
+  "10823": {
+    "name": "Weppersdorf",
+    "women_15_44": 334
+  },
+  "10824": {
+    "name": "Lackendorf",
+    "women_15_44": 88
+  },
+  "10825": {
+    "name": "Unterfrauenhaid",
+    "women_15_44": 105
+  },
+  "10826": {
+    "name": "Unterrabnitz-Schwendgraben",
+    "women_15_44": 99
+  },
+  "10827": {
+    "name": "Weingraben",
+    "women_15_44": 54
+  },
+  "10828": {
+    "name": "Oberloisdorf",
+    "women_15_44": 120
+  },
+  "10901": {
+    "name": "Bad Tatzmannsdorf",
+    "women_15_44": 266
+  },
+  "10902": {
+    "name": "Bernstein",
+    "women_15_44": 295
+  },
+  "10903": {
+    "name": "Deutsch Schützen-Eisenberg",
+    "women_15_44": 122
+  },
+  "10904": {
+    "name": "Grafenschachen",
+    "women_15_44": 191
+  },
+  "10905": {
+    "name": "Großpetersdorf",
+    "women_15_44": 562
+  },
+  "10906": {
+    "name": "Hannersdorf",
+    "women_15_44": 92
+  },
+  "10907": {
+    "name": "Kemeten",
+    "women_15_44": 250
+  },
+  "10908": {
+    "name": "Kohfidisch",
+    "women_15_44": 189
+  },
+  "10909": {
+    "name": "Litzelsdorf",
+    "women_15_44": 172
+  },
+  "10910": {
+    "name": "Loipersdorf-Kitzladen",
+    "women_15_44": 241
+  },
+  "10911": {
+    "name": "Mariasdorf",
+    "women_15_44": 168
+  },
+  "10912": {
+    "name": "Markt Allhau",
+    "women_15_44": 339
+  },
+  "10913": {
+    "name": "Markt Neuhodis",
+    "women_15_44": 68
+  },
+  "10914": {
+    "name": "Mischendorf",
+    "women_15_44": 167
+  },
+  "10915": {
+    "name": "Oberdorf im Burgenland",
+    "women_15_44": 130
+  },
+  "10916": {
+    "name": "Oberschützen",
+    "women_15_44": 416
+  },
+  "10917": {
+    "name": "Oberwart",
+    "women_15_44": 1364
+  },
+  "10918": {
+    "name": "Pinkafeld",
+    "women_15_44": 981
+  },
+  "10919": {
+    "name": "Rechnitz",
+    "women_15_44": 421
+  },
+  "10920": {
+    "name": "Riedlingsdorf",
+    "women_15_44": 248
+  },
+  "10921": {
+    "name": "Rotenturm an der Pinka",
+    "women_15_44": 215
+  },
+  "10922": {
+    "name": "Schachendorf",
+    "women_15_44": 91
+  },
+  "10923": {
+    "name": "Stadtschlaining",
+    "women_15_44": 302
+  },
+  "10924": {
+    "name": "Unterkohlstätten",
+    "women_15_44": 144
+  },
+  "10925": {
+    "name": "Unterwart",
+    "women_15_44": 161
+  },
+  "10926": {
+    "name": "Weiden bei Rechnitz",
+    "women_15_44": 92
+  },
+  "10927": {
+    "name": "Wiesfleck",
+    "women_15_44": 202
+  },
+  "10928": {
+    "name": "Wolfau",
+    "women_15_44": 260
+  },
+  "10929": {
+    "name": "Neustift an der Lafnitz",
+    "women_15_44": 158
+  },
+  "10930": {
+    "name": "Jabing",
+    "women_15_44": 95
+  },
+  "10931": {
+    "name": "Badersdorf",
+    "women_15_44": 37
+  },
+  "10932": {
+    "name": "Schandorf",
+    "women_15_44": 37
+  },
+  "20101": {
+    "name": "Klagenfurt am Wörthersee",
+    "women_15_44": 19115
+  },
+  "20201": {
+    "name": "Villach",
+    "women_15_44": 11566
+  },
+  "20302": {
+    "name": "Dellach",
+    "women_15_44": 161
+  },
+  "20305": {
+    "name": "Hermagor-Pressegger See",
+    "women_15_44": 991
+  },
+  "20306": {
+    "name": "Kirchbach",
+    "women_15_44": 359
+  },
+  "20307": {
+    "name": "Kötschach-Mauthen",
+    "women_15_44": 466
+  },
+  "20316": {
+    "name": "Sankt Stefan im Gailtal",
+    "women_15_44": 205
+  },
+  "20320": {
+    "name": "Gitschtal",
+    "women_15_44": 172
+  },
+  "20321": {
+    "name": "Lesachtal",
+    "women_15_44": 206
+  },
+  "20402": {
+    "name": "Ebenthal in Kärnten",
+    "women_15_44": 1375
+  },
+  "20403": {
+    "name": "Feistritz im Rosental",
+    "women_15_44": 356
+  },
+  "20405": {
+    "name": "Ferlach",
+    "women_15_44": 1091
+  },
+  "20409": {
+    "name": "Grafenstein",
+    "women_15_44": 543
+  },
+  "20412": {
+    "name": "Keutschach am See",
+    "women_15_44": 325
+  },
+  "20414": {
+    "name": "Köttmannsdorf",
+    "women_15_44": 495
+  },
+  "20415": {
+    "name": "Krumpendorf am Wörthersee",
+    "women_15_44": 534
+  },
+  "20416": {
+    "name": "Ludmannsdorf",
+    "women_15_44": 279
+  },
+  "20417": {
+    "name": "Maria Rain",
+    "women_15_44": 459
+  },
+  "20418": {
+    "name": "Maria Saal",
+    "women_15_44": 633
+  },
+  "20419": {
+    "name": "Maria Wörth",
+    "women_15_44": 247
+  },
+  "20421": {
+    "name": "Moosburg",
+    "women_15_44": 736
+  },
+  "20424": {
+    "name": "Pörtschach am Wörther See",
+    "women_15_44": 448
+  },
+  "20425": {
+    "name": "Poggersdorf",
+    "women_15_44": 552
+  },
+  "20428": {
+    "name": "Sankt Margareten im Rosental",
+    "women_15_44": 165
+  },
+  "20432": {
+    "name": "Schiefling am Wörthersee",
+    "women_15_44": 407
+  },
+  "20435": {
+    "name": "Techelsberg am Wörther See",
+    "women_15_44": 343
+  },
+  "20441": {
+    "name": "Zell",
+    "women_15_44": 89
+  },
+  "20442": {
+    "name": "Magdalensberg",
+    "women_15_44": 595
+  },
+  "20501": {
+    "name": "Althofen",
+    "women_15_44": 859
+  },
+  "20502": {
+    "name": "Brückl",
+    "women_15_44": 437
+  },
+  "20503": {
+    "name": "Deutsch-Griffen",
+    "women_15_44": 111
+  },
+  "20504": {
+    "name": "Eberstein",
+    "women_15_44": 183
+  },
+  "20505": {
+    "name": "Friesach",
+    "women_15_44": 716
+  },
+  "20506": {
+    "name": "Glödnitz",
+    "women_15_44": 126
+  },
+  "20508": {
+    "name": "Gurk",
+    "women_15_44": 180
+  },
+  "20509": {
+    "name": "Guttaring",
+    "women_15_44": 219
+  },
+  "20511": {
+    "name": "Hüttenberg",
+    "women_15_44": 159
+  },
+  "20512": {
+    "name": "Kappel am Krappfeld",
+    "women_15_44": 319
+  },
+  "20513": {
+    "name": "Klein Sankt Paul",
+    "women_15_44": 286
+  },
+  "20515": {
+    "name": "Liebenfels",
+    "women_15_44": 580
+  },
+  "20518": {
+    "name": "Metnitz",
+    "women_15_44": 240
+  },
+  "20519": {
+    "name": "Micheldorf",
+    "women_15_44": 144
+  },
+  "20520": {
+    "name": "Mölbling",
+    "women_15_44": 225
+  },
+  "20523": {
+    "name": "Sankt Georgen am Längsee",
+    "women_15_44": 581
+  },
+  "20527": {
+    "name": "Sankt Veit an der Glan",
+    "women_15_44": 2024
+  },
+  "20530": {
+    "name": "Straßburg",
+    "women_15_44": 308
+  },
+  "20531": {
+    "name": "Weitensfeld im Gurktal",
+    "women_15_44": 283
+  },
+  "20534": {
+    "name": "Frauenstein",
+    "women_15_44": 567
+  },
+  "20601": {
+    "name": "Bad Kleinkirchheim",
+    "women_15_44": 223
+  },
+  "20602": {
+    "name": "Baldramsdorf",
+    "women_15_44": 311
+  },
+  "20603": {
+    "name": "Berg im Drautal",
+    "women_15_44": 186
+  },
+  "20604": {
+    "name": "Dellach im Drautal",
+    "women_15_44": 235
+  },
+  "20605": {
+    "name": "Großkirchheim",
+    "women_15_44": 201
+  },
+  "20607": {
+    "name": "Flattach",
+    "women_15_44": 182
+  },
+  "20608": {
+    "name": "Gmünd in Kärnten",
+    "women_15_44": 413
+  },
+  "20609": {
+    "name": "Greifenburg",
+    "women_15_44": 263
+  },
+  "20610": {
+    "name": "Heiligenblut am Großglockner",
+    "women_15_44": 142
+  },
+  "20611": {
+    "name": "Irschen",
+    "women_15_44": 305
+  },
+  "20613": {
+    "name": "Kleblach-Lind",
+    "women_15_44": 184
+  },
+  "20616": {
+    "name": "Lendorf",
+    "women_15_44": 295
+  },
+  "20618": {
+    "name": "Mallnitz",
+    "women_15_44": 102
+  },
+  "20619": {
+    "name": "Malta",
+    "women_15_44": 315
+  },
+  "20620": {
+    "name": "Millstatt am See",
+    "women_15_44": 489
+  },
+  "20622": {
+    "name": "Mörtschach",
+    "women_15_44": 127
+  },
+  "20624": {
+    "name": "Mühldorf",
+    "women_15_44": 176
+  },
+  "20625": {
+    "name": "Oberdrauburg",
+    "women_15_44": 202
+  },
+  "20627": {
+    "name": "Obervellach",
+    "women_15_44": 314
+  },
+  "20630": {
+    "name": "Radenthein",
+    "women_15_44": 867
+  },
+  "20631": {
+    "name": "Rangersdorf",
+    "women_15_44": 315
+  },
+  "20632": {
+    "name": "Rennweg am Katschberg",
+    "women_15_44": 261
+  },
+  "20633": {
+    "name": "Sachsenburg",
+    "women_15_44": 237
+  },
+  "20634": {
+    "name": "Seeboden am Millstätter See",
+    "women_15_44": 990
+  },
+  "20635": {
+    "name": "Spittal an der Drau",
+    "women_15_44": 2559
+  },
+  "20636": {
+    "name": "Stall",
+    "women_15_44": 244
+  },
+  "20637": {
+    "name": "Steinfeld",
+    "women_15_44": 307
+  },
+  "20638": {
+    "name": "Trebesing",
+    "women_15_44": 178
+  },
+  "20639": {
+    "name": "Weißensee",
+    "women_15_44": 106
+  },
+  "20640": {
+    "name": "Winklern",
+    "women_15_44": 190
+  },
+  "20642": {
+    "name": "Krems in Kärnten",
+    "women_15_44": 226
+  },
+  "20643": {
+    "name": "Lurnfeld",
+    "women_15_44": 445
+  },
+  "20644": {
+    "name": "Reißeck",
+    "women_15_44": 302
+  },
+  "20701": {
+    "name": "Afritz am See",
+    "women_15_44": 222
+  },
+  "20702": {
+    "name": "Arnoldstein",
+    "women_15_44": 1158
+  },
+  "20703": {
+    "name": "Arriach",
+    "women_15_44": 195
+  },
+  "20705": {
+    "name": "Bad Bleiberg",
+    "women_15_44": 300
+  },
+  "20707": {
+    "name": "Feistritz an der Gail",
+    "women_15_44": 115
+  },
+  "20708": {
+    "name": "Feld am See",
+    "women_15_44": 147
+  },
+  "20710": {
+    "name": "Ferndorf",
+    "women_15_44": 277
+  },
+  "20711": {
+    "name": "Finkenstein am Faaker See",
+    "women_15_44": 1592
+  },
+  "20712": {
+    "name": "Fresach",
+    "women_15_44": 175
+  },
+  "20713": {
+    "name": "Hohenthurn",
+    "women_15_44": 177
+  },
+  "20719": {
+    "name": "Nötsch im Gailtal",
+    "women_15_44": 365
+  },
+  "20720": {
+    "name": "Paternion",
+    "women_15_44": 959
+  },
+  "20721": {
+    "name": "Rosegg",
+    "women_15_44": 333
+  },
+  "20722": {
+    "name": "Sankt Jakob im Rosental",
+    "women_15_44": 622
+  },
+  "20723": {
+    "name": "Stockenboi",
+    "women_15_44": 233
+  },
+  "20724": {
+    "name": "Treffen am Ossiacher See",
+    "women_15_44": 648
+  },
+  "20725": {
+    "name": "Velden am Wörther See",
+    "women_15_44": 1336
+  },
+  "20726": {
+    "name": "Weißenstein",
+    "women_15_44": 445
+  },
+  "20727": {
+    "name": "Wernberg",
+    "women_15_44": 910
+  },
+  "20801": {
+    "name": "Bleiburg",
+    "women_15_44": 652
+  },
+  "20802": {
+    "name": "Diex",
+    "women_15_44": 129
+  },
+  "20803": {
+    "name": "Eberndorf",
+    "women_15_44": 942
+  },
+  "20804": {
+    "name": "Eisenkappel-Vellach",
+    "women_15_44": 306
+  },
+  "20805": {
+    "name": "Feistritz ob Bleiburg",
+    "women_15_44": 374
+  },
+  "20806": {
+    "name": "Gallizien",
+    "women_15_44": 302
+  },
+  "20807": {
+    "name": "Globasnitz",
+    "women_15_44": 258
+  },
+  "20808": {
+    "name": "Griffen",
+    "women_15_44": 524
+  },
+  "20810": {
+    "name": "Neuhaus",
+    "women_15_44": 154
+  },
+  "20812": {
+    "name": "Ruden",
+    "women_15_44": 248
+  },
+  "20813": {
+    "name": "Sankt Kanzian am Klopeiner See",
+    "women_15_44": 759
+  },
+  "20815": {
+    "name": "Sittersdorf",
+    "women_15_44": 292
+  },
+  "20817": {
+    "name": "Völkermarkt",
+    "women_15_44": 1781
+  },
+  "20901": {
+    "name": "Bad Sankt Leonhard im Lavanttal",
+    "women_15_44": 615
+  },
+  "20905": {
+    "name": "Frantschach-Sankt Gertraud",
+    "women_15_44": 350
+  },
+  "20909": {
+    "name": "Lavamünd",
+    "women_15_44": 415
+  },
+  "20911": {
+    "name": "Preitenegg",
+    "women_15_44": 124
+  },
+  "20912": {
+    "name": "Reichenfels",
+    "women_15_44": 250
+  },
+  "20913": {
+    "name": "Sankt Andrä",
+    "women_15_44": 1501
+  },
+  "20914": {
+    "name": "Sankt Georgen im Lavanttal",
+    "women_15_44": 307
+  },
+  "20918": {
+    "name": "Sankt Paul im Lavanttal",
+    "women_15_44": 484
+  },
+  "20923": {
+    "name": "Wolfsberg",
+    "women_15_44": 3989
+  },
+  "21001": {
+    "name": "Albeck",
+    "women_15_44": 144
+  },
+  "21002": {
+    "name": "Feldkirchen in Kärnten",
+    "women_15_44": 2311
+  },
+  "21003": {
+    "name": "Glanegg",
+    "women_15_44": 254
+  },
+  "21004": {
+    "name": "Gnesau",
+    "women_15_44": 159
+  },
+  "21005": {
+    "name": "Himmelberg",
+    "women_15_44": 363
+  },
+  "21006": {
+    "name": "Ossiach",
+    "women_15_44": 104
+  },
+  "21007": {
+    "name": "Reichenau",
+    "women_15_44": 237
+  },
+  "21008": {
+    "name": "Sankt Urban",
+    "women_15_44": 247
+  },
+  "21009": {
+    "name": "Steindorf am Ossiacher See",
+    "women_15_44": 579
+  },
+  "21010": {
+    "name": "Steuerberg",
+    "women_15_44": 251
+  },
+  "30101": {
+    "name": "Krems an der Donau",
+    "women_15_44": 4448
+  },
+  "30201": {
+    "name": "Sankt Pölten",
+    "women_15_44": 11017
+  },
+  "30301": {
+    "name": "Waidhofen an der Ybbs",
+    "women_15_44": 1779
+  },
+  "30401": {
+    "name": "Wiener Neustadt",
+    "women_15_44": 9607
+  },
+  "30501": {
+    "name": "Allhartsberg",
+    "women_15_44": 395
+  },
+  "30502": {
+    "name": "Amstetten",
+    "women_15_44": 4246
+  },
+  "30503": {
+    "name": "Ardagger",
+    "women_15_44": 636
+  },
+  "30504": {
+    "name": "Aschbach-Markt",
+    "women_15_44": 664
+  },
+  "30506": {
+    "name": "Behamberg",
+    "women_15_44": 566
+  },
+  "30507": {
+    "name": "Biberbach",
+    "women_15_44": 422
+  },
+  "30508": {
+    "name": "Ennsdorf",
+    "women_15_44": 628
+  },
+  "30509": {
+    "name": "Ernsthofen",
+    "women_15_44": 410
+  },
+  "30510": {
+    "name": "Ertl",
+    "women_15_44": 224
+  },
+  "30511": {
+    "name": "Euratsfeld",
+    "women_15_44": 527
+  },
+  "30512": {
+    "name": "Ferschnitz",
+    "women_15_44": 351
+  },
+  "30514": {
+    "name": "Haag",
+    "women_15_44": 1040
+  },
+  "30515": {
+    "name": "Haidershofen",
+    "women_15_44": 603
+  },
+  "30516": {
+    "name": "Hollenstein an der Ybbs",
+    "women_15_44": 273
+  },
+  "30517": {
+    "name": "Kematen an der Ybbs",
+    "women_15_44": 486
+  },
+  "30520": {
+    "name": "Neuhofen an der Ybbs",
+    "women_15_44": 564
+  },
+  "30521": {
+    "name": "Neustadtl an der Donau",
+    "women_15_44": 410
+  },
+  "30522": {
+    "name": "Oed-Oehling",
+    "women_15_44": 427
+  },
+  "30524": {
+    "name": "Opponitz",
+    "women_15_44": 146
+  },
+  "30526": {
+    "name": "Sankt Georgen am Reith",
+    "women_15_44": 82
+  },
+  "30527": {
+    "name": "Sankt Georgen am Ybbsfelde",
+    "women_15_44": 490
+  },
+  "30529": {
+    "name": "Sankt Pantaleon-Erla",
+    "women_15_44": 430
+  },
+  "30530": {
+    "name": "Sankt Peter in der Au",
+    "women_15_44": 857
+  },
+  "30531": {
+    "name": "Sankt Valentin",
+    "women_15_44": 1545
+  },
+  "30532": {
+    "name": "Seitenstetten",
+    "women_15_44": 572
+  },
+  "30533": {
+    "name": "Sonntagberg",
+    "women_15_44": 613
+  },
+  "30534": {
+    "name": "Strengberg",
+    "women_15_44": 402
+  },
+  "30536": {
+    "name": "Viehdorf",
+    "women_15_44": 225
+  },
+  "30538": {
+    "name": "Wallsee-Sindelburg",
+    "women_15_44": 372
+  },
+  "30539": {
+    "name": "Weistrach",
+    "women_15_44": 465
+  },
+  "30541": {
+    "name": "Winklarn",
+    "women_15_44": 320
+  },
+  "30542": {
+    "name": "Wolfsbach",
+    "women_15_44": 394
+  },
+  "30543": {
+    "name": "Ybbsitz",
+    "women_15_44": 544
+  },
+  "30544": {
+    "name": "Zeillern",
+    "women_15_44": 332
+  },
+  "30601": {
+    "name": "Alland",
+    "women_15_44": 431
+  },
+  "30602": {
+    "name": "Altenmarkt an der Triesting",
+    "women_15_44": 358
+  },
+  "30603": {
+    "name": "Bad Vöslau",
+    "women_15_44": 2049
+  },
+  "30604": {
+    "name": "Baden",
+    "women_15_44": 4118
+  },
+  "30605": {
+    "name": "Berndorf",
+    "women_15_44": 1468
+  },
+  "30607": {
+    "name": "Ebreichsdorf",
+    "women_15_44": 2136
+  },
+  "30608": {
+    "name": "Enzesfeld-Lindabrunn",
+    "women_15_44": 701
+  },
+  "30609": {
+    "name": "Furth an der Triesting",
+    "women_15_44": 143
+  },
+  "30612": {
+    "name": "Günselsdorf",
+    "women_15_44": 296
+  },
+  "30613": {
+    "name": "Heiligenkreuz",
+    "women_15_44": 240
+  },
+  "30614": {
+    "name": "Hernstein",
+    "women_15_44": 223
+  },
+  "30615": {
+    "name": "Hirtenberg",
+    "women_15_44": 405
+  },
+  "30616": {
+    "name": "Klausen-Leopoldsdorf",
+    "women_15_44": 310
+  },
+  "30618": {
+    "name": "Kottingbrunn",
+    "women_15_44": 1197
+  },
+  "30620": {
+    "name": "Leobersdorf",
+    "women_15_44": 1041
+  },
+  "30621": {
+    "name": "Mitterndorf an der Fischa",
+    "women_15_44": 646
+  },
+  "30623": {
+    "name": "Oberwaltersdorf",
+    "women_15_44": 938
+  },
+  "30625": {
+    "name": "Pfaffstätten",
+    "women_15_44": 542
+  },
+  "30626": {
+    "name": "Pottendorf",
+    "women_15_44": 1340
+  },
+  "30627": {
+    "name": "Pottenstein",
+    "women_15_44": 531
+  },
+  "30629": {
+    "name": "Reisenberg",
+    "women_15_44": 268
+  },
+  "30631": {
+    "name": "Schönau an der Triesting",
+    "women_15_44": 357
+  },
+  "30633": {
+    "name": "Seibersdorf",
+    "women_15_44": 296
+  },
+  "30635": {
+    "name": "Sooß",
+    "women_15_44": 162
+  },
+  "30636": {
+    "name": "Tattendorf",
+    "women_15_44": 231
+  },
+  "30637": {
+    "name": "Teesdorf",
+    "women_15_44": 325
+  },
+  "30639": {
+    "name": "Traiskirchen",
+    "women_15_44": 3230
+  },
+  "30641": {
+    "name": "Trumau",
+    "women_15_44": 677
+  },
+  "30645": {
+    "name": "Weissenbach an der Triesting",
+    "women_15_44": 298
+  },
+  "30646": {
+    "name": "Blumau-Neurißhof",
+    "women_15_44": 349
+  },
+  "30701": {
+    "name": "Au am Leithaberge",
+    "women_15_44": 136
+  },
+  "30702": {
+    "name": "Bad Deutsch-Altenburg",
+    "women_15_44": 347
+  },
+  "30703": {
+    "name": "Berg",
+    "women_15_44": 166
+  },
+  "30704": {
+    "name": "Bruck an der Leitha",
+    "women_15_44": 1576
+  },
+  "30706": {
+    "name": "Enzersdorf an der Fischa",
+    "women_15_44": 618
+  },
+  "30708": {
+    "name": "Göttlesbrunn-Arbesthal",
+    "women_15_44": 244
+  },
+  "30709": {
+    "name": "Götzendorf an der Leitha",
+    "women_15_44": 390
+  },
+  "30710": {
+    "name": "Hainburg an der Donau",
+    "women_15_44": 1198
+  },
+  "30711": {
+    "name": "Haslau-Maria Ellend",
+    "women_15_44": 325
+  },
+  "30712": {
+    "name": "Höflein",
+    "women_15_44": 198
+  },
+  "30713": {
+    "name": "Hof am Leithaberge",
+    "women_15_44": 288
+  },
+  "30715": {
+    "name": "Hundsheim",
+    "women_15_44": 112
+  },
+  "30716": {
+    "name": "Mannersdorf am Leithagebirge",
+    "women_15_44": 753
+  },
+  "30718": {
+    "name": "Petronell-Carnuntum",
+    "women_15_44": 179
+  },
+  "30719": {
+    "name": "Prellenkirchen",
+    "women_15_44": 266
+  },
+  "30721": {
+    "name": "Rohrau",
+    "women_15_44": 250
+  },
+  "30722": {
+    "name": "Scharndorf",
+    "women_15_44": 184
+  },
+  "30724": {
+    "name": "Sommerein",
+    "women_15_44": 405
+  },
+  "30726": {
+    "name": "Trautmannsdorf an der Leitha",
+    "women_15_44": 461
+  },
+  "30728": {
+    "name": "Wolfsthal",
+    "women_15_44": 224
+  },
+  "30729": {
+    "name": "Ebergassing",
+    "women_15_44": 849
+  },
+  "30730": {
+    "name": "Fischamend",
+    "women_15_44": 1046
+  },
+  "30731": {
+    "name": "Gramatneusiedl",
+    "women_15_44": 702
+  },
+  "30732": {
+    "name": "Himberg",
+    "women_15_44": 1432
+  },
+  "30733": {
+    "name": "Klein-Neusiedl",
+    "women_15_44": 164
+  },
+  "30734": {
+    "name": "Lanzendorf",
+    "women_15_44": 343
+  },
+  "30735": {
+    "name": "Leopoldsdorf",
+    "women_15_44": 923
+  },
+  "30736": {
+    "name": "Maria-Lanzendorf",
+    "women_15_44": 354
+  },
+  "30737": {
+    "name": "Moosbrunn",
+    "women_15_44": 293
+  },
+  "30738": {
+    "name": "Rauchenwarth",
+    "women_15_44": 156
+  },
+  "30739": {
+    "name": "Schwadorf",
+    "women_15_44": 473
+  },
+  "30740": {
+    "name": "Schwechat",
+    "women_15_44": 4053
+  },
+  "30741": {
+    "name": "Zwölfaxing",
+    "women_15_44": 290
+  },
+  "30801": {
+    "name": "Aderklaa",
+    "women_15_44": 52
+  },
+  "30802": {
+    "name": "Andlersdorf",
+    "women_15_44": 29
+  },
+  "30803": {
+    "name": "Angern an der March",
+    "women_15_44": 588
+  },
+  "30804": {
+    "name": "Auersthal",
+    "women_15_44": 346
+  },
+  "30805": {
+    "name": "Bad Pirawarth",
+    "women_15_44": 275
+  },
+  "30808": {
+    "name": "Deutsch-Wagram",
+    "women_15_44": 1718
+  },
+  "30810": {
+    "name": "Drösing",
+    "women_15_44": 166
+  },
+  "30811": {
+    "name": "Dürnkrut",
+    "women_15_44": 355
+  },
+  "30812": {
+    "name": "Ebenthal",
+    "women_15_44": 143
+  },
+  "30813": {
+    "name": "Eckartsau",
+    "women_15_44": 224
+  },
+  "30814": {
+    "name": "Engelhartstetten",
+    "women_15_44": 373
+  },
+  "30817": {
+    "name": "Gänserndorf",
+    "women_15_44": 2326
+  },
+  "30819": {
+    "name": "Glinzendorf",
+    "women_15_44": 63
+  },
+  "30821": {
+    "name": "Groß-Enzersdorf",
+    "women_15_44": 2091
+  },
+  "30822": {
+    "name": "Großhofen",
+    "women_15_44": 16
+  },
+  "30824": {
+    "name": "Groß-Schweinbarth",
+    "women_15_44": 238
+  },
+  "30825": {
+    "name": "Haringsee",
+    "women_15_44": 186
+  },
+  "30826": {
+    "name": "Hauskirchen",
+    "women_15_44": 189
+  },
+  "30827": {
+    "name": "Hohenau an der March",
+    "women_15_44": 426
+  },
+  "30828": {
+    "name": "Hohenruppersdorf",
+    "women_15_44": 167
+  },
+  "30829": {
+    "name": "Jedenspeigen",
+    "women_15_44": 163
+  },
+  "30830": {
+    "name": "Lassee",
+    "women_15_44": 527
+  },
+  "30831": {
+    "name": "Leopoldsdorf im Marchfeld",
+    "women_15_44": 525
+  },
+  "30834": {
+    "name": "Mannsdorf an der Donau",
+    "women_15_44": 53
+  },
+  "30835": {
+    "name": "Marchegg",
+    "women_15_44": 547
+  },
+  "30836": {
+    "name": "Markgrafneusiedl",
+    "women_15_44": 170
+  },
+  "30838": {
+    "name": "Matzen-Raggendorf",
+    "women_15_44": 545
+  },
+  "30841": {
+    "name": "Neusiedl an der Zaya",
+    "women_15_44": 188
+  },
+  "30842": {
+    "name": "Obersiebenbrunn",
+    "women_15_44": 313
+  },
+  "30844": {
+    "name": "Orth an der Donau",
+    "women_15_44": 370
+  },
+  "30845": {
+    "name": "Palterndorf-Dobermannsdorf",
+    "women_15_44": 222
+  },
+  "30846": {
+    "name": "Parbasdorf",
+    "women_15_44": 25
+  },
+  "30848": {
+    "name": "Prottes",
+    "women_15_44": 234
+  },
+  "30849": {
+    "name": "Raasdorf",
+    "women_15_44": 127
+  },
+  "30850": {
+    "name": "Ringelsdorf-Niederabsdorf",
+    "women_15_44": 186
+  },
+  "30852": {
+    "name": "Schönkirchen-Reyersdorf",
+    "women_15_44": 325
+  },
+  "30854": {
+    "name": "Spannberg",
+    "women_15_44": 170
+  },
+  "30856": {
+    "name": "Strasshof an der Nordbahn",
+    "women_15_44": 2260
+  },
+  "30857": {
+    "name": "Sulz im Weinviertel",
+    "women_15_44": 191
+  },
+  "30858": {
+    "name": "Untersiebenbrunn",
+    "women_15_44": 326
+  },
+  "30859": {
+    "name": "Velm-Götzendorf",
+    "women_15_44": 124
+  },
+  "30860": {
+    "name": "Weikendorf",
+    "women_15_44": 340
+  },
+  "30863": {
+    "name": "Zistersdorf",
+    "women_15_44": 858
+  },
+  "30865": {
+    "name": "Weiden an der March",
+    "women_15_44": 159
+  },
+  "30902": {
+    "name": "Amaliendorf-Aalfang",
+    "women_15_44": 187
+  },
+  "30903": {
+    "name": "Brand-Nagelberg",
+    "women_15_44": 187
+  },
+  "30904": {
+    "name": "Eggern",
+    "women_15_44": 96
+  },
+  "30906": {
+    "name": "Eisgarn",
+    "women_15_44": 98
+  },
+  "30908": {
+    "name": "Gmünd",
+    "women_15_44": 736
+  },
+  "30909": {
+    "name": "Großdietmanns",
+    "women_15_44": 335
+  },
+  "30910": {
+    "name": "Bad Großpertholz",
+    "women_15_44": 158
+  },
+  "30912": {
+    "name": "Großschönau",
+    "women_15_44": 194
+  },
+  "30913": {
+    "name": "Moorbad Harbach",
+    "women_15_44": 86
+  },
+  "30915": {
+    "name": "Haugschlag",
+    "women_15_44": 72
+  },
+  "30916": {
+    "name": "Heidenreichstein",
+    "women_15_44": 525
+  },
+  "30917": {
+    "name": "Hirschbach",
+    "women_15_44": 83
+  },
+  "30920": {
+    "name": "Hoheneich",
+    "women_15_44": 198
+  },
+  "30921": {
+    "name": "Kirchberg am Walde",
+    "women_15_44": 191
+  },
+  "30925": {
+    "name": "Litschau",
+    "women_15_44": 252
+  },
+  "30929": {
+    "name": "Reingers",
+    "women_15_44": 85
+  },
+  "30932": {
+    "name": "Sankt Martin",
+    "women_15_44": 156
+  },
+  "30935": {
+    "name": "Schrems",
+    "women_15_44": 766
+  },
+  "30939": {
+    "name": "Unserfrau-Altweitra",
+    "women_15_44": 156
+  },
+  "30940": {
+    "name": "Waldenstein",
+    "women_15_44": 188
+  },
+  "30942": {
+    "name": "Weitra",
+    "women_15_44": 358
+  },
+  "31001": {
+    "name": "Alberndorf im Pulkautal",
+    "women_15_44": 109
+  },
+  "31008": {
+    "name": "Göllersdorf",
+    "women_15_44": 488
+  },
+  "31009": {
+    "name": "Grabern",
+    "women_15_44": 316
+  },
+  "31014": {
+    "name": "Guntersdorf",
+    "women_15_44": 184
+  },
+  "31015": {
+    "name": "Hadres",
+    "women_15_44": 246
+  },
+  "31016": {
+    "name": "Hardegg",
+    "women_15_44": 179
+  },
+  "31018": {
+    "name": "Haugsdorf",
+    "women_15_44": 219
+  },
+  "31019": {
+    "name": "Heldenberg",
+    "women_15_44": 267
+  },
+  "31021": {
+    "name": "Hohenwarth-Mühlbach am Manhartsberg",
+    "women_15_44": 212
+  },
+  "31022": {
+    "name": "Hollabrunn",
+    "women_15_44": 2193
+  },
+  "31025": {
+    "name": "Mailberg",
+    "women_15_44": 74
+  },
+  "31026": {
+    "name": "Maissau",
+    "women_15_44": 289
+  },
+  "31028": {
+    "name": "Nappersdorf-Kammersdorf",
+    "women_15_44": 159
+  },
+  "31033": {
+    "name": "Pernersdorf",
+    "women_15_44": 166
+  },
+  "31035": {
+    "name": "Pulkau",
+    "women_15_44": 208
+  },
+  "31036": {
+    "name": "Ravelsbach",
+    "women_15_44": 254
+  },
+  "31037": {
+    "name": "Retz",
+    "women_15_44": 609
+  },
+  "31038": {
+    "name": "Retzbach",
+    "women_15_44": 147
+  },
+  "31041": {
+    "name": "Schrattenthal",
+    "women_15_44": 128
+  },
+  "31042": {
+    "name": "Seefeld-Kadolz",
+    "women_15_44": 130
+  },
+  "31043": {
+    "name": "Sitzendorf an der Schmida",
+    "women_15_44": 307
+  },
+  "31051": {
+    "name": "Wullersdorf",
+    "women_15_44": 398
+  },
+  "31052": {
+    "name": "Zellerndorf",
+    "women_15_44": 343
+  },
+  "31053": {
+    "name": "Ziersdorf",
+    "women_15_44": 516
+  },
+  "31101": {
+    "name": "Altenburg",
+    "women_15_44": 138
+  },
+  "31102": {
+    "name": "Brunn an der Wild",
+    "women_15_44": 146
+  },
+  "31103": {
+    "name": "Burgschleinitz-Kühnring",
+    "women_15_44": 178
+  },
+  "31104": {
+    "name": "Drosendorf-Zissersdorf",
+    "women_15_44": 157
+  },
+  "31105": {
+    "name": "Eggenburg",
+    "women_15_44": 548
+  },
+  "31106": {
+    "name": "Gars am Kamp",
+    "women_15_44": 469
+  },
+  "31107": {
+    "name": "Geras",
+    "women_15_44": 179
+  },
+  "31109": {
+    "name": "Horn",
+    "women_15_44": 1071
+  },
+  "31110": {
+    "name": "Irnfritz-Messern",
+    "women_15_44": 239
+  },
+  "31111": {
+    "name": "Japons",
+    "women_15_44": 111
+  },
+  "31113": {
+    "name": "Langau",
+    "women_15_44": 93
+  },
+  "31114": {
+    "name": "Meiseldorf",
+    "women_15_44": 125
+  },
+  "31117": {
+    "name": "Pernegg",
+    "women_15_44": 117
+  },
+  "31119": {
+    "name": "Röhrenbach",
+    "women_15_44": 71
+  },
+  "31120": {
+    "name": "Röschitz",
+    "women_15_44": 175
+  },
+  "31121": {
+    "name": "Rosenburg-Mold",
+    "women_15_44": 133
+  },
+  "31123": {
+    "name": "Sankt Bernhard-Frauenhofen",
+    "women_15_44": 210
+  },
+  "31124": {
+    "name": "Sigmundsherberg",
+    "women_15_44": 252
+  },
+  "31129": {
+    "name": "Weitersfeld",
+    "women_15_44": 215
+  },
+  "31130": {
+    "name": "Straning-Grafenberg",
+    "women_15_44": 93
+  },
+  "31201": {
+    "name": "Bisamberg",
+    "women_15_44": 735
+  },
+  "31202": {
+    "name": "Enzersfeld im Weinviertel",
+    "women_15_44": 281
+  },
+  "31203": {
+    "name": "Ernstbrunn",
+    "women_15_44": 516
+  },
+  "31204": {
+    "name": "Großmugl",
+    "women_15_44": 249
+  },
+  "31205": {
+    "name": "Großrußbach",
+    "women_15_44": 374
+  },
+  "31206": {
+    "name": "Hagenbrunn",
+    "women_15_44": 380
+  },
+  "31207": {
+    "name": "Harmannsdorf",
+    "women_15_44": 664
+  },
+  "31208": {
+    "name": "Hausleiten",
+    "women_15_44": 658
+  },
+  "31213": {
+    "name": "Korneuburg",
+    "women_15_44": 2493
+  },
+  "31214": {
+    "name": "Langenzersdorf",
+    "women_15_44": 1225
+  },
+  "31215": {
+    "name": "Leitzersdorf",
+    "women_15_44": 169
+  },
+  "31216": {
+    "name": "Leobendorf",
+    "women_15_44": 814
+  },
+  "31224": {
+    "name": "Rußbach",
+    "women_15_44": 215
+  },
+  "31226": {
+    "name": "Sierndorf",
+    "women_15_44": 616
+  },
+  "31227": {
+    "name": "Spillern",
+    "women_15_44": 512
+  },
+  "31228": {
+    "name": "Stetteldorf am Wagram",
+    "women_15_44": 162
+  },
+  "31229": {
+    "name": "Stetten",
+    "women_15_44": 214
+  },
+  "31230": {
+    "name": "Stockerau",
+    "women_15_44": 2953
+  },
+  "31234": {
+    "name": "Niederhollabrunn",
+    "women_15_44": 201
+  },
+  "31235": {
+    "name": "Gerasdorf bei Wien",
+    "women_15_44": 1958
+  },
+  "31301": {
+    "name": "Aggsbach",
+    "women_15_44": 92
+  },
+  "31302": {
+    "name": "Albrechtsberg an der Großen Krems",
+    "women_15_44": 169
+  },
+  "31303": {
+    "name": "Bergern im Dunkelsteinerwald",
+    "women_15_44": 208
+  },
+  "31304": {
+    "name": "Dürnstein",
+    "women_15_44": 111
+  },
+  "31308": {
+    "name": "Grafenegg",
+    "women_15_44": 543
+  },
+  "31309": {
+    "name": "Furth bei Göttweig",
+    "women_15_44": 482
+  },
+  "31310": {
+    "name": "Gedersdorf",
+    "women_15_44": 334
+  },
+  "31311": {
+    "name": "Gföhl",
+    "women_15_44": 624
+  },
+  "31315": {
+    "name": "Hadersdorf-Kammern",
+    "women_15_44": 319
+  },
+  "31319": {
+    "name": "Jaidhof",
+    "women_15_44": 217
+  },
+  "31321": {
+    "name": "Krumau am Kamp",
+    "women_15_44": 93
+  },
+  "31322": {
+    "name": "Langenlois",
+    "women_15_44": 1199
+  },
+  "31323": {
+    "name": "Lengenfeld",
+    "women_15_44": 217
+  },
+  "31324": {
+    "name": "Lichtenau im Waldviertel",
+    "women_15_44": 339
+  },
+  "31326": {
+    "name": "Maria Laach am Jauerling",
+    "women_15_44": 138
+  },
+  "31327": {
+    "name": "Mautern an der Donau",
+    "women_15_44": 491
+  },
+  "31330": {
+    "name": "Mühldorf",
+    "women_15_44": 190
+  },
+  "31333": {
+    "name": "Paudorf",
+    "women_15_44": 451
+  },
+  "31336": {
+    "name": "Rastenfeld",
+    "women_15_44": 250
+  },
+  "31337": {
+    "name": "Rohrendorf bei Krems",
+    "women_15_44": 345
+  },
+  "31338": {
+    "name": "Rossatz-Arnsdorf",
+    "women_15_44": 149
+  },
+  "31340": {
+    "name": "Sankt Leonhard am Hornerwald",
+    "women_15_44": 164
+  },
+  "31343": {
+    "name": "Senftenberg",
+    "women_15_44": 295
+  },
+  "31344": {
+    "name": "Spitz",
+    "women_15_44": 234
+  },
+  "31346": {
+    "name": "Straß im Straßertale",
+    "women_15_44": 300
+  },
+  "31347": {
+    "name": "Stratzing",
+    "women_15_44": 156
+  },
+  "31350": {
+    "name": "Weinzierl am Walde",
+    "women_15_44": 188
+  },
+  "31351": {
+    "name": "Weißenkirchen in der Wachau",
+    "women_15_44": 204
+  },
+  "31355": {
+    "name": "Schönberg am Kamp",
+    "women_15_44": 267
+  },
+  "31356": {
+    "name": "Droß",
+    "women_15_44": 168
+  },
+  "31401": {
+    "name": "Annaberg",
+    "women_15_44": 60
+  },
+  "31402": {
+    "name": "Eschenau",
+    "women_15_44": 216
+  },
+  "31403": {
+    "name": "Hainfeld",
+    "women_15_44": 570
+  },
+  "31404": {
+    "name": "Hohenberg",
+    "women_15_44": 186
+  },
+  "31405": {
+    "name": "Kaumberg",
+    "women_15_44": 163
+  },
+  "31406": {
+    "name": "Kleinzell",
+    "women_15_44": 139
+  },
+  "31407": {
+    "name": "Lilienfeld",
+    "women_15_44": 415
+  },
+  "31408": {
+    "name": "Mitterbach am Erlaufsee",
+    "women_15_44": 68
+  },
+  "31409": {
+    "name": "Ramsau",
+    "women_15_44": 126
+  },
+  "31410": {
+    "name": "Rohrbach an der Gölsen",
+    "women_15_44": 239
+  },
+  "31411": {
+    "name": "Sankt Aegyd am Neuwalde",
+    "women_15_44": 237
+  },
+  "31412": {
+    "name": "Sankt Veit an der Gölsen",
+    "women_15_44": 665
+  },
+  "31413": {
+    "name": "Traisen",
+    "women_15_44": 560
+  },
+  "31414": {
+    "name": "Türnitz",
+    "women_15_44": 232
+  },
+  "31502": {
+    "name": "Artstetten-Pöbring",
+    "women_15_44": 208
+  },
+  "31503": {
+    "name": "Bergland",
+    "women_15_44": 316
+  },
+  "31504": {
+    "name": "Bischofstetten",
+    "women_15_44": 206
+  },
+  "31505": {
+    "name": "Blindenmarkt",
+    "women_15_44": 504
+  },
+  "31506": {
+    "name": "Dorfstetten",
+    "women_15_44": 97
+  },
+  "31507": {
+    "name": "Dunkelsteinerwald",
+    "women_15_44": 388
+  },
+  "31508": {
+    "name": "Erlauf",
+    "women_15_44": 188
+  },
+  "31509": {
+    "name": "Golling an der Erlauf",
+    "women_15_44": 234
+  },
+  "31511": {
+    "name": "Hofamt Priel",
+    "women_15_44": 274
+  },
+  "31513": {
+    "name": "Hürm",
+    "women_15_44": 379
+  },
+  "31514": {
+    "name": "Kilb",
+    "women_15_44": 465
+  },
+  "31515": {
+    "name": "Kirnberg an der Mank",
+    "women_15_44": 195
+  },
+  "31516": {
+    "name": "Klein-Pöchlarn",
+    "women_15_44": 182
+  },
+  "31517": {
+    "name": "Krummnußbaum",
+    "women_15_44": 319
+  },
+  "31519": {
+    "name": "Leiben",
+    "women_15_44": 231
+  },
+  "31520": {
+    "name": "Loosdorf",
+    "women_15_44": 704
+  },
+  "31521": {
+    "name": "Mank",
+    "women_15_44": 589
+  },
+  "31522": {
+    "name": "Marbach an der Donau",
+    "women_15_44": 276
+  },
+  "31523": {
+    "name": "Maria Taferl",
+    "women_15_44": 157
+  },
+  "31524": {
+    "name": "Melk",
+    "women_15_44": 998
+  },
+  "31525": {
+    "name": "Münichreith-Laimbach",
+    "women_15_44": 253
+  },
+  "31527": {
+    "name": "Neumarkt an der Ybbs",
+    "women_15_44": 405
+  },
+  "31528": {
+    "name": "Nöchling",
+    "women_15_44": 192
+  },
+  "31530": {
+    "name": "Persenbeug-Gottsdorf",
+    "women_15_44": 370
+  },
+  "31531": {
+    "name": "Petzenkirchen",
+    "women_15_44": 307
+  },
+  "31533": {
+    "name": "Pöchlarn",
+    "women_15_44": 667
+  },
+  "31534": {
+    "name": "Pöggstall",
+    "women_15_44": 390
+  },
+  "31535": {
+    "name": "Raxendorf",
+    "women_15_44": 159
+  },
+  "31537": {
+    "name": "Ruprechtshofen",
+    "women_15_44": 405
+  },
+  "31539": {
+    "name": "Sankt Leonhard am Forst",
+    "women_15_44": 501
+  },
+  "31540": {
+    "name": "Sankt Martin-Karlsbach",
+    "women_15_44": 276
+  },
+  "31541": {
+    "name": "Sankt Oswald",
+    "women_15_44": 202
+  },
+  "31542": {
+    "name": "Schönbühel-Aggsbach",
+    "women_15_44": 133
+  },
+  "31543": {
+    "name": "Schollach",
+    "women_15_44": 173
+  },
+  "31546": {
+    "name": "Weiten",
+    "women_15_44": 173
+  },
+  "31549": {
+    "name": "Ybbs an der Donau",
+    "women_15_44": 938
+  },
+  "31550": {
+    "name": "Zelking-Matzleinsdorf",
+    "women_15_44": 199
+  },
+  "31551": {
+    "name": "Texingtal",
+    "women_15_44": 260
+  },
+  "31552": {
+    "name": "Yspertal",
+    "women_15_44": 314
+  },
+  "31553": {
+    "name": "Emmersdorf an der Donau",
+    "women_15_44": 288
+  },
+  "31601": {
+    "name": "Altlichtenwarth",
+    "women_15_44": 111
+  },
+  "31603": {
+    "name": "Asparn an der Zaya",
+    "women_15_44": 329
+  },
+  "31604": {
+    "name": "Bernhardsthal",
+    "women_15_44": 205
+  },
+  "31605": {
+    "name": "Bockfließ",
+    "women_15_44": 184
+  },
+  "31606": {
+    "name": "Drasenhofen",
+    "women_15_44": 146
+  },
+  "31608": {
+    "name": "Falkenstein",
+    "women_15_44": 92
+  },
+  "31609": {
+    "name": "Fallbach",
+    "women_15_44": 125
+  },
+  "31611": {
+    "name": "Gaubitsch",
+    "women_15_44": 154
+  },
+  "31612": {
+    "name": "Gaweinstal",
+    "women_15_44": 708
+  },
+  "31613": {
+    "name": "Gnadendorf",
+    "women_15_44": 188
+  },
+  "31614": {
+    "name": "Großebersdorf",
+    "women_15_44": 336
+  },
+  "31615": {
+    "name": "Großengersdorf",
+    "women_15_44": 263
+  },
+  "31616": {
+    "name": "Großharras",
+    "women_15_44": 153
+  },
+  "31617": {
+    "name": "Großkrut",
+    "women_15_44": 272
+  },
+  "31620": {
+    "name": "Hausbrunn",
+    "women_15_44": 131
+  },
+  "31621": {
+    "name": "Herrnbaumgarten",
+    "women_15_44": 141
+  },
+  "31622": {
+    "name": "Hochleithen",
+    "women_15_44": 160
+  },
+  "31627": {
+    "name": "Kreuttal",
+    "women_15_44": 223
+  },
+  "31628": {
+    "name": "Kreuzstetten",
+    "women_15_44": 271
+  },
+  "31629": {
+    "name": "Laa an der Thaya",
+    "women_15_44": 986
+  },
+  "31630": {
+    "name": "Ladendorf",
+    "women_15_44": 366
+  },
+  "31633": {
+    "name": "Mistelbach",
+    "women_15_44": 2082
+  },
+  "31634": {
+    "name": "Neudorf im Weinviertel",
+    "women_15_44": 233
+  },
+  "31636": {
+    "name": "Niederleis",
+    "women_15_44": 151
+  },
+  "31642": {
+    "name": "Pillichsdorf",
+    "women_15_44": 212
+  },
+  "31644": {
+    "name": "Poysdorf",
+    "women_15_44": 864
+  },
+  "31645": {
+    "name": "Rabensburg",
+    "women_15_44": 141
+  },
+  "31646": {
+    "name": "Schrattenberg",
+    "women_15_44": 125
+  },
+  "31649": {
+    "name": "Staatz",
+    "women_15_44": 283
+  },
+  "31650": {
+    "name": "Stronsdorf",
+    "women_15_44": 230
+  },
+  "31651": {
+    "name": "Ulrichskirchen-Schleinbach",
+    "women_15_44": 411
+  },
+  "31652": {
+    "name": "Unterstinkenbrunn",
+    "women_15_44": 97
+  },
+  "31653": {
+    "name": "Wildendürnbach",
+    "women_15_44": 241
+  },
+  "31654": {
+    "name": "Wilfersdorf",
+    "women_15_44": 337
+  },
+  "31655": {
+    "name": "Wolkersdorf im Weinviertel",
+    "women_15_44": 1264
+  },
+  "31658": {
+    "name": "Ottenthal",
+    "women_15_44": 77
+  },
+  "31701": {
+    "name": "Achau",
+    "women_15_44": 318
+  },
+  "31702": {
+    "name": "Biedermannsdorf",
+    "women_15_44": 499
+  },
+  "31703": {
+    "name": "Breitenfurt bei Wien",
+    "women_15_44": 839
+  },
+  "31704": {
+    "name": "Brunn am Gebirge",
+    "women_15_44": 2080
+  },
+  "31706": {
+    "name": "Gaaden",
+    "women_15_44": 229
+  },
+  "31707": {
+    "name": "Gießhübl",
+    "women_15_44": 356
+  },
+  "31709": {
+    "name": "Gumpoldskirchen",
+    "women_15_44": 685
+  },
+  "31710": {
+    "name": "Guntramsdorf",
+    "women_15_44": 1543
+  },
+  "31711": {
+    "name": "Hennersdorf",
+    "women_15_44": 216
+  },
+  "31712": {
+    "name": "Hinterbrühl",
+    "women_15_44": 588
+  },
+  "31713": {
+    "name": "Kaltenleutgeben",
+    "women_15_44": 527
+  },
+  "31714": {
+    "name": "Laab im Walde",
+    "women_15_44": 147
+  },
+  "31715": {
+    "name": "Laxenburg",
+    "women_15_44": 477
+  },
+  "31716": {
+    "name": "Maria Enzersdorf",
+    "women_15_44": 1337
+  },
+  "31717": {
+    "name": "Mödling",
+    "women_15_44": 3448
+  },
+  "31718": {
+    "name": "Münchendorf",
+    "women_15_44": 562
+  },
+  "31719": {
+    "name": "Perchtoldsdorf",
+    "women_15_44": 2232
+  },
+  "31723": {
+    "name": "Vösendorf",
+    "women_15_44": 1406
+  },
+  "31725": {
+    "name": "Wiener Neudorf",
+    "women_15_44": 1599
+  },
+  "31726": {
+    "name": "Wienerwald",
+    "women_15_44": 447
+  },
+  "31801": {
+    "name": "Altendorf",
+    "women_15_44": 51
+  },
+  "31802": {
+    "name": "Aspang-Markt",
+    "women_15_44": 299
+  },
+  "31803": {
+    "name": "Aspangberg-Sankt Peter",
+    "women_15_44": 295
+  },
+  "31804": {
+    "name": "Breitenau",
+    "women_15_44": 285
+  },
+  "31805": {
+    "name": "Breitenstein",
+    "women_15_44": 29
+  },
+  "31806": {
+    "name": "Buchbach",
+    "women_15_44": 49
+  },
+  "31807": {
+    "name": "Edlitz",
+    "women_15_44": 143
+  },
+  "31808": {
+    "name": "Enzenreith",
+    "women_15_44": 319
+  },
+  "31809": {
+    "name": "Feistritz am Wechsel",
+    "women_15_44": 161
+  },
+  "31810": {
+    "name": "Gloggnitz",
+    "women_15_44": 914
+  },
+  "31811": {
+    "name": "Grafenbach-Sankt Valentin",
+    "women_15_44": 380
+  },
+  "31812": {
+    "name": "Grimmenstein",
+    "women_15_44": 198
+  },
+  "31813": {
+    "name": "Grünbach am Schneeberg",
+    "women_15_44": 226
+  },
+  "31814": {
+    "name": "Kirchberg am Wechsel",
+    "women_15_44": 394
+  },
+  "31815": {
+    "name": "Mönichkirchen",
+    "women_15_44": 98
+  },
+  "31817": {
+    "name": "Natschbach-Loipersbach",
+    "women_15_44": 273
+  },
+  "31818": {
+    "name": "Neunkirchen",
+    "women_15_44": 2353
+  },
+  "31820": {
+    "name": "Otterthal",
+    "women_15_44": 95
+  },
+  "31821": {
+    "name": "Payerbach",
+    "women_15_44": 294
+  },
+  "31823": {
+    "name": "Pitten",
+    "women_15_44": 532
+  },
+  "31825": {
+    "name": "Prigglitz",
+    "women_15_44": 68
+  },
+  "31826": {
+    "name": "Puchberg am Schneeberg",
+    "women_15_44": 358
+  },
+  "31827": {
+    "name": "Raach am Hochgebirge",
+    "women_15_44": 48
+  },
+  "31829": {
+    "name": "Reichenau an der Rax",
+    "women_15_44": 335
+  },
+  "31830": {
+    "name": "Sankt Corona am Wechsel",
+    "women_15_44": 64
+  },
+  "31831": {
+    "name": "Sankt Egyden am Steinfeld",
+    "women_15_44": 428
+  },
+  "31832": {
+    "name": "Scheiblingkirchen-Thernberg",
+    "women_15_44": 322
+  },
+  "31833": {
+    "name": "Schottwien",
+    "women_15_44": 123
+  },
+  "31834": {
+    "name": "Schrattenbach",
+    "women_15_44": 64
+  },
+  "31835": {
+    "name": "Schwarzau am Steinfeld",
+    "women_15_44": 434
+  },
+  "31836": {
+    "name": "Schwarzau im Gebirge",
+    "women_15_44": 78
+  },
+  "31837": {
+    "name": "Seebenstein",
+    "women_15_44": 289
+  },
+  "31838": {
+    "name": "Semmering",
+    "women_15_44": 106
+  },
+  "31839": {
+    "name": "Ternitz",
+    "women_15_44": 2435
+  },
+  "31840": {
+    "name": "Thomasberg",
+    "women_15_44": 186
+  },
+  "31841": {
+    "name": "Trattenbach",
+    "women_15_44": 88
+  },
+  "31842": {
+    "name": "Bürg-Vöstenhof",
+    "women_15_44": 22
+  },
+  "31843": {
+    "name": "Warth",
+    "women_15_44": 256
+  },
+  "31844": {
+    "name": "Wartmannstetten",
+    "women_15_44": 251
+  },
+  "31845": {
+    "name": "Willendorf",
+    "women_15_44": 157
+  },
+  "31846": {
+    "name": "Wimpassing im Schwarzatale",
+    "women_15_44": 308
+  },
+  "31847": {
+    "name": "Würflach",
+    "women_15_44": 271
+  },
+  "31848": {
+    "name": "Zöbern",
+    "women_15_44": 203
+  },
+  "31849": {
+    "name": "Höflein an der Hohen Wand",
+    "women_15_44": 128
+  },
+  "31901": {
+    "name": "Altlengbach",
+    "women_15_44": 560
+  },
+  "31902": {
+    "name": "Asperhofen",
+    "women_15_44": 448
+  },
+  "31903": {
+    "name": "Böheimkirchen",
+    "women_15_44": 931
+  },
+  "31904": {
+    "name": "Brand-Laaben",
+    "women_15_44": 196
+  },
+  "31905": {
+    "name": "Eichgraben",
+    "women_15_44": 702
+  },
+  "31906": {
+    "name": "Frankenfels",
+    "women_15_44": 303
+  },
+  "31907": {
+    "name": "Gerersdorf",
+    "women_15_44": 193
+  },
+  "31909": {
+    "name": "Hofstetten-Grünau",
+    "women_15_44": 474
+  },
+  "31910": {
+    "name": "Hafnerbach",
+    "women_15_44": 285
+  },
+  "31911": {
+    "name": "Haunoldstein",
+    "women_15_44": 228
+  },
+  "31912": {
+    "name": "Herzogenburg",
+    "women_15_44": 1327
+  },
+  "31913": {
+    "name": "Inzersdorf-Getzersdorf",
+    "women_15_44": 309
+  },
+  "31915": {
+    "name": "Kapelln",
+    "women_15_44": 229
+  },
+  "31916": {
+    "name": "Karlstetten",
+    "women_15_44": 392
+  },
+  "31917": {
+    "name": "Kasten bei Böheimkirchen",
+    "women_15_44": 257
+  },
+  "31918": {
+    "name": "Kirchberg an der Pielach",
+    "women_15_44": 515
+  },
+  "31919": {
+    "name": "Kirchstetten",
+    "women_15_44": 380
+  },
+  "31920": {
+    "name": "Loich",
+    "women_15_44": 83
+  },
+  "31921": {
+    "name": "Maria Anzbach",
+    "women_15_44": 497
+  },
+  "31922": {
+    "name": "Markersdorf-Haindorf",
+    "women_15_44": 335
+  },
+  "31923": {
+    "name": "Michelbach",
+    "women_15_44": 141
+  },
+  "31925": {
+    "name": "Neidling",
+    "women_15_44": 244
+  },
+  "31926": {
+    "name": "Neulengbach",
+    "women_15_44": 1428
+  },
+  "31927": {
+    "name": "Neustift-Innermanzing",
+    "women_15_44": 245
+  },
+  "31928": {
+    "name": "Nußdorf ob der Traisen",
+    "women_15_44": 352
+  },
+  "31929": {
+    "name": "Ober-Grafendorf",
+    "women_15_44": 871
+  },
+  "31930": {
+    "name": "Obritzberg-Rust",
+    "women_15_44": 409
+  },
+  "31932": {
+    "name": "Prinzersdorf",
+    "women_15_44": 324
+  },
+  "31934": {
+    "name": "Pyhra",
+    "women_15_44": 614
+  },
+  "31935": {
+    "name": "Rabenstein an der Pielach",
+    "women_15_44": 405
+  },
+  "31938": {
+    "name": "Sankt Margarethen an der Sierning",
+    "women_15_44": 194
+  },
+  "31939": {
+    "name": "Schwarzenbach an der Pielach",
+    "women_15_44": 47
+  },
+  "31940": {
+    "name": "Statzendorf",
+    "women_15_44": 260
+  },
+  "31941": {
+    "name": "Stössing",
+    "women_15_44": 155
+  },
+  "31943": {
+    "name": "Traismauer",
+    "women_15_44": 1136
+  },
+  "31945": {
+    "name": "Weinburg",
+    "women_15_44": 259
+  },
+  "31946": {
+    "name": "Perschling",
+    "women_15_44": 278
+  },
+  "31947": {
+    "name": "Wilhelmsburg",
+    "women_15_44": 1095
+  },
+  "31948": {
+    "name": "Wölbling",
+    "women_15_44": 382
+  },
+  "31949": {
+    "name": "Gablitz",
+    "women_15_44": 776
+  },
+  "31950": {
+    "name": "Mauerbach",
+    "women_15_44": 517
+  },
+  "31951": {
+    "name": "Pressbaum",
+    "women_15_44": 1285
+  },
+  "31952": {
+    "name": "Purkersdorf",
+    "women_15_44": 1616
+  },
+  "31953": {
+    "name": "Tullnerbach",
+    "women_15_44": 437
+  },
+  "31954": {
+    "name": "Wolfsgraben",
+    "women_15_44": 285
+  },
+  "32001": {
+    "name": "Gaming",
+    "women_15_44": 426
+  },
+  "32002": {
+    "name": "Göstling an der Ybbs",
+    "women_15_44": 317
+  },
+  "32003": {
+    "name": "Gresten",
+    "women_15_44": 344
+  },
+  "32004": {
+    "name": "Gresten-Land",
+    "women_15_44": 248
+  },
+  "32005": {
+    "name": "Lunz am See",
+    "women_15_44": 269
+  },
+  "32006": {
+    "name": "Oberndorf an der Melk",
+    "women_15_44": 524
+  },
+  "32007": {
+    "name": "Puchenstuben",
+    "women_15_44": 34
+  },
+  "32008": {
+    "name": "Purgstall an der Erlauf",
+    "women_15_44": 884
+  },
+  "32009": {
+    "name": "Randegg",
+    "women_15_44": 330
+  },
+  "32010": {
+    "name": "Reinsberg",
+    "women_15_44": 189
+  },
+  "32011": {
+    "name": "Sankt Anton an der Jeßnitz",
+    "women_15_44": 178
+  },
+  "32012": {
+    "name": "Sankt Georgen an der Leys",
+    "women_15_44": 230
+  },
+  "32013": {
+    "name": "Scheibbs",
+    "women_15_44": 694
+  },
+  "32014": {
+    "name": "Steinakirchen am Forst",
+    "women_15_44": 387
+  },
+  "32015": {
+    "name": "Wang",
+    "women_15_44": 254
+  },
+  "32016": {
+    "name": "Wieselburg",
+    "women_15_44": 989
+  },
+  "32017": {
+    "name": "Wieselburg-Land",
+    "women_15_44": 591
+  },
+  "32018": {
+    "name": "Wolfpassing",
+    "women_15_44": 339
+  },
+  "32101": {
+    "name": "Absdorf",
+    "women_15_44": 507
+  },
+  "32104": {
+    "name": "Atzenbrugg",
+    "women_15_44": 658
+  },
+  "32106": {
+    "name": "Fels am Wagram",
+    "women_15_44": 452
+  },
+  "32107": {
+    "name": "Grafenwörth",
+    "women_15_44": 540
+  },
+  "32109": {
+    "name": "Großriedenthal",
+    "women_15_44": 148
+  },
+  "32110": {
+    "name": "Großweikersdorf",
+    "women_15_44": 572
+  },
+  "32112": {
+    "name": "Judenau-Baumgarten",
+    "women_15_44": 411
+  },
+  "32114": {
+    "name": "Kirchberg am Wagram",
+    "women_15_44": 668
+  },
+  "32115": {
+    "name": "Königsbrunn am Wagram",
+    "women_15_44": 247
+  },
+  "32116": {
+    "name": "Königstetten",
+    "women_15_44": 440
+  },
+  "32119": {
+    "name": "Langenrohr",
+    "women_15_44": 478
+  },
+  "32120": {
+    "name": "Michelhausen",
+    "women_15_44": 938
+  },
+  "32131": {
+    "name": "Sieghartskirchen",
+    "women_15_44": 1271
+  },
+  "32132": {
+    "name": "Sitzenberg-Reidling",
+    "women_15_44": 440
+  },
+  "32134": {
+    "name": "Tulbing",
+    "women_15_44": 512
+  },
+  "32135": {
+    "name": "Tulln an der Donau",
+    "women_15_44": 2902
+  },
+  "32139": {
+    "name": "Würmla",
+    "women_15_44": 271
+  },
+  "32140": {
+    "name": "Zeiselmauer-Wolfpassing",
+    "women_15_44": 321
+  },
+  "32141": {
+    "name": "Zwentendorf an der Donau",
+    "women_15_44": 720
+  },
+  "32142": {
+    "name": "Sankt Andrä-Wördern",
+    "women_15_44": 1186
+  },
+  "32143": {
+    "name": "Muckendorf-Wipfing",
+    "women_15_44": 245
+  },
+  "32144": {
+    "name": "Klosterneuburg",
+    "women_15_44": 4400
+  },
+  "32202": {
+    "name": "Dietmanns",
+    "women_15_44": 143
+  },
+  "32203": {
+    "name": "Dobersberg",
+    "women_15_44": 225
+  },
+  "32206": {
+    "name": "Gastern",
+    "women_15_44": 168
+  },
+  "32207": {
+    "name": "Groß-Siegharts",
+    "women_15_44": 367
+  },
+  "32209": {
+    "name": "Karlstein an der Thaya",
+    "women_15_44": 201
+  },
+  "32210": {
+    "name": "Kautzen",
+    "women_15_44": 155
+  },
+  "32212": {
+    "name": "Ludweis-Aigen",
+    "women_15_44": 131
+  },
+  "32214": {
+    "name": "Pfaffenschlag bei Waidhofen an der Thaya",
+    "women_15_44": 154
+  },
+  "32216": {
+    "name": "Raabs an der Thaya",
+    "women_15_44": 327
+  },
+  "32217": {
+    "name": "Thaya",
+    "women_15_44": 253
+  },
+  "32219": {
+    "name": "Vitis",
+    "women_15_44": 442
+  },
+  "32220": {
+    "name": "Waidhofen an der Thaya",
+    "women_15_44": 840
+  },
+  "32221": {
+    "name": "Waidhofen an der Thaya-Land",
+    "women_15_44": 234
+  },
+  "32222": {
+    "name": "Waldkirchen an der Thaya",
+    "women_15_44": 61
+  },
+  "32223": {
+    "name": "Windigsteig",
+    "women_15_44": 160
+  },
+  "32301": {
+    "name": "Bad Fischau-Brunn",
+    "women_15_44": 565
+  },
+  "32302": {
+    "name": "Bad Schönau",
+    "women_15_44": 94
+  },
+  "32304": {
+    "name": "Ebenfurth",
+    "women_15_44": 621
+  },
+  "32305": {
+    "name": "Eggendorf",
+    "women_15_44": 833
+  },
+  "32306": {
+    "name": "Bad Erlach",
+    "women_15_44": 578
+  },
+  "32307": {
+    "name": "Felixdorf",
+    "women_15_44": 785
+  },
+  "32308": {
+    "name": "Gutenstein",
+    "women_15_44": 183
+  },
+  "32309": {
+    "name": "Hochneukirchen-Gschaidt",
+    "women_15_44": 261
+  },
+  "32310": {
+    "name": "Hochwolkersdorf",
+    "women_15_44": 153
+  },
+  "32311": {
+    "name": "Hohe Wand",
+    "women_15_44": 215
+  },
+  "32312": {
+    "name": "Hollenthon",
+    "women_15_44": 164
+  },
+  "32313": {
+    "name": "Katzelsdorf",
+    "women_15_44": 474
+  },
+  "32314": {
+    "name": "Kirchschlag in der Buckligen Welt",
+    "women_15_44": 409
+  },
+  "32315": {
+    "name": "Krumbach",
+    "women_15_44": 416
+  },
+  "32316": {
+    "name": "Lanzenkirchen",
+    "women_15_44": 834
+  },
+  "32317": {
+    "name": "Lichtenegg",
+    "women_15_44": 194
+  },
+  "32318": {
+    "name": "Lichtenwörth",
+    "women_15_44": 525
+  },
+  "32319": {
+    "name": "Markt Piesting",
+    "women_15_44": 537
+  },
+  "32320": {
+    "name": "Matzendorf-Hölles",
+    "women_15_44": 333
+  },
+  "32321": {
+    "name": "Miesenbach",
+    "women_15_44": 101
+  },
+  "32322": {
+    "name": "Muggendorf",
+    "women_15_44": 81
+  },
+  "32323": {
+    "name": "Pernitz",
+    "women_15_44": 441
+  },
+  "32324": {
+    "name": "Rohr im Gebirge",
+    "women_15_44": 63
+  },
+  "32325": {
+    "name": "Bromberg",
+    "women_15_44": 188
+  },
+  "32326": {
+    "name": "Schwarzenbach",
+    "women_15_44": 135
+  },
+  "32327": {
+    "name": "Sollenau",
+    "women_15_44": 983
+  },
+  "32330": {
+    "name": "Theresienfeld",
+    "women_15_44": 803
+  },
+  "32331": {
+    "name": "Waidmannsfeld",
+    "women_15_44": 190
+  },
+  "32332": {
+    "name": "Waldegg",
+    "women_15_44": 342
+  },
+  "32333": {
+    "name": "Walpersbach",
+    "women_15_44": 207
+  },
+  "32334": {
+    "name": "Weikersdorf am Steinfelde",
+    "women_15_44": 189
+  },
+  "32335": {
+    "name": "Wiesmath",
+    "women_15_44": 241
+  },
+  "32336": {
+    "name": "Winzendorf-Muthmannsdorf",
+    "women_15_44": 287
+  },
+  "32337": {
+    "name": "Wöllersdorf-Steinabrückl",
+    "women_15_44": 928
+  },
+  "32338": {
+    "name": "Zillingdorf",
+    "women_15_44": 350
+  },
+  "32501": {
+    "name": "Allentsteig",
+    "women_15_44": 241
+  },
+  "32502": {
+    "name": "Arbesbach",
+    "women_15_44": 244
+  },
+  "32503": {
+    "name": "Bärnkopf",
+    "women_15_44": 52
+  },
+  "32504": {
+    "name": "Echsenbach",
+    "women_15_44": 203
+  },
+  "32505": {
+    "name": "Göpfritz an der Wild",
+    "women_15_44": 284
+  },
+  "32506": {
+    "name": "Grafenschlag",
+    "women_15_44": 136
+  },
+  "32508": {
+    "name": "Groß Gerungs",
+    "women_15_44": 717
+  },
+  "32509": {
+    "name": "Großgöttfritz",
+    "women_15_44": 201
+  },
+  "32511": {
+    "name": "Gutenbrunn",
+    "women_15_44": 81
+  },
+  "32514": {
+    "name": "Kirchschlag",
+    "women_15_44": 100
+  },
+  "32515": {
+    "name": "Kottes-Purk",
+    "women_15_44": 209
+  },
+  "32516": {
+    "name": "Langschlag",
+    "women_15_44": 262
+  },
+  "32517": {
+    "name": "Martinsberg",
+    "women_15_44": 156
+  },
+  "32518": {
+    "name": "Ottenschlag",
+    "women_15_44": 159
+  },
+  "32519": {
+    "name": "Altmelon",
+    "women_15_44": 128
+  },
+  "32520": {
+    "name": "Pölla",
+    "women_15_44": 136
+  },
+  "32521": {
+    "name": "Rappottenstein",
+    "women_15_44": 282
+  },
+  "32522": {
+    "name": "Sallingberg",
+    "women_15_44": 189
+  },
+  "32523": {
+    "name": "Schönbach",
+    "women_15_44": 104
+  },
+  "32524": {
+    "name": "Schwarzenau",
+    "women_15_44": 223
+  },
+  "32525": {
+    "name": "Schweiggers",
+    "women_15_44": 353
+  },
+  "32528": {
+    "name": "Bad Traunstein",
+    "women_15_44": 157
+  },
+  "32529": {
+    "name": "Waldhausen",
+    "women_15_44": 163
+  },
+  "32530": {
+    "name": "Zwettl-Niederösterreich",
+    "women_15_44": 1622
+  },
+  "40101": {
+    "name": "Linz",
+    "women_15_44": 43299
+  },
+  "40201": {
+    "name": "Steyr",
+    "women_15_44": 6827
+  },
+  "40301": {
+    "name": "Wels",
+    "women_15_44": 12243
+  },
+  "40401": {
+    "name": "Altheim",
+    "women_15_44": 847
+  },
+  "40402": {
+    "name": "Aspach",
+    "women_15_44": 475
+  },
+  "40403": {
+    "name": "Auerbach",
+    "women_15_44": 155
+  },
+  "40404": {
+    "name": "Braunau am Inn",
+    "women_15_44": 2960
+  },
+  "40405": {
+    "name": "Burgkirchen",
+    "women_15_44": 443
+  },
+  "40406": {
+    "name": "Eggelsberg",
+    "women_15_44": 573
+  },
+  "40407": {
+    "name": "Feldkirchen bei Mattighofen",
+    "women_15_44": 375
+  },
+  "40408": {
+    "name": "Franking",
+    "women_15_44": 185
+  },
+  "40409": {
+    "name": "Geretsberg",
+    "women_15_44": 213
+  },
+  "40410": {
+    "name": "Gilgenberg am Weilhart",
+    "women_15_44": 231
+  },
+  "40411": {
+    "name": "Haigermoos",
+    "women_15_44": 106
+  },
+  "40412": {
+    "name": "Handenberg",
+    "women_15_44": 230
+  },
+  "40413": {
+    "name": "Helpfau-Uttendorf",
+    "women_15_44": 679
+  },
+  "40414": {
+    "name": "Hochburg-Ach",
+    "women_15_44": 520
+  },
+  "40415": {
+    "name": "Höhnhart",
+    "women_15_44": 266
+  },
+  "40416": {
+    "name": "Jeging",
+    "women_15_44": 160
+  },
+  "40417": {
+    "name": "Kirchberg bei Mattighofen",
+    "women_15_44": 218
+  },
+  "40418": {
+    "name": "Lengau",
+    "women_15_44": 927
+  },
+  "40419": {
+    "name": "Lochen am See",
+    "women_15_44": 555
+  },
+  "40420": {
+    "name": "Maria Schmolln",
+    "women_15_44": 237
+  },
+  "40421": {
+    "name": "Mattighofen",
+    "women_15_44": 1554
+  },
+  "40422": {
+    "name": "Mauerkirchen",
+    "women_15_44": 506
+  },
+  "40423": {
+    "name": "Mining",
+    "women_15_44": 216
+  },
+  "40424": {
+    "name": "Moosbach",
+    "women_15_44": 200
+  },
+  "40425": {
+    "name": "Moosdorf",
+    "women_15_44": 304
+  },
+  "40426": {
+    "name": "Munderfing",
+    "women_15_44": 578
+  },
+  "40427": {
+    "name": "Neukirchen an der Enknach",
+    "women_15_44": 391
+  },
+  "40428": {
+    "name": "Ostermiething",
+    "women_15_44": 601
+  },
+  "40429": {
+    "name": "Palting",
+    "women_15_44": 249
+  },
+  "40430": {
+    "name": "Perwang am Grabensee",
+    "women_15_44": 204
+  },
+  "40431": {
+    "name": "Pfaffstätt",
+    "women_15_44": 225
+  },
+  "40432": {
+    "name": "Pischelsdorf am Engelbach",
+    "women_15_44": 288
+  },
+  "40433": {
+    "name": "Polling im Innkreis",
+    "women_15_44": 169
+  },
+  "40434": {
+    "name": "Roßbach",
+    "women_15_44": 165
+  },
+  "40435": {
+    "name": "Sankt Georgen am Fillmannsbach",
+    "women_15_44": 83
+  },
+  "40436": {
+    "name": "Sankt Johann am Walde",
+    "women_15_44": 367
+  },
+  "40437": {
+    "name": "Sankt Pantaleon",
+    "women_15_44": 550
+  },
+  "40438": {
+    "name": "Sankt Peter am Hart",
+    "women_15_44": 478
+  },
+  "40439": {
+    "name": "Sankt Radegund",
+    "women_15_44": 128
+  },
+  "40440": {
+    "name": "Sankt Veit im Innkreis",
+    "women_15_44": 63
+  },
+  "40441": {
+    "name": "Schalchen",
+    "women_15_44": 704
+  },
+  "40442": {
+    "name": "Schwand im Innkreis",
+    "women_15_44": 183
+  },
+  "40443": {
+    "name": "Tarsdorf",
+    "women_15_44": 354
+  },
+  "40444": {
+    "name": "Treubach",
+    "women_15_44": 143
+  },
+  "40445": {
+    "name": "Überackern",
+    "women_15_44": 90
+  },
+  "40446": {
+    "name": "Weng im Innkreis",
+    "women_15_44": 249
+  },
+  "40501": {
+    "name": "Alkoven",
+    "women_15_44": 1043
+  },
+  "40502": {
+    "name": "Aschach an der Donau",
+    "women_15_44": 382
+  },
+  "40503": {
+    "name": "Eferding",
+    "women_15_44": 827
+  },
+  "40504": {
+    "name": "Fraham",
+    "women_15_44": 455
+  },
+  "40505": {
+    "name": "Haibach ob der Donau",
+    "women_15_44": 180
+  },
+  "40506": {
+    "name": "Hartkirchen",
+    "women_15_44": 605
+  },
+  "40507": {
+    "name": "Hinzenbach",
+    "women_15_44": 376
+  },
+  "40508": {
+    "name": "Prambachkirchen",
+    "women_15_44": 530
+  },
+  "40509": {
+    "name": "Pupping",
+    "women_15_44": 307
+  },
+  "40510": {
+    "name": "Sankt Marienkirchen an der Polsenz",
+    "women_15_44": 383
+  },
+  "40511": {
+    "name": "Scharten",
+    "women_15_44": 406
+  },
+  "40512": {
+    "name": "Stroheim",
+    "women_15_44": 282
+  },
+  "40601": {
+    "name": "Freistadt",
+    "women_15_44": 1506
+  },
+  "40602": {
+    "name": "Grünbach",
+    "women_15_44": 305
+  },
+  "40603": {
+    "name": "Gutau",
+    "women_15_44": 470
+  },
+  "40604": {
+    "name": "Hagenberg im Mühlkreis",
+    "women_15_44": 618
+  },
+  "40605": {
+    "name": "Hirschbach im Mühlkreis",
+    "women_15_44": 199
+  },
+  "40606": {
+    "name": "Kaltenberg",
+    "women_15_44": 98
+  },
+  "40607": {
+    "name": "Kefermarkt",
+    "women_15_44": 390
+  },
+  "40608": {
+    "name": "Königswiesen",
+    "women_15_44": 508
+  },
+  "40609": {
+    "name": "Lasberg",
+    "women_15_44": 467
+  },
+  "40610": {
+    "name": "Leopoldschlag",
+    "women_15_44": 141
+  },
+  "40611": {
+    "name": "Liebenau",
+    "women_15_44": 266
+  },
+  "40612": {
+    "name": "Neumarkt im Mühlkreis",
+    "women_15_44": 559
+  },
+  "40613": {
+    "name": "Pierbach",
+    "women_15_44": 197
+  },
+  "40614": {
+    "name": "Pregarten",
+    "women_15_44": 952
+  },
+  "40615": {
+    "name": "Rainbach im Mühlkreis",
+    "women_15_44": 487
+  },
+  "40616": {
+    "name": "Sandl",
+    "women_15_44": 217
+  },
+  "40617": {
+    "name": "Sankt Leonhard bei Freistadt",
+    "women_15_44": 207
+  },
+  "40618": {
+    "name": "Sankt Oswald bei Freistadt",
+    "women_15_44": 530
+  },
+  "40619": {
+    "name": "Schönau im Mühlkreis",
+    "women_15_44": 336
+  },
+  "40620": {
+    "name": "Tragwein",
+    "women_15_44": 546
+  },
+  "40621": {
+    "name": "Unterweißenbach",
+    "women_15_44": 359
+  },
+  "40622": {
+    "name": "Unterweitersdorf",
+    "women_15_44": 351
+  },
+  "40623": {
+    "name": "Waldburg",
+    "women_15_44": 271
+  },
+  "40624": {
+    "name": "Wartberg ob der Aist",
+    "women_15_44": 736
+  },
+  "40625": {
+    "name": "Weitersfelden",
+    "women_15_44": 153
+  },
+  "40626": {
+    "name": "Windhaag bei Freistadt",
+    "women_15_44": 269
+  },
+  "40627": {
+    "name": "Bad Zell",
+    "women_15_44": 517
+  },
+  "40701": {
+    "name": "Altmünster",
+    "women_15_44": 1571
+  },
+  "40702": {
+    "name": "Bad Goisern am Hallstättersee",
+    "women_15_44": 1192
+  },
+  "40703": {
+    "name": "Bad Ischl",
+    "women_15_44": 2243
+  },
+  "40704": {
+    "name": "Ebensee am Traunsee",
+    "women_15_44": 1140
+  },
+  "40705": {
+    "name": "Gmunden",
+    "women_15_44": 2173
+  },
+  "40706": {
+    "name": "Gosau",
+    "women_15_44": 301
+  },
+  "40707": {
+    "name": "Grünau im Almtal",
+    "women_15_44": 303
+  },
+  "40708": {
+    "name": "Gschwandt",
+    "women_15_44": 550
+  },
+  "40709": {
+    "name": "Hallstatt",
+    "women_15_44": 118
+  },
+  "40710": {
+    "name": "Kirchham",
+    "women_15_44": 391
+  },
+  "40711": {
+    "name": "Laakirchen",
+    "women_15_44": 1712
+  },
+  "40712": {
+    "name": "Obertraun",
+    "women_15_44": 102
+  },
+  "40713": {
+    "name": "Ohlsdorf",
+    "women_15_44": 911
+  },
+  "40714": {
+    "name": "Pinsdorf",
+    "women_15_44": 855
+  },
+  "40715": {
+    "name": "Roitham am Traunfall",
+    "women_15_44": 402
+  },
+  "40716": {
+    "name": "Sankt Konrad",
+    "women_15_44": 196
+  },
+  "40717": {
+    "name": "Sankt Wolfgang im Salzkammergut",
+    "women_15_44": 476
+  },
+  "40718": {
+    "name": "Traunkirchen",
+    "women_15_44": 275
+  },
+  "40719": {
+    "name": "Scharnstein",
+    "women_15_44": 797
+  },
+  "40720": {
+    "name": "Vorchdorf",
+    "women_15_44": 1401
+  },
+  "40801": {
+    "name": "Aistersheim",
+    "women_15_44": 198
+  },
+  "40802": {
+    "name": "Bad Schallerbach",
+    "women_15_44": 855
+  },
+  "40804": {
+    "name": "Eschenau im Hausruckkreis",
+    "women_15_44": 171
+  },
+  "40805": {
+    "name": "Gallspach",
+    "women_15_44": 475
+  },
+  "40806": {
+    "name": "Gaspoltshofen",
+    "women_15_44": 598
+  },
+  "40807": {
+    "name": "Geboltskirchen",
+    "women_15_44": 256
+  },
+  "40808": {
+    "name": "Grieskirchen",
+    "women_15_44": 976
+  },
+  "40809": {
+    "name": "Haag am Hausruck",
+    "women_15_44": 428
+  },
+  "40810": {
+    "name": "Heiligenberg",
+    "women_15_44": 129
+  },
+  "40811": {
+    "name": "Hofkirchen an der Trattnach",
+    "women_15_44": 303
+  },
+  "40812": {
+    "name": "Kallham",
+    "women_15_44": 386
+  },
+  "40813": {
+    "name": "Kematen am Innbach",
+    "women_15_44": 253
+  },
+  "40814": {
+    "name": "Meggenhofen",
+    "women_15_44": 280
+  },
+  "40815": {
+    "name": "Michaelnbach",
+    "women_15_44": 219
+  },
+  "40816": {
+    "name": "Natternbach",
+    "women_15_44": 378
+  },
+  "40817": {
+    "name": "Neukirchen am Walde",
+    "women_15_44": 296
+  },
+  "40818": {
+    "name": "Neumarkt im Hausruckkreis",
+    "women_15_44": 296
+  },
+  "40820": {
+    "name": "Pötting",
+    "women_15_44": 94
+  },
+  "40821": {
+    "name": "Pollham",
+    "women_15_44": 193
+  },
+  "40822": {
+    "name": "Pram",
+    "women_15_44": 298
+  },
+  "40823": {
+    "name": "Rottenbach",
+    "women_15_44": 209
+  },
+  "40824": {
+    "name": "Sankt Agatha",
+    "women_15_44": 361
+  },
+  "40825": {
+    "name": "Sankt Georgen bei Grieskirchen",
+    "women_15_44": 255
+  },
+  "40826": {
+    "name": "Sankt Thomas",
+    "women_15_44": 102
+  },
+  "40827": {
+    "name": "Schlüßlberg",
+    "women_15_44": 533
+  },
+  "40828": {
+    "name": "Steegen",
+    "women_15_44": 158
+  },
+  "40829": {
+    "name": "Taufkirchen an der Trattnach",
+    "women_15_44": 324
+  },
+  "40830": {
+    "name": "Tollet",
+    "women_15_44": 152
+  },
+  "40831": {
+    "name": "Waizenkirchen",
+    "women_15_44": 689
+  },
+  "40832": {
+    "name": "Wallern an der Trattnach",
+    "women_15_44": 509
+  },
+  "40833": {
+    "name": "Weibern",
+    "women_15_44": 297
+  },
+  "40834": {
+    "name": "Wendling",
+    "women_15_44": 169
+  },
+  "40835": {
+    "name": "Peuerbach",
+    "women_15_44": 743
+  },
+  "40901": {
+    "name": "Edlbach",
+    "women_15_44": 103
+  },
+  "40902": {
+    "name": "Grünburg",
+    "women_15_44": 639
+  },
+  "40903": {
+    "name": "Hinterstoder",
+    "women_15_44": 99
+  },
+  "40904": {
+    "name": "Inzersdorf im Kremstal",
+    "women_15_44": 305
+  },
+  "40905": {
+    "name": "Kirchdorf an der Krems",
+    "women_15_44": 905
+  },
+  "40906": {
+    "name": "Klaus an der Pyhrnbahn",
+    "women_15_44": 194
+  },
+  "40907": {
+    "name": "Kremsmünster",
+    "women_15_44": 1289
+  },
+  "40908": {
+    "name": "Micheldorf in Oberösterreich",
+    "women_15_44": 936
+  },
+  "40909": {
+    "name": "Molln",
+    "women_15_44": 566
+  },
+  "40910": {
+    "name": "Nußbach",
+    "women_15_44": 407
+  },
+  "40911": {
+    "name": "Oberschlierbach",
+    "women_15_44": 80
+  },
+  "40912": {
+    "name": "Pettenbach",
+    "women_15_44": 955
+  },
+  "40913": {
+    "name": "Ried im Traunkreis",
+    "women_15_44": 544
+  },
+  "40914": {
+    "name": "Rosenau am Hengstpaß",
+    "women_15_44": 100
+  },
+  "40915": {
+    "name": "Roßleithen",
+    "women_15_44": 305
+  },
+  "40916": {
+    "name": "Sankt Pankraz",
+    "women_15_44": 64
+  },
+  "40917": {
+    "name": "Schlierbach",
+    "women_15_44": 528
+  },
+  "40918": {
+    "name": "Spital am Pyhrn",
+    "women_15_44": 399
+  },
+  "40919": {
+    "name": "Steinbach am Ziehberg",
+    "women_15_44": 153
+  },
+  "40920": {
+    "name": "Steinbach an der Steyr",
+    "women_15_44": 318
+  },
+  "40921": {
+    "name": "Vorderstoder",
+    "women_15_44": 130
+  },
+  "40922": {
+    "name": "Wartberg an der Krems",
+    "women_15_44": 488
+  },
+  "40923": {
+    "name": "Windischgarsten",
+    "women_15_44": 349
+  },
+  "41001": {
+    "name": "Allhaming",
+    "women_15_44": 222
+  },
+  "41002": {
+    "name": "Ansfelden",
+    "women_15_44": 3374
+  },
+  "41003": {
+    "name": "Asten",
+    "women_15_44": 1412
+  },
+  "41004": {
+    "name": "Eggendorf im Traunkreis",
+    "women_15_44": 212
+  },
+  "41005": {
+    "name": "Enns",
+    "women_15_44": 2233
+  },
+  "41006": {
+    "name": "Hargelsberg",
+    "women_15_44": 252
+  },
+  "41007": {
+    "name": "Hörsching",
+    "women_15_44": 1179
+  },
+  "41008": {
+    "name": "Hofkirchen im Traunkreis",
+    "women_15_44": 371
+  },
+  "41009": {
+    "name": "Kematen an der Krems",
+    "women_15_44": 597
+  },
+  "41010": {
+    "name": "Kirchberg-Thening",
+    "women_15_44": 409
+  },
+  "41011": {
+    "name": "Kronstorf",
+    "women_15_44": 593
+  },
+  "41012": {
+    "name": "Leonding",
+    "women_15_44": 5301
+  },
+  "41013": {
+    "name": "Sankt Florian",
+    "women_15_44": 960
+  },
+  "41014": {
+    "name": "Neuhofen an der Krems",
+    "women_15_44": 1195
+  },
+  "41015": {
+    "name": "Niederneukirchen",
+    "women_15_44": 343
+  },
+  "41016": {
+    "name": "Oftering",
+    "women_15_44": 360
+  },
+  "41017": {
+    "name": "Pasching",
+    "women_15_44": 1449
+  },
+  "41018": {
+    "name": "Piberbach",
+    "women_15_44": 375
+  },
+  "41019": {
+    "name": "Pucking",
+    "women_15_44": 695
+  },
+  "41020": {
+    "name": "Sankt Marien",
+    "women_15_44": 920
+  },
+  "41021": {
+    "name": "Traun",
+    "women_15_44": 4507
+  },
+  "41022": {
+    "name": "Wilhering",
+    "women_15_44": 983
+  },
+  "41101": {
+    "name": "Allerheiligen im Mühlkreis",
+    "women_15_44": 229
+  },
+  "41102": {
+    "name": "Arbing",
+    "women_15_44": 267
+  },
+  "41103": {
+    "name": "Baumgartenberg",
+    "women_15_44": 343
+  },
+  "41104": {
+    "name": "Dimbach",
+    "women_15_44": 169
+  },
+  "41105": {
+    "name": "Grein",
+    "women_15_44": 503
+  },
+  "41106": {
+    "name": "Katsdorf",
+    "women_15_44": 587
+  },
+  "41107": {
+    "name": "Klam",
+    "women_15_44": 177
+  },
+  "41108": {
+    "name": "Bad Kreuzen",
+    "women_15_44": 411
+  },
+  "41109": {
+    "name": "Langenstein",
+    "women_15_44": 427
+  },
+  "41110": {
+    "name": "Luftenberg an der Donau",
+    "women_15_44": 783
+  },
+  "41111": {
+    "name": "Mauthausen",
+    "women_15_44": 848
+  },
+  "41112": {
+    "name": "Mitterkirchen im Machland",
+    "women_15_44": 317
+  },
+  "41113": {
+    "name": "Münzbach",
+    "women_15_44": 326
+  },
+  "41114": {
+    "name": "Naarn im Machlande",
+    "women_15_44": 672
+  },
+  "41115": {
+    "name": "Pabneukirchen",
+    "women_15_44": 293
+  },
+  "41116": {
+    "name": "Perg",
+    "women_15_44": 1836
+  },
+  "41117": {
+    "name": "Rechberg",
+    "women_15_44": 182
+  },
+  "41118": {
+    "name": "Ried in der Riedmark",
+    "women_15_44": 720
+  },
+  "41119": {
+    "name": "Sankt Georgen am Walde",
+    "women_15_44": 319
+  },
+  "41120": {
+    "name": "Sankt Georgen an der Gusen",
+    "women_15_44": 816
+  },
+  "41121": {
+    "name": "Sankt Nikola an der Donau",
+    "women_15_44": 127
+  },
+  "41122": {
+    "name": "Sankt Thomas am Blasenstein",
+    "women_15_44": 166
+  },
+  "41123": {
+    "name": "Saxen",
+    "women_15_44": 283
+  },
+  "41124": {
+    "name": "Schwertberg",
+    "women_15_44": 936
+  },
+  "41125": {
+    "name": "Waldhausen im Strudengau",
+    "women_15_44": 462
+  },
+  "41126": {
+    "name": "Windhaag bei Perg",
+    "women_15_44": 252
+  },
+  "41201": {
+    "name": "Andrichsfurt",
+    "women_15_44": 147
+  },
+  "41202": {
+    "name": "Antiesenhofen",
+    "women_15_44": 190
+  },
+  "41203": {
+    "name": "Aurolzmünster",
+    "women_15_44": 563
+  },
+  "41204": {
+    "name": "Eberschwang",
+    "women_15_44": 588
+  },
+  "41205": {
+    "name": "Eitzing",
+    "women_15_44": 173
+  },
+  "41206": {
+    "name": "Geiersberg",
+    "women_15_44": 77
+  },
+  "41207": {
+    "name": "Geinberg",
+    "women_15_44": 248
+  },
+  "41208": {
+    "name": "Gurten",
+    "women_15_44": 194
+  },
+  "41209": {
+    "name": "Hohenzell",
+    "women_15_44": 441
+  },
+  "41210": {
+    "name": "Kirchdorf am Inn",
+    "women_15_44": 110
+  },
+  "41211": {
+    "name": "Kirchheim im Innkreis",
+    "women_15_44": 144
+  },
+  "41212": {
+    "name": "Lambrechten",
+    "women_15_44": 216
+  },
+  "41213": {
+    "name": "Lohnsburg am Kobernaußerwald",
+    "women_15_44": 364
+  },
+  "41214": {
+    "name": "Mehrnbach",
+    "women_15_44": 421
+  },
+  "41215": {
+    "name": "Mettmach",
+    "women_15_44": 405
+  },
+  "41216": {
+    "name": "Mörschwang",
+    "women_15_44": 52
+  },
+  "41217": {
+    "name": "Mühlheim am Inn",
+    "women_15_44": 121
+  },
+  "41218": {
+    "name": "Neuhofen im Innkreis",
+    "women_15_44": 432
+  },
+  "41219": {
+    "name": "Obernberg am Inn",
+    "women_15_44": 306
+  },
+  "41220": {
+    "name": "Ort im Innkreis",
+    "women_15_44": 249
+  },
+  "41221": {
+    "name": "Pattigham",
+    "women_15_44": 206
+  },
+  "41222": {
+    "name": "Peterskirchen",
+    "women_15_44": 104
+  },
+  "41223": {
+    "name": "Pramet",
+    "women_15_44": 175
+  },
+  "41224": {
+    "name": "Reichersberg",
+    "women_15_44": 268
+  },
+  "41225": {
+    "name": "Ried im Innkreis",
+    "women_15_44": 2324
+  },
+  "41226": {
+    "name": "Sankt Georgen bei Obernberg am Inn",
+    "women_15_44": 72
+  },
+  "41227": {
+    "name": "Sankt Marienkirchen am Hausruck",
+    "women_15_44": 162
+  },
+  "41228": {
+    "name": "Sankt Martin im Innkreis",
+    "women_15_44": 425
+  },
+  "41229": {
+    "name": "Schildorn",
+    "women_15_44": 214
+  },
+  "41230": {
+    "name": "Senftenbach",
+    "women_15_44": 137
+  },
+  "41231": {
+    "name": "Taiskirchen im Innkreis",
+    "women_15_44": 410
+  },
+  "41232": {
+    "name": "Tumeltsham",
+    "women_15_44": 250
+  },
+  "41233": {
+    "name": "Utzenaich",
+    "women_15_44": 310
+  },
+  "41234": {
+    "name": "Waldzell",
+    "women_15_44": 386
+  },
+  "41235": {
+    "name": "Weilbach",
+    "women_15_44": 104
+  },
+  "41236": {
+    "name": "Wippenham",
+    "women_15_44": 96
+  },
+  "41304": {
+    "name": "Altenfelden",
+    "women_15_44": 382
+  },
+  "41305": {
+    "name": "Arnreit",
+    "women_15_44": 214
+  },
+  "41306": {
+    "name": "Atzesberg",
+    "women_15_44": 62
+  },
+  "41307": {
+    "name": "Auberg",
+    "women_15_44": 124
+  },
+  "41309": {
+    "name": "Haslach an der Mühl",
+    "women_15_44": 403
+  },
+  "41311": {
+    "name": "Hörbich",
+    "women_15_44": 74
+  },
+  "41312": {
+    "name": "Hofkirchen im Mühlkreis",
+    "women_15_44": 259
+  },
+  "41313": {
+    "name": "Julbach",
+    "women_15_44": 234
+  },
+  "41314": {
+    "name": "Kirchberg ob der Donau",
+    "women_15_44": 185
+  },
+  "41315": {
+    "name": "Klaffer am Hochficht",
+    "women_15_44": 217
+  },
+  "41316": {
+    "name": "Kleinzell im Mühlkreis",
+    "women_15_44": 288
+  },
+  "41317": {
+    "name": "Kollerschlag",
+    "women_15_44": 265
+  },
+  "41318": {
+    "name": "Lembach im Mühlkreis",
+    "women_15_44": 239
+  },
+  "41319": {
+    "name": "Lichtenau im Mühlkreis",
+    "women_15_44": 75
+  },
+  "41320": {
+    "name": "Nebelberg",
+    "women_15_44": 117
+  },
+  "41321": {
+    "name": "Neufelden",
+    "women_15_44": 179
+  },
+  "41322": {
+    "name": "Niederkappel",
+    "women_15_44": 158
+  },
+  "41323": {
+    "name": "Niederwaldkirchen",
+    "women_15_44": 324
+  },
+  "41324": {
+    "name": "Oberkappel",
+    "women_15_44": 132
+  },
+  "41325": {
+    "name": "Oepping",
+    "women_15_44": 250
+  },
+  "41326": {
+    "name": "Peilstein im Mühlviertel",
+    "women_15_44": 278
+  },
+  "41327": {
+    "name": "Pfarrkirchen im Mühlkreis",
+    "women_15_44": 198
+  },
+  "41328": {
+    "name": "Putzleinsdorf",
+    "women_15_44": 272
+  },
+  "41329": {
+    "name": "Neustift im Mühlkreis",
+    "women_15_44": 259
+  },
+  "41331": {
+    "name": "Sankt Johann am Wimberg",
+    "women_15_44": 178
+  },
+  "41332": {
+    "name": "Sankt Martin im Mühlkreis",
+    "women_15_44": 652
+  },
+  "41333": {
+    "name": "Sankt Oswald bei Haslach",
+    "women_15_44": 91
+  },
+  "41334": {
+    "name": "Sankt Peter am Wimberg",
+    "women_15_44": 314
+  },
+  "41336": {
+    "name": "Sankt Ulrich im Mühlkreis",
+    "women_15_44": 129
+  },
+  "41337": {
+    "name": "Sankt Veit im Mühlkreis",
+    "women_15_44": 225
+  },
+  "41338": {
+    "name": "Sarleinsbach",
+    "women_15_44": 366
+  },
+  "41341": {
+    "name": "Schwarzenberg am Böhmerwald",
+    "women_15_44": 84
+  },
+  "41342": {
+    "name": "Ulrichsberg",
+    "women_15_44": 469
+  },
+  "41343": {
+    "name": "Aigen-Schlägl",
+    "women_15_44": 539
+  },
+  "41344": {
+    "name": "Rohrbach-Berg",
+    "women_15_44": 883
+  },
+  "41345": {
+    "name": "Helfenberg",
+    "women_15_44": 223
+  },
+  "41346": {
+    "name": "Sankt Stefan-Afiesl",
+    "women_15_44": 174
+  },
+  "41401": {
+    "name": "Altschwendt",
+    "women_15_44": 130
+  },
+  "41402": {
+    "name": "Andorf",
+    "women_15_44": 883
+  },
+  "41403": {
+    "name": "Brunnenthal",
+    "women_15_44": 345
+  },
+  "41404": {
+    "name": "Diersbach",
+    "women_15_44": 250
+  },
+  "41405": {
+    "name": "Dorf an der Pram",
+    "women_15_44": 202
+  },
+  "41406": {
+    "name": "Eggerding",
+    "women_15_44": 245
+  },
+  "41407": {
+    "name": "Engelhartszell",
+    "women_15_44": 124
+  },
+  "41408": {
+    "name": "Enzenkirchen",
+    "women_15_44": 305
+  },
+  "41409": {
+    "name": "Esternberg",
+    "women_15_44": 435
+  },
+  "41410": {
+    "name": "Freinberg",
+    "women_15_44": 239
+  },
+  "41411": {
+    "name": "Kopfing im Innkreis",
+    "women_15_44": 315
+  },
+  "41412": {
+    "name": "Mayrhof",
+    "women_15_44": 62
+  },
+  "41413": {
+    "name": "Münzkirchen",
+    "women_15_44": 433
+  },
+  "41414": {
+    "name": "Raab",
+    "women_15_44": 362
+  },
+  "41415": {
+    "name": "Rainbach im Innkreis",
+    "women_15_44": 293
+  },
+  "41416": {
+    "name": "Riedau",
+    "women_15_44": 346
+  },
+  "41417": {
+    "name": "Sankt Aegidi",
+    "women_15_44": 275
+  },
+  "41418": {
+    "name": "Sankt Florian am Inn",
+    "women_15_44": 550
+  },
+  "41419": {
+    "name": "Sankt Marienkirchen bei Schärding",
+    "women_15_44": 394
+  },
+  "41420": {
+    "name": "Sankt Roman",
+    "women_15_44": 308
+  },
+  "41421": {
+    "name": "Sankt Willibald",
+    "women_15_44": 167
+  },
+  "41422": {
+    "name": "Schärding",
+    "women_15_44": 952
+  },
+  "41423": {
+    "name": "Schardenberg",
+    "women_15_44": 405
+  },
+  "41424": {
+    "name": "Sigharting",
+    "women_15_44": 164
+  },
+  "41425": {
+    "name": "Suben",
+    "women_15_44": 232
+  },
+  "41426": {
+    "name": "Taufkirchen an der Pram",
+    "women_15_44": 494
+  },
+  "41427": {
+    "name": "Vichtenstein",
+    "women_15_44": 99
+  },
+  "41428": {
+    "name": "Waldkirchen am Wesen",
+    "women_15_44": 189
+  },
+  "41429": {
+    "name": "Wernstein am Inn",
+    "women_15_44": 247
+  },
+  "41430": {
+    "name": "Zell an der Pram",
+    "women_15_44": 317
+  },
+  "41501": {
+    "name": "Adlwang",
+    "women_15_44": 400
+  },
+  "41502": {
+    "name": "Aschach an der Steyr",
+    "women_15_44": 382
+  },
+  "41503": {
+    "name": "Bad Hall",
+    "women_15_44": 1002
+  },
+  "41504": {
+    "name": "Dietach",
+    "women_15_44": 605
+  },
+  "41505": {
+    "name": "Gaflenz",
+    "women_15_44": 311
+  },
+  "41506": {
+    "name": "Garsten",
+    "women_15_44": 1011
+  },
+  "41507": {
+    "name": "Großraming",
+    "women_15_44": 382
+  },
+  "41508": {
+    "name": "Laussa",
+    "women_15_44": 199
+  },
+  "41509": {
+    "name": "Losenstein",
+    "women_15_44": 291
+  },
+  "41510": {
+    "name": "Maria Neustift",
+    "women_15_44": 276
+  },
+  "41511": {
+    "name": "Pfarrkirchen bei Bad Hall",
+    "women_15_44": 438
+  },
+  "41512": {
+    "name": "Reichraming",
+    "women_15_44": 240
+  },
+  "41513": {
+    "name": "Rohr im Kremstal",
+    "women_15_44": 295
+  },
+  "41514": {
+    "name": "Sankt Ulrich bei Steyr",
+    "women_15_44": 493
+  },
+  "41515": {
+    "name": "Schiedlberg",
+    "women_15_44": 238
+  },
+  "41516": {
+    "name": "Sierning",
+    "women_15_44": 1688
+  },
+  "41517": {
+    "name": "Ternberg",
+    "women_15_44": 553
+  },
+  "41518": {
+    "name": "Waldneukirchen",
+    "women_15_44": 394
+  },
+  "41521": {
+    "name": "Wolfern",
+    "women_15_44": 585
+  },
+  "41522": {
+    "name": "Weyer",
+    "women_15_44": 582
+  },
+  "41601": {
+    "name": "Alberndorf in der Riedmark",
+    "women_15_44": 730
+  },
+  "41602": {
+    "name": "Altenberg bei Linz",
+    "women_15_44": 814
+  },
+  "41603": {
+    "name": "Bad Leonfelden",
+    "women_15_44": 776
+  },
+  "41604": {
+    "name": "Eidenberg",
+    "women_15_44": 355
+  },
+  "41605": {
+    "name": "Engerwitzdorf",
+    "women_15_44": 1521
+  },
+  "41606": {
+    "name": "Feldkirchen an der Donau",
+    "women_15_44": 933
+  },
+  "41607": {
+    "name": "Gallneukirchen",
+    "women_15_44": 1173
+  },
+  "41608": {
+    "name": "Goldwörth",
+    "women_15_44": 107
+  },
+  "41609": {
+    "name": "Gramastetten",
+    "women_15_44": 818
+  },
+  "41610": {
+    "name": "Haibach im Mühlkreis",
+    "women_15_44": 154
+  },
+  "41611": {
+    "name": "Hellmonsödt",
+    "women_15_44": 397
+  },
+  "41612": {
+    "name": "Herzogsdorf",
+    "women_15_44": 465
+  },
+  "41613": {
+    "name": "Kirchschlag bei Linz",
+    "women_15_44": 377
+  },
+  "41614": {
+    "name": "Lichtenberg",
+    "women_15_44": 488
+  },
+  "41615": {
+    "name": "Oberneukirchen",
+    "women_15_44": 518
+  },
+  "41616": {
+    "name": "Ottenschlag im Mühlkreis",
+    "women_15_44": 100
+  },
+  "41617": {
+    "name": "Ottensheim",
+    "women_15_44": 782
+  },
+  "41618": {
+    "name": "Puchenau",
+    "women_15_44": 780
+  },
+  "41619": {
+    "name": "Reichenau im Mühlkreis",
+    "women_15_44": 238
+  },
+  "41620": {
+    "name": "Reichenthal",
+    "women_15_44": 271
+  },
+  "41621": {
+    "name": "Sankt Gotthard im Mühlkreis",
+    "women_15_44": 212
+  },
+  "41622": {
+    "name": "Schenkenfelden",
+    "women_15_44": 258
+  },
+  "41623": {
+    "name": "Sonnberg im Mühlkreis",
+    "women_15_44": 199
+  },
+  "41624": {
+    "name": "Steyregg",
+    "women_15_44": 822
+  },
+  "41626": {
+    "name": "Walding",
+    "women_15_44": 651
+  },
+  "41627": {
+    "name": "Zwettl an der Rodl",
+    "women_15_44": 332
+  },
+  "41628": {
+    "name": "Vorderweißenbach",
+    "women_15_44": 462
+  },
+  "41701": {
+    "name": "Ampflwang im Hausruckwald",
+    "women_15_44": 539
+  },
+  "41702": {
+    "name": "Attersee am Attersee",
+    "women_15_44": 303
+  },
+  "41703": {
+    "name": "Attnang-Puchheim",
+    "women_15_44": 1652
+  },
+  "41704": {
+    "name": "Atzbach",
+    "women_15_44": 200
+  },
+  "41705": {
+    "name": "Aurach am Hongar",
+    "women_15_44": 332
+  },
+  "41706": {
+    "name": "Berg im Attergau",
+    "women_15_44": 214
+  },
+  "41707": {
+    "name": "Desselbrunn",
+    "women_15_44": 381
+  },
+  "41708": {
+    "name": "Fornach",
+    "women_15_44": 193
+  },
+  "41709": {
+    "name": "Frankenburg am Hausruck",
+    "women_15_44": 827
+  },
+  "41710": {
+    "name": "Frankenmarkt",
+    "women_15_44": 678
+  },
+  "41711": {
+    "name": "Gampern",
+    "women_15_44": 549
+  },
+  "41712": {
+    "name": "Innerschwand am Mondsee",
+    "women_15_44": 229
+  },
+  "41713": {
+    "name": "Lenzing an der Ager ",
+    "women_15_44": 970
+  },
+  "41714": {
+    "name": "Manning",
+    "women_15_44": 131
+  },
+  "41715": {
+    "name": "Mondsee",
+    "women_15_44": 694
+  },
+  "41716": {
+    "name": "Neukirchen an der Vöckla",
+    "women_15_44": 427
+  },
+  "41717": {
+    "name": "Niederthalheim",
+    "women_15_44": 199
+  },
+  "41718": {
+    "name": "Nußdorf am Attersee",
+    "women_15_44": 168
+  },
+  "41719": {
+    "name": "Oberhofen am Irrsee",
+    "women_15_44": 318
+  },
+  "41720": {
+    "name": "Oberndorf bei Schwanenstadt",
+    "women_15_44": 228
+  },
+  "41721": {
+    "name": "Oberwang",
+    "women_15_44": 331
+  },
+  "41722": {
+    "name": "Ottnang am Hausruck",
+    "women_15_44": 692
+  },
+  "41723": {
+    "name": "Pfaffing",
+    "women_15_44": 268
+  },
+  "41724": {
+    "name": "Pilsbach",
+    "women_15_44": 109
+  },
+  "41725": {
+    "name": "Pitzenberg",
+    "women_15_44": 106
+  },
+  "41726": {
+    "name": "Pöndorf",
+    "women_15_44": 386
+  },
+  "41727": {
+    "name": "Puchkirchen am Trattberg",
+    "women_15_44": 192
+  },
+  "41728": {
+    "name": "Pühret",
+    "women_15_44": 122
+  },
+  "41729": {
+    "name": "Redleiten",
+    "women_15_44": 109
+  },
+  "41730": {
+    "name": "Redlham",
+    "women_15_44": 269
+  },
+  "41731": {
+    "name": "Regau",
+    "women_15_44": 1269
+  },
+  "41732": {
+    "name": "Rüstorf",
+    "women_15_44": 448
+  },
+  "41733": {
+    "name": "Rutzenham",
+    "women_15_44": 41
+  },
+  "41734": {
+    "name": "Sankt Georgen im Attergau",
+    "women_15_44": 926
+  },
+  "41735": {
+    "name": "Sankt Lorenz",
+    "women_15_44": 473
+  },
+  "41736": {
+    "name": "Schlatt",
+    "women_15_44": 250
+  },
+  "41737": {
+    "name": "Schörfling am Attersee",
+    "women_15_44": 605
+  },
+  "41738": {
+    "name": "Schwanenstadt",
+    "women_15_44": 919
+  },
+  "41739": {
+    "name": "Seewalchen am Attersee",
+    "women_15_44": 979
+  },
+  "41740": {
+    "name": "Steinbach am Attersee",
+    "women_15_44": 142
+  },
+  "41741": {
+    "name": "Straß im Attergau",
+    "women_15_44": 283
+  },
+  "41742": {
+    "name": "Tiefgraben",
+    "women_15_44": 741
+  },
+  "41743": {
+    "name": "Timelkam",
+    "women_15_44": 982
+  },
+  "41744": {
+    "name": "Ungenach",
+    "women_15_44": 251
+  },
+  "41745": {
+    "name": "Unterach am Attersee",
+    "women_15_44": 223
+  },
+  "41746": {
+    "name": "Vöcklabruck",
+    "women_15_44": 2222
+  },
+  "41747": {
+    "name": "Vöcklamarkt",
+    "women_15_44": 898
+  },
+  "41748": {
+    "name": "Weißenkirchen im Attergau",
+    "women_15_44": 154
+  },
+  "41749": {
+    "name": "Weyregg am Attersee",
+    "women_15_44": 246
+  },
+  "41750": {
+    "name": "Wolfsegg am Hausruck",
+    "women_15_44": 330
+  },
+  "41751": {
+    "name": "Zell am Moos",
+    "women_15_44": 279
+  },
+  "41752": {
+    "name": "Zell am Pettenfirst",
+    "women_15_44": 188
+  },
+  "41801": {
+    "name": "Aichkirchen",
+    "women_15_44": 120
+  },
+  "41802": {
+    "name": "Bachmanning",
+    "women_15_44": 135
+  },
+  "41803": {
+    "name": "Bad Wimsbach-Neydharting",
+    "women_15_44": 393
+  },
+  "41804": {
+    "name": "Buchkirchen",
+    "women_15_44": 653
+  },
+  "41805": {
+    "name": "Eberstalzell",
+    "women_15_44": 555
+  },
+  "41806": {
+    "name": "Edt bei Lambach",
+    "women_15_44": 417
+  },
+  "41807": {
+    "name": "Fischlham",
+    "women_15_44": 232
+  },
+  "41808": {
+    "name": "Gunskirchen",
+    "women_15_44": 1094
+  },
+  "41809": {
+    "name": "Holzhausen",
+    "women_15_44": 237
+  },
+  "41810": {
+    "name": "Krenglbach",
+    "women_15_44": 544
+  },
+  "41811": {
+    "name": "Lambach",
+    "women_15_44": 736
+  },
+  "41812": {
+    "name": "Marchtrenk",
+    "women_15_44": 2677
+  },
+  "41813": {
+    "name": "Neukirchen bei Lambach",
+    "women_15_44": 176
+  },
+  "41814": {
+    "name": "Offenhausen",
+    "women_15_44": 318
+  },
+  "41815": {
+    "name": "Pennewang",
+    "women_15_44": 194
+  },
+  "41816": {
+    "name": "Pichl bei Wels",
+    "women_15_44": 495
+  },
+  "41817": {
+    "name": "Sattledt",
+    "women_15_44": 490
+  },
+  "41818": {
+    "name": "Schleißheim",
+    "women_15_44": 268
+  },
+  "41819": {
+    "name": "Sipbachzell",
+    "women_15_44": 414
+  },
+  "41820": {
+    "name": "Stadl-Paura",
+    "women_15_44": 958
+  },
+  "41821": {
+    "name": "Steinerkirchen an der Traun",
+    "women_15_44": 427
+  },
+  "41822": {
+    "name": "Steinhaus",
+    "women_15_44": 511
+  },
+  "41823": {
+    "name": "Thalheim bei Wels",
+    "women_15_44": 930
+  },
+  "41824": {
+    "name": "Weißkirchen an der Traun",
+    "women_15_44": 589
+  },
+  "50101": {
+    "name": "Salzburg",
+    "women_15_44": 31126
+  },
+  "50201": {
+    "name": "Abtenau",
+    "women_15_44": 991
+  },
+  "50202": {
+    "name": "Adnet",
+    "women_15_44": 647
+  },
+  "50203": {
+    "name": "Annaberg-Lungötz",
+    "women_15_44": 366
+  },
+  "50204": {
+    "name": "Golling an der Salzach",
+    "women_15_44": 795
+  },
+  "50205": {
+    "name": "Hallein",
+    "women_15_44": 4046
+  },
+  "50206": {
+    "name": "Krispl",
+    "women_15_44": 138
+  },
+  "50207": {
+    "name": "Kuchl",
+    "women_15_44": 1368
+  },
+  "50208": {
+    "name": "Oberalm",
+    "women_15_44": 744
+  },
+  "50209": {
+    "name": "Puch bei Hallein",
+    "women_15_44": 850
+  },
+  "50210": {
+    "name": "Rußbach am Paß Gschütt",
+    "women_15_44": 132
+  },
+  "50211": {
+    "name": "Sankt Koloman",
+    "women_15_44": 315
+  },
+  "50212": {
+    "name": "Scheffau am Tennengebirge",
+    "women_15_44": 285
+  },
+  "50213": {
+    "name": "Bad Vigaun",
+    "women_15_44": 385
+  },
+  "50301": {
+    "name": "Anif",
+    "women_15_44": 773
+  },
+  "50302": {
+    "name": "Anthering",
+    "women_15_44": 626
+  },
+  "50303": {
+    "name": "Bergheim",
+    "women_15_44": 1025
+  },
+  "50304": {
+    "name": "Berndorf bei Salzburg",
+    "women_15_44": 326
+  },
+  "50305": {
+    "name": "Bürmoos",
+    "women_15_44": 878
+  },
+  "50306": {
+    "name": "Dorfbeuern",
+    "women_15_44": 285
+  },
+  "50307": {
+    "name": "Ebenau",
+    "women_15_44": 246
+  },
+  "50308": {
+    "name": "Elixhausen",
+    "women_15_44": 538
+  },
+  "50309": {
+    "name": "Elsbethen",
+    "women_15_44": 953
+  },
+  "50310": {
+    "name": "Eugendorf",
+    "women_15_44": 1231
+  },
+  "50311": {
+    "name": "Faistenau",
+    "women_15_44": 567
+  },
+  "50312": {
+    "name": "Fuschl am See",
+    "women_15_44": 343
+  },
+  "50313": {
+    "name": "Göming",
+    "women_15_44": 139
+  },
+  "50314": {
+    "name": "Grödig",
+    "women_15_44": 1311
+  },
+  "50315": {
+    "name": "Großgmain",
+    "women_15_44": 446
+  },
+  "50316": {
+    "name": "Hallwang",
+    "women_15_44": 760
+  },
+  "50317": {
+    "name": "Henndorf am Wallersee",
+    "women_15_44": 882
+  },
+  "50318": {
+    "name": "Hintersee",
+    "women_15_44": 86
+  },
+  "50319": {
+    "name": "Hof bei Salzburg",
+    "women_15_44": 650
+  },
+  "50320": {
+    "name": "Köstendorf",
+    "women_15_44": 494
+  },
+  "50321": {
+    "name": "Koppl",
+    "women_15_44": 667
+  },
+  "50322": {
+    "name": "Lamprechtshausen",
+    "women_15_44": 721
+  },
+  "50323": {
+    "name": "Mattsee",
+    "women_15_44": 589
+  },
+  "50324": {
+    "name": "Neumarkt am Wallersee",
+    "women_15_44": 1215
+  },
+  "50325": {
+    "name": "Nußdorf am Haunsberg",
+    "women_15_44": 443
+  },
+  "50326": {
+    "name": "Oberndorf bei Salzburg",
+    "women_15_44": 1095
+  },
+  "50327": {
+    "name": "Obertrum am See",
+    "women_15_44": 876
+  },
+  "50328": {
+    "name": "Plainfeld",
+    "women_15_44": 220
+  },
+  "50329": {
+    "name": "Sankt Georgen bei Salzburg",
+    "women_15_44": 582
+  },
+  "50330": {
+    "name": "Sankt Gilgen",
+    "women_15_44": 673
+  },
+  "50331": {
+    "name": "Schleedorf",
+    "women_15_44": 222
+  },
+  "50332": {
+    "name": "Seeham",
+    "women_15_44": 357
+  },
+  "50335": {
+    "name": "Straßwalchen",
+    "women_15_44": 1562
+  },
+  "50336": {
+    "name": "Strobl",
+    "women_15_44": 592
+  },
+  "50337": {
+    "name": "Thalgau",
+    "women_15_44": 1124
+  },
+  "50338": {
+    "name": "Wals-Siezenheim",
+    "women_15_44": 2769
+  },
+  "50339": {
+    "name": "Seekirchen am Wallersee",
+    "women_15_44": 2208
+  },
+  "50401": {
+    "name": "Altenmarkt im Pongau",
+    "women_15_44": 907
+  },
+  "50402": {
+    "name": "Bad Hofgastein",
+    "women_15_44": 1059
+  },
+  "50403": {
+    "name": "Bad Gastein",
+    "women_15_44": 618
+  },
+  "50404": {
+    "name": "Bischofshofen",
+    "women_15_44": 1897
+  },
+  "50405": {
+    "name": "Dorfgastein",
+    "women_15_44": 315
+  },
+  "50406": {
+    "name": "Eben im Pongau",
+    "women_15_44": 499
+  },
+  "50407": {
+    "name": "Filzmoos",
+    "women_15_44": 278
+  },
+  "50408": {
+    "name": "Flachau",
+    "women_15_44": 604
+  },
+  "50409": {
+    "name": "Forstau",
+    "women_15_44": 101
+  },
+  "50410": {
+    "name": "Goldegg",
+    "women_15_44": 510
+  },
+  "50411": {
+    "name": "Großarl",
+    "women_15_44": 693
+  },
+  "50412": {
+    "name": "Hüttau",
+    "women_15_44": 249
+  },
+  "50413": {
+    "name": "Hüttschlag",
+    "women_15_44": 145
+  },
+  "50414": {
+    "name": "Kleinarl",
+    "women_15_44": 139
+  },
+  "50415": {
+    "name": "Mühlbach am Hochkönig",
+    "women_15_44": 208
+  },
+  "50416": {
+    "name": "Pfarrwerfen",
+    "women_15_44": 472
+  },
+  "50417": {
+    "name": "Radstadt",
+    "women_15_44": 894
+  },
+  "50418": {
+    "name": "Sankt Johann im Pongau",
+    "women_15_44": 2158
+  },
+  "50419": {
+    "name": "Sankt Martin am Tennengebirge",
+    "women_15_44": 306
+  },
+  "50420": {
+    "name": "Sankt Veit im Pongau",
+    "women_15_44": 712
+  },
+  "50421": {
+    "name": "Schwarzach im Pongau",
+    "women_15_44": 635
+  },
+  "50422": {
+    "name": "Untertauern",
+    "women_15_44": 89
+  },
+  "50423": {
+    "name": "Wagrain",
+    "women_15_44": 552
+  },
+  "50424": {
+    "name": "Werfen",
+    "women_15_44": 535
+  },
+  "50425": {
+    "name": "Werfenweng",
+    "women_15_44": 209
+  },
+  "50501": {
+    "name": "Göriach",
+    "women_15_44": 54
+  },
+  "50502": {
+    "name": "Lessach",
+    "women_15_44": 82
+  },
+  "50503": {
+    "name": "Mariapfarr",
+    "women_15_44": 410
+  },
+  "50504": {
+    "name": "Mauterndorf",
+    "women_15_44": 232
+  },
+  "50505": {
+    "name": "Muhr",
+    "women_15_44": 64
+  },
+  "50506": {
+    "name": "Ramingstein",
+    "women_15_44": 144
+  },
+  "50507": {
+    "name": "Sankt Andrä im Lungau",
+    "women_15_44": 118
+  },
+  "50508": {
+    "name": "Sankt Margarethen im Lungau",
+    "women_15_44": 133
+  },
+  "50509": {
+    "name": "Sankt Michael im Lungau",
+    "women_15_44": 565
+  },
+  "50510": {
+    "name": "Tamsweg",
+    "women_15_44": 973
+  },
+  "50511": {
+    "name": "Thomatal",
+    "women_15_44": 54
+  },
+  "50512": {
+    "name": "Tweng",
+    "women_15_44": 50
+  },
+  "50513": {
+    "name": "Unternberg",
+    "women_15_44": 178
+  },
+  "50514": {
+    "name": "Weißpriach",
+    "women_15_44": 49
+  },
+  "50515": {
+    "name": "Zederhaus",
+    "women_15_44": 212
+  },
+  "50601": {
+    "name": "Bramberg am Wildkogel",
+    "women_15_44": 734
+  },
+  "50602": {
+    "name": "Bruck an der Großglocknerstraße",
+    "women_15_44": 849
+  },
+  "50603": {
+    "name": "Dienten am Hochkönig",
+    "women_15_44": 117
+  },
+  "50604": {
+    "name": "Fusch an der Großglocknerstraße",
+    "women_15_44": 133
+  },
+  "50605": {
+    "name": "Hollersbach im Pinzgau",
+    "women_15_44": 202
+  },
+  "50606": {
+    "name": "Kaprun",
+    "women_15_44": 577
+  },
+  "50607": {
+    "name": "Krimml",
+    "women_15_44": 141
+  },
+  "50608": {
+    "name": "Lend",
+    "women_15_44": 218
+  },
+  "50609": {
+    "name": "Leogang",
+    "women_15_44": 665
+  },
+  "50610": {
+    "name": "Lofer",
+    "women_15_44": 347
+  },
+  "50611": {
+    "name": "Maishofen",
+    "women_15_44": 645
+  },
+  "50612": {
+    "name": "Maria Alm am Steinernen Meer",
+    "women_15_44": 401
+  },
+  "50613": {
+    "name": "Mittersill",
+    "women_15_44": 1008
+  },
+  "50614": {
+    "name": "Neukirchen am Großvenediger",
+    "women_15_44": 436
+  },
+  "50615": {
+    "name": "Niedernsill",
+    "women_15_44": 508
+  },
+  "50616": {
+    "name": "Piesendorf",
+    "women_15_44": 641
+  },
+  "50617": {
+    "name": "Rauris",
+    "women_15_44": 553
+  },
+  "50618": {
+    "name": "Saalbach-Hinterglemm",
+    "women_15_44": 491
+  },
+  "50619": {
+    "name": "Saalfelden am Steinernen Meer",
+    "women_15_44": 2985
+  },
+  "50620": {
+    "name": "Sankt Martin bei Lofer",
+    "women_15_44": 220
+  },
+  "50621": {
+    "name": "Stuhlfelden",
+    "women_15_44": 249
+  },
+  "50622": {
+    "name": "Taxenbach",
+    "women_15_44": 503
+  },
+  "50623": {
+    "name": "Unken",
+    "women_15_44": 343
+  },
+  "50624": {
+    "name": "Uttendorf",
+    "women_15_44": 542
+  },
+  "50625": {
+    "name": "Viehhofen",
+    "women_15_44": 97
+  },
+  "50626": {
+    "name": "Wald im Pinzgau",
+    "women_15_44": 194
+  },
+  "50627": {
+    "name": "Weißbach bei Lofer",
+    "women_15_44": 64
+  },
+  "50628": {
+    "name": "Zell am See",
+    "women_15_44": 1748
+  },
+  "60101": {
+    "name": "Graz",
+    "women_15_44": 66622
+  },
+  "60305": {
+    "name": "Frauental an der Laßnitz",
+    "women_15_44": 544
+  },
+  "60318": {
+    "name": "Lannach",
+    "women_15_44": 600
+  },
+  "60323": {
+    "name": "Pölfing-Brunn",
+    "women_15_44": 211
+  },
+  "60324": {
+    "name": "Preding",
+    "women_15_44": 316
+  },
+  "60326": {
+    "name": "Sankt Josef (Weststeiermark)",
+    "women_15_44": 279
+  },
+  "60329": {
+    "name": "Sankt Peter im Sulmtal",
+    "women_15_44": 194
+  },
+  "60341": {
+    "name": "Wettmannstätten",
+    "women_15_44": 268
+  },
+  "60344": {
+    "name": "Deutschlandsberg",
+    "women_15_44": 1835
+  },
+  "60345": {
+    "name": "Eibiswald",
+    "women_15_44": 859
+  },
+  "60346": {
+    "name": "Groß Sankt Florian",
+    "women_15_44": 664
+  },
+  "60347": {
+    "name": "Sankt Martin im Sulmtal",
+    "women_15_44": 422
+  },
+  "60348": {
+    "name": "Sankt Stefan ob Stainz",
+    "women_15_44": 580
+  },
+  "60349": {
+    "name": "Bad Schwanberg",
+    "women_15_44": 641
+  },
+  "60350": {
+    "name": "Stainz",
+    "women_15_44": 1370
+  },
+  "60351": {
+    "name": "Wies",
+    "women_15_44": 630
+  },
+  "60608": {
+    "name": "Feldkirchen bei Graz",
+    "women_15_44": 1423
+  },
+  "60611": {
+    "name": "Gössendorf",
+    "women_15_44": 658
+  },
+  "60613": {
+    "name": "Gratkorn",
+    "women_15_44": 1488
+  },
+  "60617": {
+    "name": "Hart bei Graz",
+    "women_15_44": 939
+  },
+  "60618": {
+    "name": "Haselsdorf-Tobelbad",
+    "women_15_44": 263
+  },
+  "60619": {
+    "name": "Hausmannstätten",
+    "women_15_44": 675
+  },
+  "60623": {
+    "name": "Kainbach bei Graz",
+    "women_15_44": 413
+  },
+  "60624": {
+    "name": "Kalsdorf bei Graz",
+    "women_15_44": 1833
+  },
+  "60626": {
+    "name": "Kumberg",
+    "women_15_44": 623
+  },
+  "60628": {
+    "name": "Laßnitzhöhe",
+    "women_15_44": 453
+  },
+  "60629": {
+    "name": "Lieboch",
+    "women_15_44": 1035
+  },
+  "60632": {
+    "name": "Peggau",
+    "women_15_44": 429
+  },
+  "60639": {
+    "name": "Sankt Bartholomä",
+    "women_15_44": 240
+  },
+  "60641": {
+    "name": "Sankt Oswald bei Plankenwarth",
+    "women_15_44": 190
+  },
+  "60642": {
+    "name": "Sankt Radegund bei Graz",
+    "women_15_44": 327
+  },
+  "60645": {
+    "name": "Semriach",
+    "women_15_44": 480
+  },
+  "60646": {
+    "name": "Stattegg",
+    "women_15_44": 429
+  },
+  "60647": {
+    "name": "Stiwoll",
+    "women_15_44": 111
+  },
+  "60648": {
+    "name": "Thal",
+    "women_15_44": 388
+  },
+  "60651": {
+    "name": "Übelbach",
+    "women_15_44": 309
+  },
+  "60653": {
+    "name": "Vasoldsberg",
+    "women_15_44": 703
+  },
+  "60654": {
+    "name": "Weinitzen",
+    "women_15_44": 386
+  },
+  "60655": {
+    "name": "Werndorf",
+    "women_15_44": 585
+  },
+  "60656": {
+    "name": "Wundschuh",
+    "women_15_44": 296
+  },
+  "60659": {
+    "name": "Deutschfeistritz",
+    "women_15_44": 785
+  },
+  "60660": {
+    "name": "Dobl-Zwaring",
+    "women_15_44": 641
+  },
+  "60661": {
+    "name": "Eggersdorf bei Graz",
+    "women_15_44": 1219
+  },
+  "60662": {
+    "name": "Fernitz-Mellach",
+    "women_15_44": 791
+  },
+  "60663": {
+    "name": "Frohnleiten",
+    "women_15_44": 1087
+  },
+  "60664": {
+    "name": "Gratwein-Straßengel",
+    "women_15_44": 1995
+  },
+  "60665": {
+    "name": "Hitzendorf",
+    "women_15_44": 1088
+  },
+  "60666": {
+    "name": "Nestelbach bei Graz",
+    "women_15_44": 434
+  },
+  "60667": {
+    "name": "Raaba-Grambach",
+    "women_15_44": 956
+  },
+  "60668": {
+    "name": "Sankt Marein bei Graz",
+    "women_15_44": 583
+  },
+  "60669": {
+    "name": "Seiersberg-Pirka",
+    "women_15_44": 2165
+  },
+  "60670": {
+    "name": "Premstätten",
+    "women_15_44": 1324
+  },
+  "61001": {
+    "name": "Allerheiligen bei Wildon",
+    "women_15_44": 261
+  },
+  "61002": {
+    "name": "Arnfels",
+    "women_15_44": 132
+  },
+  "61007": {
+    "name": "Empersdorf",
+    "women_15_44": 198
+  },
+  "61008": {
+    "name": "Gabersdorf",
+    "women_15_44": 253
+  },
+  "61012": {
+    "name": "Gralla",
+    "women_15_44": 574
+  },
+  "61013": {
+    "name": "Großklein",
+    "women_15_44": 335
+  },
+  "61016": {
+    "name": "Heimschuh",
+    "women_15_44": 329
+  },
+  "61017": {
+    "name": "Hengsberg",
+    "women_15_44": 270
+  },
+  "61019": {
+    "name": "Kitzeck im Sausal",
+    "women_15_44": 188
+  },
+  "61020": {
+    "name": "Lang",
+    "women_15_44": 230
+  },
+  "61021": {
+    "name": "Lebring-Sankt Margarethen",
+    "women_15_44": 380
+  },
+  "61024": {
+    "name": "Oberhaag",
+    "women_15_44": 295
+  },
+  "61027": {
+    "name": "Ragnitz",
+    "women_15_44": 296
+  },
+  "61030": {
+    "name": "Sankt Andrä-Höch",
+    "women_15_44": 250
+  },
+  "61032": {
+    "name": "Sankt Johann im Saggautal",
+    "women_15_44": 308
+  },
+  "61033": {
+    "name": "Sankt Nikolai im Sausal",
+    "women_15_44": 327
+  },
+  "61043": {
+    "name": "Tillmitsch",
+    "women_15_44": 703
+  },
+  "61045": {
+    "name": "Wagna",
+    "women_15_44": 1145
+  },
+  "61049": {
+    "name": "Ehrenhausen an der Weinstraße",
+    "women_15_44": 410
+  },
+  "61050": {
+    "name": "Gamlitz",
+    "women_15_44": 484
+  },
+  "61051": {
+    "name": "Gleinstätten",
+    "women_15_44": 456
+  },
+  "61052": {
+    "name": "Heiligenkreuz am Waasen",
+    "women_15_44": 488
+  },
+  "61053": {
+    "name": "Leibnitz",
+    "women_15_44": 2383
+  },
+  "61054": {
+    "name": "Leutschach an der Weinstraße",
+    "women_15_44": 540
+  },
+  "61055": {
+    "name": "Sankt Georgen an der Stiefing",
+    "women_15_44": 267
+  },
+  "61057": {
+    "name": "Schwarzautal",
+    "women_15_44": 364
+  },
+  "61059": {
+    "name": "Wildon",
+    "women_15_44": 977
+  },
+  "61060": {
+    "name": "Sankt Veit in der Südsteiermark",
+    "women_15_44": 697
+  },
+  "61061": {
+    "name": "Straß in Steiermark",
+    "women_15_44": 1096
+  },
+  "61101": {
+    "name": "Eisenerz",
+    "women_15_44": 345
+  },
+  "61105": {
+    "name": "Kalwang",
+    "women_15_44": 135
+  },
+  "61106": {
+    "name": "Kammern im Liesingtal",
+    "women_15_44": 249
+  },
+  "61107": {
+    "name": "Kraubath an der Mur",
+    "women_15_44": 192
+  },
+  "61108": {
+    "name": "Leoben",
+    "women_15_44": 4322
+  },
+  "61109": {
+    "name": "Mautern in Steiermark",
+    "women_15_44": 231
+  },
+  "61110": {
+    "name": "Niklasdorf",
+    "women_15_44": 354
+  },
+  "61111": {
+    "name": "Proleb",
+    "women_15_44": 235
+  },
+  "61112": {
+    "name": "Radmer",
+    "women_15_44": 58
+  },
+  "61113": {
+    "name": "Sankt Michael in Obersteiermark",
+    "women_15_44": 506
+  },
+  "61114": {
+    "name": "Sankt Peter-Freienstein",
+    "women_15_44": 352
+  },
+  "61115": {
+    "name": "Sankt Stefan ob Leoben",
+    "women_15_44": 259
+  },
+  "61116": {
+    "name": "Traboch",
+    "women_15_44": 230
+  },
+  "61118": {
+    "name": "Vordernberg",
+    "women_15_44": 112
+  },
+  "61119": {
+    "name": "Wald am Schoberpaß",
+    "women_15_44": 72
+  },
+  "61120": {
+    "name": "Trofaiach",
+    "women_15_44": 1658
+  },
+  "61203": {
+    "name": "Aigen im Ennstal",
+    "women_15_44": 491
+  },
+  "61204": {
+    "name": "Altaussee",
+    "women_15_44": 240
+  },
+  "61205": {
+    "name": "Altenmarkt bei Sankt Gallen",
+    "women_15_44": 108
+  },
+  "61206": {
+    "name": "Ardning",
+    "women_15_44": 181
+  },
+  "61207": {
+    "name": "Bad Aussee",
+    "women_15_44": 740
+  },
+  "61213": {
+    "name": "Gröbming",
+    "women_15_44": 549
+  },
+  "61215": {
+    "name": "Grundlsee",
+    "women_15_44": 152
+  },
+  "61217": {
+    "name": "Haus",
+    "women_15_44": 388
+  },
+  "61222": {
+    "name": "Lassing",
+    "women_15_44": 258
+  },
+  "61236": {
+    "name": "Ramsau am Dachstein",
+    "women_15_44": 476
+  },
+  "61243": {
+    "name": "Selzthal",
+    "women_15_44": 202
+  },
+  "61247": {
+    "name": "Trieben",
+    "women_15_44": 490
+  },
+  "61251": {
+    "name": "Wildalpen",
+    "women_15_44": 46
+  },
+  "61252": {
+    "name": "Wörschach",
+    "women_15_44": 217
+  },
+  "61253": {
+    "name": "Admont",
+    "women_15_44": 757
+  },
+  "61254": {
+    "name": "Aich",
+    "women_15_44": 247
+  },
+  "61255": {
+    "name": "Bad Mitterndorf",
+    "women_15_44": 738
+  },
+  "61256": {
+    "name": "Gaishorn am See",
+    "women_15_44": 223
+  },
+  "61257": {
+    "name": "Irdning-Donnersbachtal",
+    "women_15_44": 727
+  },
+  "61258": {
+    "name": "Landl",
+    "women_15_44": 280
+  },
+  "61259": {
+    "name": "Liezen",
+    "women_15_44": 1342
+  },
+  "61260": {
+    "name": "Michaelerberg-Pruggern",
+    "women_15_44": 226
+  },
+  "61261": {
+    "name": "Mitterberg-Sankt Martin",
+    "women_15_44": 295
+  },
+  "61262": {
+    "name": "Öblarn",
+    "women_15_44": 320
+  },
+  "61263": {
+    "name": "Rottenmann",
+    "women_15_44": 779
+  },
+  "61264": {
+    "name": "Sankt Gallen",
+    "women_15_44": 276
+  },
+  "61265": {
+    "name": "Schladming",
+    "women_15_44": 1059
+  },
+  "61266": {
+    "name": "Sölk",
+    "women_15_44": 223
+  },
+  "61267": {
+    "name": "Stainach-Pürgg",
+    "women_15_44": 443
+  },
+  "61410": {
+    "name": "Mühlen",
+    "women_15_44": 118
+  },
+  "61413": {
+    "name": "Niederwölz",
+    "women_15_44": 105
+  },
+  "61425": {
+    "name": "Sankt Peter am Kammersberg",
+    "women_15_44": 306
+  },
+  "61428": {
+    "name": "Schöder",
+    "women_15_44": 120
+  },
+  "61437": {
+    "name": "Krakau",
+    "women_15_44": 213
+  },
+  "61438": {
+    "name": "Murau",
+    "women_15_44": 493
+  },
+  "61439": {
+    "name": "Neumarkt in der Steiermark",
+    "women_15_44": 712
+  },
+  "61440": {
+    "name": "Oberwölz",
+    "women_15_44": 451
+  },
+  "61441": {
+    "name": "Ranten",
+    "women_15_44": 176
+  },
+  "61442": {
+    "name": "Sankt Georgen am Kreischberg",
+    "women_15_44": 246
+  },
+  "61443": {
+    "name": "Sankt Lambrecht",
+    "women_15_44": 243
+  },
+  "61444": {
+    "name": "Scheifling",
+    "women_15_44": 346
+  },
+  "61445": {
+    "name": "Stadl-Predlitz",
+    "women_15_44": 244
+  },
+  "61446": {
+    "name": "Teufenbach-Katsch",
+    "women_15_44": 292
+  },
+  "61611": {
+    "name": "Krottendorf-Gaisfeld",
+    "women_15_44": 367
+  },
+  "61612": {
+    "name": "Ligist",
+    "women_15_44": 549
+  },
+  "61615": {
+    "name": "Mooskirchen",
+    "women_15_44": 365
+  },
+  "61618": {
+    "name": "Rosental an der Kainach",
+    "women_15_44": 261
+  },
+  "61621": {
+    "name": "Sankt Martin am Wöllmißberg",
+    "women_15_44": 123
+  },
+  "61624": {
+    "name": "Stallhofen",
+    "women_15_44": 565
+  },
+  "61625": {
+    "name": "Voitsberg",
+    "women_15_44": 1486
+  },
+  "61626": {
+    "name": "Bärnbach",
+    "women_15_44": 1014
+  },
+  "61627": {
+    "name": "Edelschrott",
+    "women_15_44": 219
+  },
+  "61628": {
+    "name": "Geistthal-Södingberg",
+    "women_15_44": 215
+  },
+  "61629": {
+    "name": "Hirschegg-Pack",
+    "women_15_44": 141
+  },
+  "61630": {
+    "name": "Kainach bei Voitsberg",
+    "women_15_44": 231
+  },
+  "61631": {
+    "name": "Köflach",
+    "women_15_44": 1443
+  },
+  "61632": {
+    "name": "Maria Lankowitz",
+    "women_15_44": 376
+  },
+  "61633": {
+    "name": "Söding-Sankt Johann",
+    "women_15_44": 723
+  },
+  "61701": {
+    "name": "Albersdorf-Prebuch",
+    "women_15_44": 418
+  },
+  "61708": {
+    "name": "Fischbach",
+    "women_15_44": 225
+  },
+  "61710": {
+    "name": "Floing",
+    "women_15_44": 193
+  },
+  "61711": {
+    "name": "Gasen",
+    "women_15_44": 147
+  },
+  "61716": {
+    "name": "Markt Hartmannsdorf",
+    "women_15_44": 482
+  },
+  "61719": {
+    "name": "Hofstätten an der Raab",
+    "women_15_44": 427
+  },
+  "61727": {
+    "name": "Ludersdorf-Wilfersdorf",
+    "women_15_44": 466
+  },
+  "61728": {
+    "name": "Miesenbach bei Birkfeld",
+    "women_15_44": 97
+  },
+  "61729": {
+    "name": "Mitterdorf an der Raab",
+    "women_15_44": 357
+  },
+  "61730": {
+    "name": "Mortantsch",
+    "women_15_44": 383
+  },
+  "61731": {
+    "name": "Naas",
+    "women_15_44": 214
+  },
+  "61740": {
+    "name": "Puch bei Weiz",
+    "women_15_44": 295
+  },
+  "61741": {
+    "name": "Ratten",
+    "women_15_44": 142
+  },
+  "61743": {
+    "name": "Rettenegg",
+    "women_15_44": 98
+  },
+  "61744": {
+    "name": "Sankt Kathrein am Hauenstein",
+    "women_15_44": 94
+  },
+  "61745": {
+    "name": "Sankt Kathrein am Offenegg",
+    "women_15_44": 141
+  },
+  "61746": {
+    "name": "Sankt Margarethen an der Raab",
+    "women_15_44": 677
+  },
+  "61748": {
+    "name": "Sinabelkirchen",
+    "women_15_44": 812
+  },
+  "61750": {
+    "name": "Strallegg",
+    "women_15_44": 296
+  },
+  "61751": {
+    "name": "Thannhausen",
+    "women_15_44": 377
+  },
+  "61756": {
+    "name": "Anger",
+    "women_15_44": 604
+  },
+  "61757": {
+    "name": "Birkfeld",
+    "women_15_44": 776
+  },
+  "61758": {
+    "name": "Fladnitz an der Teichalm",
+    "women_15_44": 307
+  },
+  "61759": {
+    "name": "Gersdorf an der Feistritz",
+    "women_15_44": 304
+  },
+  "61760": {
+    "name": "Gleisdorf",
+    "women_15_44": 2079
+  },
+  "61761": {
+    "name": "Gutenberg",
+    "women_15_44": 257
+  },
+  "61762": {
+    "name": "Ilztal",
+    "women_15_44": 360
+  },
+  "61763": {
+    "name": "Passail",
+    "women_15_44": 654
+  },
+  "61764": {
+    "name": "Pischelsdorf am Kulm",
+    "women_15_44": 660
+  },
+  "61765": {
+    "name": "Sankt Ruprecht an der Raab",
+    "women_15_44": 1014
+  },
+  "61766": {
+    "name": "Weiz",
+    "women_15_44": 2079
+  },
+  "62007": {
+    "name": "Fohnsdorf",
+    "women_15_44": 1212
+  },
+  "62008": {
+    "name": "Gaal",
+    "women_15_44": 206
+  },
+  "62010": {
+    "name": "Hohentauern",
+    "women_15_44": 46
+  },
+  "62014": {
+    "name": "Kobenz",
+    "women_15_44": 336
+  },
+  "62021": {
+    "name": "Pusterwald",
+    "women_15_44": 59
+  },
+  "62026": {
+    "name": "Sankt Georgen ob Judenburg",
+    "women_15_44": 115
+  },
+  "62032": {
+    "name": "Sankt Peter ob Judenburg",
+    "women_15_44": 157
+  },
+  "62034": {
+    "name": "Seckau",
+    "women_15_44": 203
+  },
+  "62036": {
+    "name": "Unzmarkt-Frauenburg",
+    "women_15_44": 193
+  },
+  "62038": {
+    "name": "Zeltweg",
+    "women_15_44": 1119
+  },
+  "62039": {
+    "name": "Lobmingtal",
+    "women_15_44": 271
+  },
+  "62040": {
+    "name": "Judenburg",
+    "women_15_44": 1499
+  },
+  "62041": {
+    "name": "Knittelfeld",
+    "women_15_44": 2158
+  },
+  "62042": {
+    "name": "Obdach",
+    "women_15_44": 579
+  },
+  "62043": {
+    "name": "Pöls-Oberkurzheim",
+    "women_15_44": 407
+  },
+  "62044": {
+    "name": "Pölstal",
+    "women_15_44": 366
+  },
+  "62045": {
+    "name": "Sankt Marein-Feistritz",
+    "women_15_44": 298
+  },
+  "62046": {
+    "name": "Sankt Margarethen bei Knittelfeld",
+    "women_15_44": 391
+  },
+  "62047": {
+    "name": "Spielberg",
+    "women_15_44": 828
+  },
+  "62048": {
+    "name": "Weißkirchen in Steiermark",
+    "women_15_44": 717
+  },
+  "62105": {
+    "name": "Breitenau am Hochlantsch",
+    "women_15_44": 190
+  },
+  "62115": {
+    "name": "Krieglach",
+    "women_15_44": 855
+  },
+  "62116": {
+    "name": "Langenwang",
+    "women_15_44": 606
+  },
+  "62125": {
+    "name": "Pernegg an der Mur",
+    "women_15_44": 382
+  },
+  "62128": {
+    "name": "Sankt Lorenzen im Mürztal",
+    "women_15_44": 598
+  },
+  "62131": {
+    "name": "Spital am Semmering",
+    "women_15_44": 162
+  },
+  "62132": {
+    "name": "Stanz im Mürztal",
+    "women_15_44": 254
+  },
+  "62135": {
+    "name": "Turnau",
+    "women_15_44": 228
+  },
+  "62138": {
+    "name": "Aflenz",
+    "women_15_44": 339
+  },
+  "62139": {
+    "name": "Bruck an der Mur",
+    "women_15_44": 2525
+  },
+  "62140": {
+    "name": "Kapfenberg",
+    "women_15_44": 3440
+  },
+  "62141": {
+    "name": "Kindberg",
+    "women_15_44": 1245
+  },
+  "62142": {
+    "name": "Mariazell",
+    "women_15_44": 458
+  },
+  "62143": {
+    "name": "Mürzzuschlag",
+    "women_15_44": 1073
+  },
+  "62144": {
+    "name": "Neuberg an der Mürz",
+    "women_15_44": 294
+  },
+  "62145": {
+    "name": "Sankt Barbara im Mürztal",
+    "women_15_44": 886
+  },
+  "62146": {
+    "name": "Sankt Marein im Mürztal",
+    "women_15_44": 511
+  },
+  "62147": {
+    "name": "Thörl",
+    "women_15_44": 305
+  },
+  "62148": {
+    "name": "Tragöß-Sankt Katharein",
+    "women_15_44": 236
+  },
+  "62202": {
+    "name": "Bad Blumau",
+    "women_15_44": 286
+  },
+  "62205": {
+    "name": "Buch-Sankt Magdalena",
+    "women_15_44": 347
+  },
+  "62206": {
+    "name": "Burgau",
+    "women_15_44": 148
+  },
+  "62209": {
+    "name": "Ebersdorf",
+    "women_15_44": 223
+  },
+  "62211": {
+    "name": "Friedberg",
+    "women_15_44": 437
+  },
+  "62214": {
+    "name": "Greinbach",
+    "women_15_44": 308
+  },
+  "62216": {
+    "name": "Großsteinbach",
+    "women_15_44": 182
+  },
+  "62219": {
+    "name": "Hartberg",
+    "women_15_44": 1051
+  },
+  "62220": {
+    "name": "Hartberg Umgebung",
+    "women_15_44": 352
+  },
+  "62226": {
+    "name": "Lafnitz",
+    "women_15_44": 230
+  },
+  "62232": {
+    "name": "Ottendorf an der Rittschein",
+    "women_15_44": 251
+  },
+  "62233": {
+    "name": "Pinggau",
+    "women_15_44": 489
+  },
+  "62235": {
+    "name": "Pöllauberg",
+    "women_15_44": 303
+  },
+  "62242": {
+    "name": "Sankt Jakob im Walde",
+    "women_15_44": 152
+  },
+  "62244": {
+    "name": "Sankt Johann in der Haide",
+    "women_15_44": 414
+  },
+  "62245": {
+    "name": "Sankt Lorenzen am Wechsel",
+    "women_15_44": 212
+  },
+  "62247": {
+    "name": "Schäffern",
+    "women_15_44": 228
+  },
+  "62256": {
+    "name": "Stubenberg",
+    "women_15_44": 322
+  },
+  "62262": {
+    "name": "Wenigzell",
+    "women_15_44": 187
+  },
+  "62264": {
+    "name": "Bad Waltersdorf",
+    "women_15_44": 631
+  },
+  "62265": {
+    "name": "Dechantskirchen",
+    "women_15_44": 316
+  },
+  "62266": {
+    "name": "Feistritztal",
+    "women_15_44": 358
+  },
+  "62268": {
+    "name": "Grafendorf bei Hartberg",
+    "women_15_44": 531
+  },
+  "62269": {
+    "name": "Großwilfersdorf",
+    "women_15_44": 343
+  },
+  "62270": {
+    "name": "Hartl",
+    "women_15_44": 350
+  },
+  "62271": {
+    "name": "Ilz",
+    "women_15_44": 652
+  },
+  "62272": {
+    "name": "Kaindorf",
+    "women_15_44": 506
+  },
+  "62273": {
+    "name": "Bad Loipersdorf",
+    "women_15_44": 279
+  },
+  "62274": {
+    "name": "Neudau",
+    "women_15_44": 232
+  },
+  "62275": {
+    "name": "Pöllau",
+    "women_15_44": 884
+  },
+  "62276": {
+    "name": "Rohr bei Hartberg",
+    "women_15_44": 222
+  },
+  "62277": {
+    "name": "Rohrbach an der Lafnitz",
+    "women_15_44": 402
+  },
+  "62278": {
+    "name": "Vorau",
+    "women_15_44": 692
+  },
+  "62279": {
+    "name": "Waldbach-Mönichwald",
+    "women_15_44": 212
+  },
+  "62280": {
+    "name": "Fürstenfeld",
+    "women_15_44": 1663
+  },
+  "62311": {
+    "name": "Edelsbach bei Feldbach",
+    "women_15_44": 232
+  },
+  "62314": {
+    "name": "Eichkögl",
+    "women_15_44": 246
+  },
+  "62326": {
+    "name": "Halbenrain",
+    "women_15_44": 237
+  },
+  "62330": {
+    "name": "Jagerberg",
+    "women_15_44": 228
+  },
+  "62332": {
+    "name": "Kapfenstein",
+    "women_15_44": 250
+  },
+  "62335": {
+    "name": "Klöch",
+    "women_15_44": 155
+  },
+  "62343": {
+    "name": "Mettersdorf am Saßbach",
+    "women_15_44": 185
+  },
+  "62368": {
+    "name": "Tieschen",
+    "women_15_44": 160
+  },
+  "62372": {
+    "name": "Unterlamm",
+    "women_15_44": 195
+  },
+  "62375": {
+    "name": "Bad Gleichenberg",
+    "women_15_44": 806
+  },
+  "62376": {
+    "name": "Bad Radkersburg",
+    "women_15_44": 403
+  },
+  "62377": {
+    "name": "Deutsch Goritz",
+    "women_15_44": 255
+  },
+  "62378": {
+    "name": "Fehring",
+    "women_15_44": 1096
+  },
+  "62379": {
+    "name": "Feldbach",
+    "women_15_44": 2243
+  },
+  "62380": {
+    "name": "Gnas",
+    "women_15_44": 941
+  },
+  "62381": {
+    "name": "Kirchbach-Zerlach",
+    "women_15_44": 483
+  },
+  "62382": {
+    "name": "Kirchberg an der Raab",
+    "women_15_44": 775
+  },
+  "62383": {
+    "name": "Mureck",
+    "women_15_44": 473
+  },
+  "62384": {
+    "name": "Paldau",
+    "women_15_44": 527
+  },
+  "62385": {
+    "name": "Pirching am Traubenberg",
+    "women_15_44": 419
+  },
+  "62386": {
+    "name": "Riegersburg",
+    "women_15_44": 740
+  },
+  "62387": {
+    "name": "Sankt Anna am Aigen",
+    "women_15_44": 336
+  },
+  "62388": {
+    "name": "Sankt Peter am Ottersbach",
+    "women_15_44": 417
+  },
+  "62389": {
+    "name": "Sankt Stefan im Rosental",
+    "women_15_44": 619
+  },
+  "62390": {
+    "name": "Straden",
+    "women_15_44": 442
+  },
+  "70101": {
+    "name": "Innsbruck",
+    "women_15_44": 28284
+  },
+  "70201": {
+    "name": "Arzl im Pitztal",
+    "women_15_44": 548
+  },
+  "70202": {
+    "name": "Haiming",
+    "women_15_44": 868
+  },
+  "70203": {
+    "name": "Imst",
+    "women_15_44": 2076
+  },
+  "70204": {
+    "name": "Imsterberg",
+    "women_15_44": 160
+  },
+  "70205": {
+    "name": "Jerzens",
+    "women_15_44": 154
+  },
+  "70206": {
+    "name": "Karres",
+    "women_15_44": 115
+  },
+  "70207": {
+    "name": "Karrösten",
+    "women_15_44": 127
+  },
+  "70208": {
+    "name": "Längenfeld",
+    "women_15_44": 1011
+  },
+  "70209": {
+    "name": "Mieming",
+    "women_15_44": 646
+  },
+  "70210": {
+    "name": "Mils bei Imst",
+    "women_15_44": 123
+  },
+  "70211": {
+    "name": "Mötz",
+    "women_15_44": 249
+  },
+  "70212": {
+    "name": "Nassereith",
+    "women_15_44": 387
+  },
+  "70213": {
+    "name": "Obsteig",
+    "women_15_44": 254
+  },
+  "70214": {
+    "name": "Oetz",
+    "women_15_44": 423
+  },
+  "70215": {
+    "name": "Rietz",
+    "women_15_44": 474
+  },
+  "70216": {
+    "name": "Roppen",
+    "women_15_44": 371
+  },
+  "70217": {
+    "name": "Sankt Leonhard im Pitztal",
+    "women_15_44": 250
+  },
+  "70218": {
+    "name": "Sautens",
+    "women_15_44": 288
+  },
+  "70219": {
+    "name": "Silz",
+    "women_15_44": 426
+  },
+  "70220": {
+    "name": "Sölden",
+    "women_15_44": 582
+  },
+  "70221": {
+    "name": "Stams",
+    "women_15_44": 274
+  },
+  "70222": {
+    "name": "Tarrenz",
+    "women_15_44": 512
+  },
+  "70223": {
+    "name": "Umhausen",
+    "women_15_44": 707
+  },
+  "70224": {
+    "name": "Wenns",
+    "women_15_44": 417
+  },
+  "70301": {
+    "name": "Absam",
+    "women_15_44": 1255
+  },
+  "70302": {
+    "name": "Aldrans",
+    "women_15_44": 498
+  },
+  "70303": {
+    "name": "Ampass",
+    "women_15_44": 350
+  },
+  "70304": {
+    "name": "Axams",
+    "women_15_44": 1096
+  },
+  "70305": {
+    "name": "Baumkirchen",
+    "women_15_44": 197
+  },
+  "70306": {
+    "name": "Birgitz",
+    "women_15_44": 258
+  },
+  "70307": {
+    "name": "Ellbögen",
+    "women_15_44": 218
+  },
+  "70308": {
+    "name": "Flaurling",
+    "women_15_44": 246
+  },
+  "70309": {
+    "name": "Fritzens",
+    "women_15_44": 389
+  },
+  "70310": {
+    "name": "Fulpmes",
+    "women_15_44": 820
+  },
+  "70311": {
+    "name": "Gnadenwald",
+    "women_15_44": 136
+  },
+  "70312": {
+    "name": "Götzens",
+    "women_15_44": 759
+  },
+  "70313": {
+    "name": "Gries am Brenner",
+    "women_15_44": 224
+  },
+  "70314": {
+    "name": "Gries im Sellrain",
+    "women_15_44": 122
+  },
+  "70315": {
+    "name": "Grinzens",
+    "women_15_44": 269
+  },
+  "70317": {
+    "name": "Gschnitz",
+    "women_15_44": 91
+  },
+  "70318": {
+    "name": "Hatting",
+    "women_15_44": 277
+  },
+  "70319": {
+    "name": "Inzing",
+    "women_15_44": 748
+  },
+  "70320": {
+    "name": "Kematen in Tirol",
+    "women_15_44": 661
+  },
+  "70322": {
+    "name": "Kolsass",
+    "women_15_44": 298
+  },
+  "70323": {
+    "name": "Kolsassberg",
+    "women_15_44": 163
+  },
+  "70325": {
+    "name": "Lans",
+    "women_15_44": 204
+  },
+  "70326": {
+    "name": "Leutasch",
+    "women_15_44": 433
+  },
+  "70328": {
+    "name": "Mieders",
+    "women_15_44": 384
+  },
+  "70329": {
+    "name": "Mils",
+    "women_15_44": 800
+  },
+  "70331": {
+    "name": "Mutters",
+    "women_15_44": 400
+  },
+  "70332": {
+    "name": "Natters",
+    "women_15_44": 377
+  },
+  "70333": {
+    "name": "Navis",
+    "women_15_44": 357
+  },
+  "70334": {
+    "name": "Neustift im Stubaital",
+    "women_15_44": 925
+  },
+  "70335": {
+    "name": "Oberhofen im Inntal",
+    "women_15_44": 350
+  },
+  "70336": {
+    "name": "Obernberg am Brenner",
+    "women_15_44": 54
+  },
+  "70337": {
+    "name": "Oberperfuss",
+    "women_15_44": 547
+  },
+  "70338": {
+    "name": "Patsch",
+    "women_15_44": 189
+  },
+  "70339": {
+    "name": "Pettnau",
+    "women_15_44": 206
+  },
+  "70340": {
+    "name": "Pfaffenhofen",
+    "women_15_44": 258
+  },
+  "70342": {
+    "name": "Polling in Tirol",
+    "women_15_44": 272
+  },
+  "70343": {
+    "name": "Ranggen",
+    "women_15_44": 201
+  },
+  "70344": {
+    "name": "Reith bei Seefeld",
+    "women_15_44": 296
+  },
+  "70345": {
+    "name": "Rinn",
+    "women_15_44": 356
+  },
+  "70346": {
+    "name": "Rum",
+    "women_15_44": 1779
+  },
+  "70347": {
+    "name": "Sankt Sigmund im Sellrain",
+    "women_15_44": 35
+  },
+  "70348": {
+    "name": "Scharnitz",
+    "women_15_44": 219
+  },
+  "70349": {
+    "name": "Schmirn",
+    "women_15_44": 145
+  },
+  "70350": {
+    "name": "Schönberg im Stubaital",
+    "women_15_44": 190
+  },
+  "70351": {
+    "name": "Seefeld in Tirol",
+    "women_15_44": 546
+  },
+  "70352": {
+    "name": "Sellrain",
+    "women_15_44": 203
+  },
+  "70353": {
+    "name": "Sistrans",
+    "women_15_44": 393
+  },
+  "70354": {
+    "name": "Hall in Tirol",
+    "women_15_44": 2766
+  },
+  "70355": {
+    "name": "Steinach am Brenner",
+    "women_15_44": 636
+  },
+  "70356": {
+    "name": "Telfes im Stubai",
+    "women_15_44": 265
+  },
+  "70357": {
+    "name": "Telfs",
+    "women_15_44": 3087
+  },
+  "70358": {
+    "name": "Thaur",
+    "women_15_44": 812
+  },
+  "70359": {
+    "name": "Trins",
+    "women_15_44": 270
+  },
+  "70360": {
+    "name": "Tulfes",
+    "women_15_44": 302
+  },
+  "70361": {
+    "name": "Unterperfuss",
+    "women_15_44": 39
+  },
+  "70362": {
+    "name": "Vals",
+    "women_15_44": 87
+  },
+  "70364": {
+    "name": "Völs",
+    "women_15_44": 1318
+  },
+  "70365": {
+    "name": "Volders",
+    "women_15_44": 838
+  },
+  "70366": {
+    "name": "Wattenberg",
+    "women_15_44": 153
+  },
+  "70367": {
+    "name": "Wattens",
+    "women_15_44": 1458
+  },
+  "70368": {
+    "name": "Wildermieming",
+    "women_15_44": 188
+  },
+  "70369": {
+    "name": "Zirl",
+    "women_15_44": 1464
+  },
+  "70370": {
+    "name": "Matrei am Brenner",
+    "women_15_44": 634
+  },
+  "70401": {
+    "name": "Aurach bei Kitzbühel",
+    "women_15_44": 172
+  },
+  "70402": {
+    "name": "Brixen im Thale",
+    "women_15_44": 424
+  },
+  "70403": {
+    "name": "Fieberbrunn",
+    "women_15_44": 754
+  },
+  "70404": {
+    "name": "Going am Wilden Kaiser",
+    "women_15_44": 329
+  },
+  "70405": {
+    "name": "Hochfilzen",
+    "women_15_44": 232
+  },
+  "70406": {
+    "name": "Hopfgarten im Brixental",
+    "women_15_44": 1005
+  },
+  "70407": {
+    "name": "Itter",
+    "women_15_44": 202
+  },
+  "70408": {
+    "name": "Jochberg",
+    "women_15_44": 236
+  },
+  "70409": {
+    "name": "Kirchberg in Tirol",
+    "women_15_44": 831
+  },
+  "70410": {
+    "name": "Kirchdorf in Tirol",
+    "women_15_44": 731
+  },
+  "70411": {
+    "name": "Kitzbühel",
+    "women_15_44": 1301
+  },
+  "70412": {
+    "name": "Kössen",
+    "women_15_44": 797
+  },
+  "70413": {
+    "name": "Oberndorf in Tirol",
+    "women_15_44": 376
+  },
+  "70414": {
+    "name": "Reith bei Kitzbühel",
+    "women_15_44": 278
+  },
+  "70415": {
+    "name": "Sankt Jakob in Haus",
+    "women_15_44": 155
+  },
+  "70416": {
+    "name": "Sankt Johann in Tirol",
+    "women_15_44": 1736
+  },
+  "70417": {
+    "name": "Sankt Ulrich am Pillersee",
+    "women_15_44": 349
+  },
+  "70418": {
+    "name": "Schwendt",
+    "women_15_44": 149
+  },
+  "70419": {
+    "name": "Waidring",
+    "women_15_44": 344
+  },
+  "70420": {
+    "name": "Westendorf",
+    "women_15_44": 590
+  },
+  "70501": {
+    "name": "Alpbach",
+    "women_15_44": 429
+  },
+  "70502": {
+    "name": "Angath",
+    "women_15_44": 193
+  },
+  "70503": {
+    "name": "Bad Häring",
+    "women_15_44": 535
+  },
+  "70504": {
+    "name": "Brandenberg",
+    "women_15_44": 237
+  },
+  "70505": {
+    "name": "Breitenbach am Inn",
+    "women_15_44": 616
+  },
+  "70506": {
+    "name": "Brixlegg",
+    "women_15_44": 571
+  },
+  "70508": {
+    "name": "Ebbs",
+    "women_15_44": 1044
+  },
+  "70509": {
+    "name": "Ellmau",
+    "women_15_44": 490
+  },
+  "70510": {
+    "name": "Erl",
+    "women_15_44": 307
+  },
+  "70511": {
+    "name": "Kirchbichl",
+    "women_15_44": 1099
+  },
+  "70512": {
+    "name": "Kramsach",
+    "women_15_44": 923
+  },
+  "70513": {
+    "name": "Kufstein",
+    "women_15_44": 3982
+  },
+  "70514": {
+    "name": "Kundl",
+    "women_15_44": 946
+  },
+  "70515": {
+    "name": "Langkampfen",
+    "women_15_44": 811
+  },
+  "70516": {
+    "name": "Mariastein",
+    "women_15_44": 100
+  },
+  "70517": {
+    "name": "Münster",
+    "women_15_44": 650
+  },
+  "70518": {
+    "name": "Niederndorf",
+    "women_15_44": 523
+  },
+  "70519": {
+    "name": "Niederndorferberg",
+    "women_15_44": 120
+  },
+  "70520": {
+    "name": "Radfeld",
+    "women_15_44": 448
+  },
+  "70521": {
+    "name": "Rattenberg",
+    "women_15_44": 93
+  },
+  "70522": {
+    "name": "Reith im Alpbachtal",
+    "women_15_44": 498
+  },
+  "70523": {
+    "name": "Rettenschöss",
+    "women_15_44": 106
+  },
+  "70524": {
+    "name": "Scheffau am Wilden Kaiser",
+    "women_15_44": 249
+  },
+  "70525": {
+    "name": "Schwoich",
+    "women_15_44": 443
+  },
+  "70526": {
+    "name": "Söll",
+    "women_15_44": 652
+  },
+  "70527": {
+    "name": "Thiersee",
+    "women_15_44": 532
+  },
+  "70528": {
+    "name": "Angerberg",
+    "women_15_44": 339
+  },
+  "70529": {
+    "name": "Walchsee",
+    "women_15_44": 376
+  },
+  "70530": {
+    "name": "Wildschönau",
+    "women_15_44": 752
+  },
+  "70531": {
+    "name": "Wörgl",
+    "women_15_44": 2798
+  },
+  "70601": {
+    "name": "Faggen",
+    "women_15_44": 83
+  },
+  "70602": {
+    "name": "Fendels",
+    "women_15_44": 65
+  },
+  "70603": {
+    "name": "Fiss",
+    "women_15_44": 213
+  },
+  "70604": {
+    "name": "Fließ",
+    "women_15_44": 550
+  },
+  "70605": {
+    "name": "Flirsch",
+    "women_15_44": 180
+  },
+  "70606": {
+    "name": "Galtür",
+    "women_15_44": 146
+  },
+  "70607": {
+    "name": "Grins",
+    "women_15_44": 221
+  },
+  "70608": {
+    "name": "Ischgl",
+    "women_15_44": 322
+  },
+  "70609": {
+    "name": "Kappl",
+    "women_15_44": 468
+  },
+  "70610": {
+    "name": "Kaunerberg",
+    "women_15_44": 85
+  },
+  "70611": {
+    "name": "Kaunertal",
+    "women_15_44": 110
+  },
+  "70612": {
+    "name": "Kauns",
+    "women_15_44": 109
+  },
+  "70613": {
+    "name": "Ladis",
+    "women_15_44": 99
+  },
+  "70614": {
+    "name": "Landeck",
+    "women_15_44": 1407
+  },
+  "70615": {
+    "name": "Nauders",
+    "women_15_44": 284
+  },
+  "70616": {
+    "name": "Pettneu am Arlberg",
+    "women_15_44": 265
+  },
+  "70617": {
+    "name": "Pfunds",
+    "women_15_44": 475
+  },
+  "70618": {
+    "name": "Pians",
+    "women_15_44": 138
+  },
+  "70619": {
+    "name": "Prutz",
+    "women_15_44": 332
+  },
+  "70620": {
+    "name": "Ried im Oberinntal",
+    "women_15_44": 251
+  },
+  "70621": {
+    "name": "Sankt Anton am Arlberg",
+    "women_15_44": 366
+  },
+  "70622": {
+    "name": "Schönwies",
+    "women_15_44": 338
+  },
+  "70623": {
+    "name": "See",
+    "women_15_44": 249
+  },
+  "70624": {
+    "name": "Serfaus",
+    "women_15_44": 227
+  },
+  "70625": {
+    "name": "Spiss",
+    "women_15_44": 15
+  },
+  "70626": {
+    "name": "Stanz bei Landeck",
+    "women_15_44": 101
+  },
+  "70627": {
+    "name": "Strengen",
+    "women_15_44": 211
+  },
+  "70628": {
+    "name": "Tobadill",
+    "women_15_44": 70
+  },
+  "70629": {
+    "name": "Tösens",
+    "women_15_44": 139
+  },
+  "70630": {
+    "name": "Zams",
+    "women_15_44": 655
+  },
+  "70701": {
+    "name": "Abfaltersbach",
+    "women_15_44": 119
+  },
+  "70702": {
+    "name": "Ainet",
+    "women_15_44": 153
+  },
+  "70703": {
+    "name": "Amlach",
+    "women_15_44": 88
+  },
+  "70704": {
+    "name": "Anras",
+    "women_15_44": 210
+  },
+  "70705": {
+    "name": "Assling",
+    "women_15_44": 273
+  },
+  "70706": {
+    "name": "Außervillgraten",
+    "women_15_44": 109
+  },
+  "70707": {
+    "name": "Dölsach",
+    "women_15_44": 362
+  },
+  "70708": {
+    "name": "Gaimberg",
+    "women_15_44": 143
+  },
+  "70709": {
+    "name": "Hopfgarten in Defereggen",
+    "women_15_44": 94
+  },
+  "70710": {
+    "name": "Innervillgraten",
+    "women_15_44": 165
+  },
+  "70711": {
+    "name": "Iselsberg-Stronach",
+    "women_15_44": 94
+  },
+  "70712": {
+    "name": "Kals am Großglockner",
+    "women_15_44": 174
+  },
+  "70713": {
+    "name": "Kartitsch",
+    "women_15_44": 118
+  },
+  "70714": {
+    "name": "Lavant",
+    "women_15_44": 59
+  },
+  "70715": {
+    "name": "Leisach",
+    "women_15_44": 124
+  },
+  "70716": {
+    "name": "Lienz",
+    "women_15_44": 1916
+  },
+  "70717": {
+    "name": "Matrei in Osttirol",
+    "women_15_44": 780
+  },
+  "70718": {
+    "name": "Nikolsdorf",
+    "women_15_44": 138
+  },
+  "70719": {
+    "name": "Nußdorf-Debant",
+    "women_15_44": 587
+  },
+  "70720": {
+    "name": "Oberlienz",
+    "women_15_44": 247
+  },
+  "70721": {
+    "name": "Obertilliach",
+    "women_15_44": 110
+  },
+  "70723": {
+    "name": "Prägraten am Großvenediger",
+    "women_15_44": 200
+  },
+  "70724": {
+    "name": "Sankt Jakob in Defereggen",
+    "women_15_44": 125
+  },
+  "70725": {
+    "name": "Sankt Johann im Walde",
+    "women_15_44": 52
+  },
+  "70726": {
+    "name": "Sankt Veit in Defereggen",
+    "women_15_44": 90
+  },
+  "70727": {
+    "name": "Schlaiten",
+    "women_15_44": 74
+  },
+  "70728": {
+    "name": "Sillian",
+    "women_15_44": 335
+  },
+  "70729": {
+    "name": "Strassen",
+    "women_15_44": 135
+  },
+  "70731": {
+    "name": "Thurn",
+    "women_15_44": 103
+  },
+  "70732": {
+    "name": "Tristach",
+    "women_15_44": 257
+  },
+  "70733": {
+    "name": "Untertilliach",
+    "women_15_44": 44
+  },
+  "70734": {
+    "name": "Virgen",
+    "women_15_44": 380
+  },
+  "70735": {
+    "name": "Heinfels",
+    "women_15_44": 161
+  },
+  "70801": {
+    "name": "Bach",
+    "women_15_44": 115
+  },
+  "70802": {
+    "name": "Berwang",
+    "women_15_44": 101
+  },
+  "70803": {
+    "name": "Biberwier",
+    "women_15_44": 102
+  },
+  "70804": {
+    "name": "Bichlbach",
+    "women_15_44": 122
+  },
+  "70805": {
+    "name": "Breitenwang",
+    "women_15_44": 234
+  },
+  "70806": {
+    "name": "Ehenbichl",
+    "women_15_44": 140
+  },
+  "70807": {
+    "name": "Ehrwald",
+    "women_15_44": 393
+  },
+  "70808": {
+    "name": "Elbigenalp",
+    "women_15_44": 151
+  },
+  "70809": {
+    "name": "Elmen",
+    "women_15_44": 64
+  },
+  "70810": {
+    "name": "Forchach",
+    "women_15_44": 44
+  },
+  "70811": {
+    "name": "Grän",
+    "women_15_44": 112
+  },
+  "70812": {
+    "name": "Gramais",
+    "women_15_44": 6
+  },
+  "70813": {
+    "name": "Häselgehr",
+    "women_15_44": 114
+  },
+  "70814": {
+    "name": "Heiterwang",
+    "women_15_44": 86
+  },
+  "70815": {
+    "name": "Hinterhornbach",
+    "women_15_44": 11
+  },
+  "70816": {
+    "name": "Höfen",
+    "women_15_44": 207
+  },
+  "70817": {
+    "name": "Holzgau",
+    "women_15_44": 69
+  },
+  "70818": {
+    "name": "Jungholz",
+    "women_15_44": 39
+  },
+  "70819": {
+    "name": "Kaisers",
+    "women_15_44": 10
+  },
+  "70820": {
+    "name": "Lechaschau",
+    "women_15_44": 351
+  },
+  "70821": {
+    "name": "Lermoos",
+    "women_15_44": 211
+  },
+  "70822": {
+    "name": "Musau",
+    "women_15_44": 59
+  },
+  "70823": {
+    "name": "Namlos",
+    "women_15_44": 2
+  },
+  "70824": {
+    "name": "Nesselwängle",
+    "women_15_44": 66
+  },
+  "70825": {
+    "name": "Pfafflar",
+    "women_15_44": 14
+  },
+  "70826": {
+    "name": "Pflach",
+    "women_15_44": 298
+  },
+  "70827": {
+    "name": "Pinswang",
+    "women_15_44": 63
+  },
+  "70828": {
+    "name": "Reutte",
+    "women_15_44": 1315
+  },
+  "70829": {
+    "name": "Schattwald",
+    "women_15_44": 94
+  },
+  "70830": {
+    "name": "Stanzach",
+    "women_15_44": 96
+  },
+  "70831": {
+    "name": "Steeg",
+    "women_15_44": 111
+  },
+  "70832": {
+    "name": "Tannheim",
+    "women_15_44": 198
+  },
+  "70833": {
+    "name": "Vils",
+    "women_15_44": 248
+  },
+  "70834": {
+    "name": "Vorderhornbach",
+    "women_15_44": 51
+  },
+  "70835": {
+    "name": "Wängle",
+    "women_15_44": 184
+  },
+  "70836": {
+    "name": "Weißenbach am Lech",
+    "women_15_44": 209
+  },
+  "70837": {
+    "name": "Zöblen",
+    "women_15_44": 34
+  },
+  "70901": {
+    "name": "Achenkirch",
+    "women_15_44": 349
+  },
+  "70902": {
+    "name": "Aschau im Zillertal",
+    "women_15_44": 358
+  },
+  "70903": {
+    "name": "Brandberg",
+    "women_15_44": 70
+  },
+  "70904": {
+    "name": "Bruck am Ziller",
+    "women_15_44": 220
+  },
+  "70905": {
+    "name": "Buch in Tirol",
+    "women_15_44": 410
+  },
+  "70907": {
+    "name": "Eben am Achensee",
+    "women_15_44": 644
+  },
+  "70908": {
+    "name": "Finkenberg",
+    "women_15_44": 243
+  },
+  "70909": {
+    "name": "Fügen",
+    "women_15_44": 831
+  },
+  "70910": {
+    "name": "Fügenberg",
+    "women_15_44": 303
+  },
+  "70911": {
+    "name": "Gallzein",
+    "women_15_44": 134
+  },
+  "70912": {
+    "name": "Gerlos",
+    "women_15_44": 145
+  },
+  "70913": {
+    "name": "Gerlosberg",
+    "women_15_44": 82
+  },
+  "70914": {
+    "name": "Hainzenberg",
+    "women_15_44": 147
+  },
+  "70915": {
+    "name": "Hart im Zillertal",
+    "women_15_44": 307
+  },
+  "70916": {
+    "name": "Hippach",
+    "women_15_44": 259
+  },
+  "70917": {
+    "name": "Jenbach",
+    "women_15_44": 1448
+  },
+  "70918": {
+    "name": "Kaltenbach",
+    "women_15_44": 233
+  },
+  "70920": {
+    "name": "Mayrhofen",
+    "women_15_44": 707
+  },
+  "70921": {
+    "name": "Pill",
+    "women_15_44": 221
+  },
+  "70922": {
+    "name": "Ramsau im Zillertal",
+    "women_15_44": 322
+  },
+  "70923": {
+    "name": "Ried im Zillertal",
+    "women_15_44": 208
+  },
+  "70924": {
+    "name": "Rohrberg",
+    "women_15_44": 120
+  },
+  "70925": {
+    "name": "Schlitters",
+    "women_15_44": 307
+  },
+  "70926": {
+    "name": "Schwaz",
+    "women_15_44": 2637
+  },
+  "70927": {
+    "name": "Schwendau",
+    "women_15_44": 344
+  },
+  "70928": {
+    "name": "Stans",
+    "women_15_44": 409
+  },
+  "70929": {
+    "name": "Steinberg am Rofan",
+    "women_15_44": 44
+  },
+  "70930": {
+    "name": "Strass im Zillertal",
+    "women_15_44": 147
+  },
+  "70931": {
+    "name": "Stumm",
+    "women_15_44": 328
+  },
+  "70932": {
+    "name": "Stummerberg",
+    "women_15_44": 151
+  },
+  "70933": {
+    "name": "Terfens",
+    "women_15_44": 404
+  },
+  "70934": {
+    "name": "Tux",
+    "women_15_44": 328
+  },
+  "70935": {
+    "name": "Uderns",
+    "women_15_44": 395
+  },
+  "70936": {
+    "name": "Vomp",
+    "women_15_44": 1012
+  },
+  "70937": {
+    "name": "Weer",
+    "women_15_44": 358
+  },
+  "70938": {
+    "name": "Weerberg",
+    "women_15_44": 451
+  },
+  "70939": {
+    "name": "Wiesing",
+    "women_15_44": 406
+  },
+  "70940": {
+    "name": "Zell am Ziller",
+    "women_15_44": 259
+  },
+  "70941": {
+    "name": "Zellberg",
+    "women_15_44": 118
+  },
+  "80101": {
+    "name": "Bartholomäberg",
+    "women_15_44": 402
+  },
+  "80102": {
+    "name": "Blons",
+    "women_15_44": 61
+  },
+  "80103": {
+    "name": "Bludenz",
+    "women_15_44": 2628
+  },
+  "80104": {
+    "name": "Bludesch",
+    "women_15_44": 483
+  },
+  "80105": {
+    "name": "Brand",
+    "women_15_44": 122
+  },
+  "80106": {
+    "name": "Bürs",
+    "women_15_44": 640
+  },
+  "80107": {
+    "name": "Bürserberg",
+    "women_15_44": 116
+  },
+  "80108": {
+    "name": "Dalaas",
+    "women_15_44": 253
+  },
+  "80109": {
+    "name": "Fontanella",
+    "women_15_44": 84
+  },
+  "80110": {
+    "name": "Gaschurn",
+    "women_15_44": 245
+  },
+  "80111": {
+    "name": "Innerbraz",
+    "women_15_44": 199
+  },
+  "80112": {
+    "name": "Klösterle",
+    "women_15_44": 108
+  },
+  "80113": {
+    "name": "Lech",
+    "women_15_44": 282
+  },
+  "80114": {
+    "name": "Lorüns",
+    "women_15_44": 52
+  },
+  "80115": {
+    "name": "Ludesch",
+    "women_15_44": 682
+  },
+  "80116": {
+    "name": "Nenzing",
+    "women_15_44": 1136
+  },
+  "80117": {
+    "name": "Nüziders",
+    "women_15_44": 862
+  },
+  "80118": {
+    "name": "Raggal",
+    "women_15_44": 149
+  },
+  "80119": {
+    "name": "Sankt Anton im Montafon",
+    "women_15_44": 123
+  },
+  "80120": {
+    "name": "Sankt Gallenkirch",
+    "women_15_44": 347
+  },
+  "80121": {
+    "name": "Sankt Gerold",
+    "women_15_44": 72
+  },
+  "80122": {
+    "name": "Schruns",
+    "women_15_44": 651
+  },
+  "80123": {
+    "name": "Silbertal",
+    "women_15_44": 144
+  },
+  "80124": {
+    "name": "Sonntag",
+    "women_15_44": 104
+  },
+  "80125": {
+    "name": "Stallehr",
+    "women_15_44": 45
+  },
+  "80126": {
+    "name": "Thüringen",
+    "women_15_44": 418
+  },
+  "80127": {
+    "name": "Thüringerberg",
+    "women_15_44": 127
+  },
+  "80128": {
+    "name": "Tschagguns",
+    "women_15_44": 367
+  },
+  "80129": {
+    "name": "Vandans",
+    "women_15_44": 487
+  },
+  "80201": {
+    "name": "Alberschwende",
+    "women_15_44": 589
+  },
+  "80202": {
+    "name": "Andelsbuch",
+    "women_15_44": 535
+  },
+  "80203": {
+    "name": "Au",
+    "women_15_44": 338
+  },
+  "80204": {
+    "name": "Bezau",
+    "women_15_44": 377
+  },
+  "80205": {
+    "name": "Bildstein",
+    "women_15_44": 148
+  },
+  "80206": {
+    "name": "Bizau",
+    "women_15_44": 190
+  },
+  "80207": {
+    "name": "Bregenz",
+    "women_15_44": 5276
+  },
+  "80208": {
+    "name": "Buch",
+    "women_15_44": 106
+  },
+  "80209": {
+    "name": "Damüls",
+    "women_15_44": 66
+  },
+  "80210": {
+    "name": "Doren",
+    "women_15_44": 164
+  },
+  "80211": {
+    "name": "Egg",
+    "women_15_44": 698
+  },
+  "80212": {
+    "name": "Eichenberg",
+    "women_15_44": 79
+  },
+  "80213": {
+    "name": "Fußach",
+    "women_15_44": 758
+  },
+  "80214": {
+    "name": "Gaißau",
+    "women_15_44": 313
+  },
+  "80215": {
+    "name": "Hard",
+    "women_15_44": 2452
+  },
+  "80216": {
+    "name": "Hittisau",
+    "women_15_44": 382
+  },
+  "80217": {
+    "name": "Höchst",
+    "women_15_44": 1561
+  },
+  "80218": {
+    "name": "Hörbranz",
+    "women_15_44": 1121
+  },
+  "80219": {
+    "name": "Hohenweiler",
+    "women_15_44": 245
+  },
+  "80220": {
+    "name": "Kennelbach",
+    "women_15_44": 320
+  },
+  "80221": {
+    "name": "Krumbach",
+    "women_15_44": 190
+  },
+  "80222": {
+    "name": "Langen bei Bregenz",
+    "women_15_44": 263
+  },
+  "80223": {
+    "name": "Langenegg",
+    "women_15_44": 232
+  },
+  "80224": {
+    "name": "Lauterach",
+    "women_15_44": 1964
+  },
+  "80225": {
+    "name": "Lingenau",
+    "women_15_44": 287
+  },
+  "80226": {
+    "name": "Lochau",
+    "women_15_44": 1157
+  },
+  "80227": {
+    "name": "Mellau",
+    "women_15_44": 228
+  },
+  "80228": {
+    "name": "Mittelberg",
+    "women_15_44": 888
+  },
+  "80229": {
+    "name": "Möggers",
+    "women_15_44": 115
+  },
+  "80230": {
+    "name": "Reuthe",
+    "women_15_44": 137
+  },
+  "80231": {
+    "name": "Riefensberg",
+    "women_15_44": 177
+  },
+  "80232": {
+    "name": "Schnepfau",
+    "women_15_44": 91
+  },
+  "80233": {
+    "name": "Schoppernau",
+    "women_15_44": 164
+  },
+  "80234": {
+    "name": "Schröcken",
+    "women_15_44": 37
+  },
+  "80235": {
+    "name": "Schwarzach",
+    "women_15_44": 615
+  },
+  "80236": {
+    "name": "Schwarzenberg",
+    "women_15_44": 363
+  },
+  "80237": {
+    "name": "Sibratsgfäll",
+    "women_15_44": 81
+  },
+  "80238": {
+    "name": "Sulzberg",
+    "women_15_44": 308
+  },
+  "80239": {
+    "name": "Warth",
+    "women_15_44": 33
+  },
+  "80240": {
+    "name": "Wolfurt",
+    "women_15_44": 1591
+  },
+  "80301": {
+    "name": "Dornbirn",
+    "women_15_44": 9875
+  },
+  "80302": {
+    "name": "Hohenems",
+    "women_15_44": 3327
+  },
+  "80303": {
+    "name": "Lustenau",
+    "women_15_44": 4752
+  },
+  "80401": {
+    "name": "Altach",
+    "women_15_44": 1337
+  },
+  "80402": {
+    "name": "Düns",
+    "women_15_44": 78
+  },
+  "80403": {
+    "name": "Dünserberg",
+    "women_15_44": 24
+  },
+  "80404": {
+    "name": "Feldkirch",
+    "women_15_44": 7097
+  },
+  "80405": {
+    "name": "Frastanz",
+    "women_15_44": 1219
+  },
+  "80406": {
+    "name": "Fraxern",
+    "women_15_44": 142
+  },
+  "80407": {
+    "name": "Göfis",
+    "women_15_44": 584
+  },
+  "80408": {
+    "name": "Götzis",
+    "women_15_44": 2288
+  },
+  "80409": {
+    "name": "Klaus",
+    "women_15_44": 545
+  },
+  "80410": {
+    "name": "Koblach",
+    "women_15_44": 900
+  },
+  "80411": {
+    "name": "Laterns",
+    "women_15_44": 123
+  },
+  "80412": {
+    "name": "Mäder",
+    "women_15_44": 761
+  },
+  "80413": {
+    "name": "Meiningen",
+    "women_15_44": 462
+  },
+  "80414": {
+    "name": "Rankweil",
+    "women_15_44": 2191
+  },
+  "80415": {
+    "name": "Röns",
+    "women_15_44": 70
+  },
+  "80416": {
+    "name": "Röthis",
+    "women_15_44": 401
+  },
+  "80417": {
+    "name": "Satteins",
+    "women_15_44": 475
+  },
+  "80418": {
+    "name": "Schlins",
+    "women_15_44": 479
+  },
+  "80419": {
+    "name": "Schnifis",
+    "women_15_44": 133
+  },
+  "80420": {
+    "name": "Sulz",
+    "women_15_44": 486
+  },
+  "80421": {
+    "name": "Übersaxen",
+    "women_15_44": 108
+  },
+  "80422": {
+    "name": "Viktorsberg",
+    "women_15_44": 72
+  },
+  "80423": {
+    "name": "Weiler",
+    "women_15_44": 422
+  },
+  "80424": {
+    "name": "Zwischenwasser",
+    "women_15_44": 581
+  },
+  "90001": {
+    "name": "Wien",
+    "women_15_44": 433391
+  }
+}

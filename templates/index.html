@@ -252,6 +252,21 @@
         .hospital-popup .toggle-btn:hover {
             opacity: 0.9;
         }
+        .ward-stats {
+            margin: 10px 0;
+            padding: 8px;
+            background: #f8f9fa;
+            border-radius: 4px;
+            font-size: 0.85em;
+        }
+        .ward-stats .stat-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 2px 0;
+        }
+        .ward-stats .stat-item span {
+            color: #666;
+        }
         .sources-link {
             padding: 10px 15px;
             text-align: center;
@@ -368,6 +383,9 @@
         let closedWards = new Set();
         let criticalMarkers = [];  // Red dots for >60min municipalities
         let isSimulationActive = false;
+        let wardStats = {};  // Ward constituency statistics
+        let selectedWardId = null;  // Currently selected ward for highlighting
+        let constituencyLayer = null;  // Layer for highlighting constituency
         
         // Initialize map
         const map = L.map('map').setView([47.5, 13.5], 7);
@@ -604,17 +622,33 @@
                 geojsonLayer.setStyle(styleFeature);
             }
             
+            // Fetch ward statistics
+            await fetchWardStats();
+            
             // Update ward markers
             updateWardMarkers();
             
             // Update critical markers (>60 min municipalities)
             updateCriticalMarkers();
             
+            // Clear constituency highlight (needs to be recalculated)
+            clearConstituencyHighlight();
+            
             // Update wards list
             renderWardsList();
             
             // Load closure stats
             loadClosureStats();
+        }
+        
+        // Fetch ward statistics from server
+        async function fetchWardStats() {
+            const response = await fetch('/api/ward_stats', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({closed_wards: Array.from(closedWards)})
+            });
+            wardStats = await response.json();
         }
         
         // Update ward markers on map
@@ -650,16 +684,37 @@
                     const currentlyActive = !closedWards.has(ward.id);
                     const btnClass = currentlyActive ? 'deactivate' : 'activate';
                     const btnText = currentlyActive ? '❌ Deaktivieren' : '✅ Aktivieren';
+                    const stats = wardStats[ward.id] || {};
+                    
+                    let statsHtml = '';
+                    if (currentlyActive && stats.total_women_15_44) {
+                        statsHtml = `
+                            <div class="ward-stats">
+                                <div class="stat-item"><span>Frauen 15-44:</span> <strong>${stats.total_women_15_44.toLocaleString('de-DE')}</strong></div>
+                                <div class="stat-item"><span>Geburten/Jahr:</span> <strong>${Math.round(stats.expected_births_year).toLocaleString('de-DE')}</strong></div>
+                                <div class="stat-item"><span>Geburten/Bett:</span> <strong>${stats.births_per_bed}</strong></div>
+                                <div class="stat-item"><span>Gemeinden:</span> <strong>${stats.municipality_count}</strong></div>
+                                <div class="stat-item"><span>Max. Fahrzeit:</span> <strong>${stats.max_travel_time} Min</strong></div>
+                            </div>
+                        `;
+                    }
+                    
                     return `
                         <div class="hospital-popup">
                             <h4>${ward.name}</h4>
                             <div class="address">${ward.street}<br>${ward.plz} ${ward.city}</div>
                             <div class="beds">${ward.beds} Betten</div>
+                            ${statsHtml}
                             <button class="toggle-btn ${btnClass}" onclick="toggleWardFromPopup('${ward.id}')">
                                 ${btnText}
                             </button>
                         </div>
                     `;
+                });
+                
+                // Highlight constituency on click
+                marker.on('click', () => {
+                    highlightConstituency(ward.id);
                 });
                 
                 marker.addTo(map);
@@ -671,7 +726,60 @@
         function toggleWardFromPopup(wardId) {
             toggleWard(wardId);
             map.closePopup();
+            clearConstituencyHighlight();
         }
+        
+        // Highlight ward constituency on map
+        function highlightConstituency(wardId) {
+            clearConstituencyHighlight();
+            
+            const stats = wardStats[wardId];
+            if (!stats || !stats.municipalities) return;
+            
+            selectedWardId = wardId;
+            const constituencyGkzs = new Set(stats.municipalities);
+            
+            // Create a new layer with highlighted boundaries
+            constituencyLayer = L.geoJSON(geojson, {
+                style: (feature) => {
+                    const gkz = feature.properties.iso;
+                    if (constituencyGkzs.has(gkz)) {
+                        return {
+                            fillColor: 'transparent',
+                            weight: 3,
+                            opacity: 1,
+                            color: '#2c3e50',
+                            fillOpacity: 0
+                        };
+                    }
+                    return {
+                        fillOpacity: 0,
+                        weight: 0,
+                        opacity: 0
+                    };
+                },
+                filter: (feature) => {
+                    return constituencyGkzs.has(feature.properties.iso);
+                }
+            }).addTo(map);
+        }
+        
+        // Clear constituency highlight
+        function clearConstituencyHighlight() {
+            if (constituencyLayer) {
+                map.removeLayer(constituencyLayer);
+                constituencyLayer = null;
+            }
+            selectedWardId = null;
+        }
+        
+        // Clear highlight when clicking elsewhere on map
+        map.on('click', (e) => {
+            // Only clear if not clicking on a marker
+            if (!e.originalEvent.target.closest('.ward-marker')) {
+                clearConstituencyHighlight();
+            }
+        });
         
         // Update critical municipality markers (>60 min)
         function updateCriticalMarkers() {

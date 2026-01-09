@@ -132,14 +132,23 @@ def calculate_osrm_times_background():
     try:
         updated_munis = []
         for i, muni in enumerate(MUNICIPALITIES):
-            # Find nearest ward
-            min_time = float('inf')
-            nearest_id = None
-            
+            # Pre-filter: only check nearest 5 wards by straight-line distance
+            wards_with_dist = []
             for ward in MATERNITY_WARDS:
                 if 'lat' not in ward or 'lon' not in ward:
                     continue
-                
+                dist = haversine(muni['lat'], muni['lon'], ward['lat'], ward['lon'])
+                wards_with_dist.append((ward, dist))
+            
+            # Sort by distance and take top 5
+            wards_with_dist.sort(key=lambda x: x[1])
+            nearest_wards = wards_with_dist[:5]
+            
+            # Find nearest ward by actual OSRM time
+            min_time = float('inf')
+            nearest_id = None
+            
+            for ward, _ in nearest_wards:
                 # Get OSRM time
                 osrm_time = get_osrm_travel_time(
                     muni['lat'], muni['lon'],
@@ -151,7 +160,7 @@ def calculate_osrm_times_background():
                     nearest_id = ward['id']
                 
                 # Rate limit: be nice to the public OSRM server
-                time.sleep(0.1)
+                time.sleep(0.05)
             
             updated_muni = muni.copy()
             if nearest_id and min_time < float('inf'):
@@ -162,7 +171,7 @@ def calculate_osrm_times_background():
             OSRM_STATUS['progress'] = i + 1
             
             # Save progress periodically
-            if (i + 1) % 50 == 0:
+            if (i + 1) % 100 == 0:
                 with open('data/municipalities_osrm_partial.json', 'w', encoding='utf-8') as f:
                     json.dump(updated_munis, f, ensure_ascii=False)
         
@@ -253,6 +262,8 @@ def calculate_times():
             'gkz': m['gkz'],
             'name': m['name'],
             'population': m['population'],
+            'women_15_44': m.get('women_15_44', 0),
+            'expected_births': m.get('expected_births', 0),
             'lat': m['lat'],
             'lon': m['lon'],
             'nearest_ward': nearest,
@@ -309,6 +320,64 @@ def calculate_times():
 def closure_stats():
     """Return statistics on closure attempts"""
     return jsonify(get_closure_stats())
+
+@app.route('/api/ward_stats', methods=['POST'])
+def ward_stats():
+    """Calculate statistics for each ward's constituency"""
+    data = request.json
+    closed_wards = set(data.get('closed_wards', []))
+    
+    # Filter active wards
+    active_wards = [w for w in MATERNITY_WARDS if w['id'] not in closed_wards]
+    
+    # Calculate which municipalities belong to each ward
+    ward_constituencies = {w['id']: [] for w in active_wards}
+    
+    for m in MUNICIPALITIES:
+        min_dist = float('inf')
+        nearest = None
+        for w in active_wards:
+            if 'lat' in w and 'lon' in w:
+                dist = haversine(m['lat'], m['lon'], w['lat'], w['lon'])
+                if dist < min_dist:
+                    min_dist = dist
+                    nearest = w['id']
+        
+        if nearest:
+            ward_constituencies[nearest].append({
+                'gkz': m['gkz'],
+                'name': m['name'],
+                'population': m['population'],
+                'women_15_44': m.get('women_15_44', 0),
+                'expected_births': m.get('expected_births', 0),
+                'time_min': round(estimate_travel_time(min_dist), 0)
+            })
+    
+    # Calculate aggregate stats per ward
+    ward_stats = {}
+    for ward_id, munis in ward_constituencies.items():
+        ward = next((w for w in MATERNITY_WARDS if w['id'] == ward_id), None)
+        if ward:
+            total_pop = sum(m['population'] for m in munis)
+            total_women = sum(m['women_15_44'] for m in munis)
+            total_births = sum(m['expected_births'] for m in munis)
+            max_time = max((m['time_min'] for m in munis), default=0)
+            avg_time = sum(m['time_min'] for m in munis) / len(munis) if munis else 0
+            
+            ward_stats[ward_id] = {
+                'ward_name': ward['name'],
+                'beds': ward['beds'],
+                'municipality_count': len(munis),
+                'municipalities': [m['gkz'] for m in munis],
+                'total_population': total_pop,
+                'total_women_15_44': total_women,
+                'expected_births_year': round(total_births, 0),
+                'max_travel_time': max_time,
+                'avg_travel_time': round(avg_time, 1),
+                'births_per_bed': round(total_births / ward['beds'], 1) if ward['beds'] > 0 else 0
+            }
+    
+    return jsonify(ward_stats)
 
 @app.route('/api/osrm/start', methods=['POST'])
 def start_osrm_calculation():
