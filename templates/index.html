@@ -224,6 +224,12 @@
         .hospital-popup {
             min-width: 200px;
         }
+        .municipality-popup {
+            min-width: 220px;
+        }
+        .municipality-popup h4 {
+            font-size: 1.1em;
+        }
         .hospital-popup h4 {
             color: #e74c3c;
             margin-bottom: 5px;
@@ -547,19 +553,64 @@
         // Popup for municipalities
         function onEachFeature(feature, layer) {
             const gkz = feature.properties.iso;
-            const muni = municipalities.find(m => m.gkz === gkz);
             
-            if (muni) {
+            layer.on('click', () => {
+                const muni = municipalities.find(m => m.gkz === gkz);
+                if (!muni) return;
+                
                 const nearestWard = wards.find(w => w.id === muni.nearest_ward);
-                layer.bindPopup(`
-                    <strong>${muni.name}</strong><br>
-                    Bevölkerung: ${muni.population.toLocaleString('de-DE')}<br>
-                    <br>
-                    <strong>Fahrzeit: ${muni.time_min} Min</strong><br>
-                    Entfernung: ${muni.distance_km} km<br>
-                    Nächste Station: ${nearestWard ? nearestWard.name : '-'}
-                `);
-            }
+                const women = muni.women_15_44 || 0;
+                const baseline = baselineTimes[gkz] || muni.time_min;
+                const change = muni.time_min - baseline;
+                
+                let changeHtml = '';
+                if (isSimulationActive && change > 0) {
+                    changeHtml = `<span style="color: #c0392b; font-weight: bold;"> (+${change.toFixed(0)} Min)</span>`;
+                }
+                
+                let statusHtml = '';
+                if (isSimulationActive) {
+                    if (muni.time_min > 45 && baseline <= 45) {
+                        statusHtml = '<div style="background: #fee; color: #c0392b; padding: 5px; margin-top: 8px; border-radius: 4px; font-size: 0.9em;">⚠️ Neu über 45 Min Fahrzeit</div>';
+                    } else if (muni.time_min > 60) {
+                        statusHtml = '<div style="background: #fee; color: #c0392b; padding: 5px; margin-top: 8px; border-radius: 4px; font-size: 0.9em;">⚠️ Kritisch: über 60 Min Fahrzeit</div>';
+                    }
+                }
+                
+                const popupContent = `
+                    <div class="municipality-popup">
+                        <h4 style="color: #2c3e50; margin: 0 0 8px 0;">${muni.name}</h4>
+                        <div style="font-size: 0.85em; color: #666; margin-bottom: 10px;">GKZ: ${gkz}</div>
+                        
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px;">
+                            <div style="background: #f8f9fa; padding: 8px; border-radius: 4px;">
+                                <div style="font-size: 0.75em; color: #666;">Bevölkerung</div>
+                                <div style="font-weight: bold;">${muni.population.toLocaleString('de-DE')}</div>
+                            </div>
+                            <div style="background: #f8f9fa; padding: 8px; border-radius: 4px;">
+                                <div style="font-size: 0.75em; color: #666;">Frauen 15-44</div>
+                                <div style="font-weight: bold;">${women.toLocaleString('de-DE')}</div>
+                            </div>
+                        </div>
+                        
+                        <div style="background: ${muni.time_min > 45 ? '#fee' : '#e8f5e9'}; padding: 10px; border-radius: 4px; margin-bottom: 8px;">
+                            <div style="font-size: 0.75em; color: #666;">Fahrzeit zur nächsten Station</div>
+                            <div style="font-size: 1.3em; font-weight: bold; color: ${muni.time_min > 45 ? '#c0392b' : '#27ae60'};">
+                                ${muni.time_min} Min${changeHtml}
+                            </div>
+                            <div style="font-size: 0.85em; color: #666;">${muni.distance_km} km Entfernung</div>
+                        </div>
+                        
+                        <div style="font-size: 0.85em;">
+                            <strong>Nächste Station:</strong><br>
+                            ${nearestWard ? nearestWard.name : '-'}
+                        </div>
+                        ${statusHtml}
+                    </div>
+                `;
+                
+                layer.bindPopup(popupContent, {maxWidth: 280}).openPopup();
+            });
         }
         
         // Create legend
@@ -912,7 +963,7 @@
         // Clear highlight when clicking elsewhere on map
         map.on('click', (e) => {
             // Only clear if not clicking on a marker
-            if (!e.originalEvent.target.closest('.ward-marker')) {
+            if (e.originalEvent && e.originalEvent.target && !e.originalEvent.target.closest('.ward-marker')) {
                 clearConstituencyHighlight();
             }
         });
