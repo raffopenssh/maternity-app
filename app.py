@@ -321,63 +321,101 @@ def closure_stats():
     """Return statistics on closure attempts"""
     return jsonify(get_closure_stats())
 
+# Gravity model parameters
+GRAVITY_BETA = 1.5  # Distance decay exponent
+
+def calculate_gravity_shares(muni, active_wards):
+    """Calculate probability share for each ward using gravity model.
+    
+    Gravity model: attraction = beds / distance^beta
+    This reflects that larger hospitals draw patients from further away.
+    """
+    attractions = {}
+    
+    for w in active_wards:
+        if 'lat' not in w or 'lon' not in w:
+            continue
+        
+        dist = haversine(muni['lat'], muni['lon'], w['lat'], w['lon'])
+        dist = max(dist, 1.0)  # Minimum 1km to avoid division issues
+        
+        # Gravity: beds / distance^beta
+        attraction = w['beds'] / (dist ** GRAVITY_BETA)
+        attractions[w['id']] = attraction
+    
+    # Normalize to probabilities
+    total = sum(attractions.values())
+    if total > 0:
+        return {wid: att/total for wid, att in attractions.items()}
+    return {}
+
 @app.route('/api/ward_stats', methods=['POST'])
 def ward_stats():
-    """Calculate statistics for each ward's constituency"""
+    """Calculate statistics for each ward using gravity model.
+    
+    Uses a gravity model where attraction = beds / distance^beta.
+    This distributes births proportionally based on both hospital size
+    and proximity, reflecting real-world patient behavior.
+    """
     data = request.json
     closed_wards = set(data.get('closed_wards', []))
     
     # Filter active wards
     active_wards = [w for w in MATERNITY_WARDS if w['id'] not in closed_wards]
     
-    # Calculate which municipalities belong to each ward
-    ward_constituencies = {w['id']: [] for w in active_wards}
+    # Initialize ward statistics
+    ward_data = {w['id']: {
+        'women_15_44': 0,
+        'expected_births': 0,
+        'municipalities': [],
+        'max_time': 0
+    } for w in active_wards}
     
+    # Calculate gravity-weighted distribution for each municipality
     for m in MUNICIPALITIES:
-        min_dist = float('inf')
-        nearest = None
-        for w in active_wards:
-            if 'lat' in w and 'lon' in w:
-                dist = haversine(m['lat'], m['lon'], w['lat'], w['lon'])
-                if dist < min_dist:
-                    min_dist = dist
-                    nearest = w['id']
+        shares = calculate_gravity_shares(m, active_wards)
+        women = m.get('women_15_44', 0)
+        births = m.get('expected_births', 0)
         
-        if nearest:
-            ward_constituencies[nearest].append({
-                'gkz': m['gkz'],
-                'name': m['name'],
-                'population': m['population'],
-                'women_15_44': m.get('women_15_44', 0),
-                'expected_births': m.get('expected_births', 0),
-                'time_min': round(estimate_travel_time(min_dist), 0)
-            })
-    
-    # Calculate aggregate stats per ward
-    ward_stats = {}
-    for ward_id, munis in ward_constituencies.items():
-        ward = next((w for w in MATERNITY_WARDS if w['id'] == ward_id), None)
-        if ward:
-            total_pop = sum(m['population'] for m in munis)
-            total_women = sum(m['women_15_44'] for m in munis)
-            total_births = sum(m['expected_births'] for m in munis)
-            max_time = max((m['time_min'] for m in munis), default=0)
-            avg_time = sum(m['time_min'] for m in munis) / len(munis) if munis else 0
+        # Find primary ward (highest share) for constituency mapping
+        if shares:
+            primary_ward = max(shares.keys(), key=lambda k: shares[k])
             
-            ward_stats[ward_id] = {
-                'ward_name': ward['name'],
-                'beds': ward['beds'],
-                'municipality_count': len(munis),
-                'municipalities': [m['gkz'] for m in munis],
-                'total_population': total_pop,
-                'total_women_15_44': total_women,
-                'expected_births_year': round(total_births, 0),
-                'max_travel_time': max_time,
-                'avg_travel_time': round(avg_time, 1),
-                'births_per_bed': round(total_births / ward['beds'], 1) if ward['beds'] > 0 else 0
-            }
+            # Calculate travel time to primary ward
+            ward = next((w for w in active_wards if w['id'] == primary_ward), None)
+            if ward and 'lat' in ward:
+                dist = haversine(m['lat'], m['lon'], ward['lat'], ward['lon'])
+                time_min = round(estimate_travel_time(dist), 0)
+                
+                # Add to primary ward's constituency
+                ward_data[primary_ward]['municipalities'].append(m['gkz'])
+                ward_data[primary_ward]['max_time'] = max(
+                    ward_data[primary_ward]['max_time'], time_min
+                )
+        
+        # Distribute women and births by gravity shares
+        for ward_id, share in shares.items():
+            ward_data[ward_id]['women_15_44'] += women * share
+            ward_data[ward_id]['expected_births'] += births * share
     
-    return jsonify(ward_stats)
+    # Build response
+    result = {}
+    for ward in active_wards:
+        wid = ward['id']
+        wd = ward_data[wid]
+        
+        result[wid] = {
+            'ward_name': ward['name'],
+            'beds': ward['beds'],
+            'municipality_count': len(wd['municipalities']),
+            'municipalities': wd['municipalities'],
+            'total_women_15_44': round(wd['women_15_44']),
+            'expected_births_year': round(wd['expected_births']),
+            'max_travel_time': wd['max_time'],
+            'births_per_bed': round(wd['expected_births'] / ward['beds'], 1) if ward['beds'] > 0 else 0
+        }
+    
+    return jsonify(result)
 
 @app.route('/api/osrm/start', methods=['POST'])
 def start_osrm_calculation():
