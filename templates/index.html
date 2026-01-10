@@ -1030,14 +1030,14 @@
                     if (isNewlyAffected) {
                         // Red styling for newly affected (black dot) municipalities
                         return `<div style="padding:2px 0; border-bottom:1px solid #eee; cursor:pointer; color:#c0392b; background:#fff5f5;" 
-                             onclick="panToMunicipality(${m.lat}, ${m.lon}, '${m.name.replace(/'/g, "\\'")}')">
+                             onclick="panToMunicipality('${m.gkz}')">
                             <strong>⚫ ${m.name}</strong>: ${m.time_min} Min <span style="font-weight:bold;">(+${increase.toFixed(0)})</span>
                             <span style="color:#999;">(${women.toLocaleString('de-DE')} Frauen 15-44)</span>
                         </div>`;
                     } else {
                         // Normal styling for other municipalities
                         return `<div style="padding:2px 0; border-bottom:1px solid #eee; cursor:pointer;" 
-                             onclick="panToMunicipality(${m.lat}, ${m.lon}, '${m.name.replace(/'/g, "\\'")}')">
+                             onclick="panToMunicipality('${m.gkz}')">
                             <strong>${m.name}</strong>: ${m.time_min} Min 
                             <span style="color:#999;">(${women.toLocaleString('de-DE')} Frauen 15-44)</span>
                         </div>`;
@@ -1048,12 +1048,34 @@
             }
         }
         
-        // Pan to a municipality when clicked in the list
-        function panToMunicipality(lat, lon, name) {
-            map.flyTo([lat, lon], 11, {
+        // Pan to a municipality when clicked in the list and show its tooltip
+        function panToMunicipality(gkz) {
+            // Find the municipality data
+            const muni = municipalities.find(m => m.gkz === gkz);
+            if (!muni) return;
+            
+            // Find the corresponding layer in geojsonLayer
+            let targetLayer = null;
+            if (geojsonLayer) {
+                geojsonLayer.eachLayer(layer => {
+                    if (layer.feature && layer.feature.properties && layer.feature.properties.iso === gkz) {
+                        targetLayer = layer;
+                    }
+                });
+            }
+            
+            // Fly to the location
+            map.flyTo([muni.lat, muni.lon], 11, {
                 duration: 0.8,
                 easeLinearity: 0.5
             });
+            
+            // After the fly animation completes, trigger the click to show tooltip
+            if (targetLayer) {
+                setTimeout(() => {
+                    targetLayer.fire('click');
+                }, 850);  // Slightly longer than fly duration
+            }
         }
         
         // Update critical municipality markers - only show NEWLY affected by closure
