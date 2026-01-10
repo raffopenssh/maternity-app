@@ -11,13 +11,12 @@ import tempfile
 import subprocess
 from flask import Flask, render_template, jsonify, request, send_file, Response
 import sqlite3
-import requests
 
 app = Flask(__name__)
 DATABASE = 'data/closures.db'
 
-# Load data at startup
-with open('data/municipalities_with_times.json', 'r', encoding='utf-8') as f:
+# Load data at startup - use pre-calculated OSRM times to multiple wards
+with open('data/municipalities_all_wards.json', 'r', encoding='utf-8') as f:
     MUNICIPALITIES = json.load(f)
 
 with open('data/maternity_wards.json', 'r', encoding='utf-8') as f:
@@ -53,33 +52,6 @@ def estimate_travel_time(straight_dist_km):
     """
     # Apply calibrated conversion factor
     return straight_dist_km * CALIBRATION['min_per_km']
-
-def query_osrm_table(sources, destinations):
-    """Query OSRM table API for travel times from sources to destinations.
-    sources: list of (lat, lon)
-    destinations: list of (lat, lon)
-    Returns: 2D array of times in minutes [sources][destinations], or None on failure
-    """
-    if not sources or not destinations:
-        return None
-    
-    all_coords = sources + destinations
-    coords_str = ';'.join(f"{lon},{lat}" for lat, lon in all_coords)
-    sources_str = ';'.join(str(i) for i in range(len(sources)))
-    dests_str = ';'.join(str(i) for i in range(len(sources), len(all_coords)))
-    
-    url = f"http://router.project-osrm.org/table/v1/driving/{coords_str}?sources={sources_str}&destinations={dests_str}"
-    
-    try:
-        resp = requests.get(url, timeout=30)
-        if resp.status_code == 200:
-            data = resp.json()
-            if data.get('code') == 'Ok':
-                durations = data.get('durations', [])
-                return [[d/60 if d is not None else None for d in row] for row in durations]
-    except:
-        pass
-    return None
 
 def init_db():
     """Initialize the database for tracking closure attempts"""
@@ -183,111 +155,52 @@ def calculate_times():
     active_wards = [w for w in MATERNITY_WARDS if w['id'] not in closed_wards]
     active_ward_lookup = {w['id']: w for w in active_wards if 'lat' in w and 'lon' in w}
     
-    # Separate municipalities into affected (need recalc) and unaffected
-    affected = []
+    # Calculate travel times using pre-calculated OSRM ward_times
     results = []
     
     for m in MUNICIPALITIES:
-        # If no closures and we have pre-calculated OSRM time, use it
-        if not closed_wards and 'time_min' in m:
-            results.append({
-                'gkz': m['gkz'],
-                'name': m['name'],
-                'population': m['population'],
-                'women_15_44': m.get('women_15_44', 0),
-                'expected_births': m.get('expected_births', 0),
-                'lat': m['lat'],
-                'lon': m['lon'],
-                'nearest_ward': m.get('nearest_ward'),
-                'distance_km': m.get('nearest_dist_km', 0),
-                'time_min': m['time_min']
-            })
-            continue
+        ward_times = m.get('ward_times', {})
         
-        # Check if municipality's current nearest ward is still active
-        current_nearest = m.get('nearest_ward')
-        if current_nearest and current_nearest in active_ward_lookup:
-            # Current nearest ward is still open - use existing OSRM time
-            results.append({
-                'gkz': m['gkz'],
-                'name': m['name'],
-                'population': m['population'],
-                'women_15_44': m.get('women_15_44', 0),
-                'expected_births': m.get('expected_births', 0),
-                'lat': m['lat'],
-                'lon': m['lon'],
-                'nearest_ward': current_nearest,
-                'distance_km': m.get('nearest_dist_km', 0),
-                'time_min': m.get('time_min', 30)
-            })
+        # Filter to active wards only
+        active_times = {wid: t for wid, t in ward_times.items() if wid not in closed_wards}
+        
+        if active_times:
+            # Find fastest active ward from pre-calculated OSRM times
+            best_ward = min(active_times, key=active_times.get)
+            best_time = active_times[best_ward]
+            
+            # Get distance to best ward
+            w = active_ward_lookup.get(best_ward)
+            if w:
+                best_dist = haversine(m['lat'], m['lon'], w['lat'], w['lon'])
+            else:
+                best_dist = m.get('nearest_dist_km', 0)
         else:
-            # Nearest ward is closed - need to recalculate
-            affected.append(m)
-    
-    # Batch OSRM query for affected municipalities
-    if affected:
-        # For each affected municipality, find top 3 nearest active wards by distance
-        muni_top_wards = {}  # gkz -> [(ward, dist), ...]
-        all_candidate_wards = set()
-        
-        for m in affected:
-            ward_dists = []
-            for w in active_wards:
-                if 'lat' in w and 'lon' in w:
-                    dist = haversine(m['lat'], m['lon'], w['lat'], w['lon'])
-                    ward_dists.append((w, dist))
-            ward_dists.sort(key=lambda x: x[1])
-            top3 = ward_dists[:3]
-            muni_top_wards[m['gkz']] = top3
-            for w, d in top3:
-                all_candidate_wards.add(w['id'])
-        
-        # Build ward list for OSRM query
-        ward_list = [w for w in active_wards if w['id'] in all_candidate_wards]
-        ward_id_to_idx = {w['id']: i for i, w in enumerate(ward_list)}
-        
-        # Query OSRM table API - sources = affected munis, destinations = candidate wards
-        sources = [(m['lat'], m['lon']) for m in affected]
-        destinations = [(w['lat'], w['lon']) for w in ward_list]
-        
-        times_matrix = query_osrm_table(sources, destinations)
-        
-        # Process results
-        for i, m in enumerate(affected):
-            gkz = m['gkz']
+            # No pre-calculated times for active wards - fall back to distance estimate
             best_ward = None
             best_time = float('inf')
             best_dist = 0
-            
-            for w, dist in muni_top_wards[gkz]:
-                wid = w['id']
-                if times_matrix and wid in ward_id_to_idx:
-                    idx = ward_id_to_idx[wid]
-                    t = times_matrix[i][idx]
-                    if t is not None and t < best_time:
-                        best_time = t
-                        best_ward = wid
-                        best_dist = dist
-                else:
-                    # Fallback to estimate if OSRM failed
+            for w in active_wards:
+                if 'lat' in w and 'lon' in w:
+                    dist = haversine(m['lat'], m['lon'], w['lat'], w['lon'])
                     t = estimate_travel_time(dist)
                     if t < best_time:
                         best_time = t
-                        best_ward = wid
+                        best_ward = w['id']
                         best_dist = dist
-            
-            results.append({
-                'gkz': gkz,
-                'name': m['name'],
-                'population': m['population'],
-                'women_15_44': m.get('women_15_44', 0),
-                'expected_births': m.get('expected_births', 0),
-                'lat': m['lat'],
-                'lon': m['lon'],
-                'nearest_ward': best_ward,
-                'distance_km': round(best_dist, 1),
-                'time_min': round(best_time, 1)
-            })
+        
+        results.append({
+            'gkz': m['gkz'],
+            'name': m['name'],
+            'population': m['population'],
+            'women_15_44': m.get('women_15_44', 0),
+            'expected_births': m.get('expected_births', 0),
+            'lat': m['lat'],
+            'lon': m['lon'],
+            'nearest_ward': best_ward,
+            'distance_km': round(best_dist, 1),
+            'time_min': round(best_time, 1) if best_time != float('inf') else 999
+        })
     
     # Calculate summary statistics
     times = [r['time_min'] for r in results]
