@@ -210,6 +210,10 @@ def calculate_times():
     pop_above_45 = sum(p for t, p in zip(times, populations) if t > 45)
     pop_above_60 = sum(p for t, p in zip(times, populations) if t > 60)
     
+    # Women 15-44 above thresholds
+    women_list = [r.get('women_15_44', 0) for r in results]
+    women_above_45 = sum(w for t, w in zip(times, women_list) if t > 45)
+    
     # Get list of municipalities with longest travel times (for display)
     sorted_results = sorted(results, key=lambda x: -x['time_min'])
     worst_municipalities = [
@@ -236,6 +240,7 @@ def calculate_times():
             'above_60_min': above_60,
             'pop_above_30_min': pop_above_30,
             'pop_above_45_min': pop_above_45,
+            'women_above_45_min': women_above_45,
             'pop_above_60_min': pop_above_60,
             'active_wards': len(active_wards),
             'total_wards': len(MATERNITY_WARDS),
