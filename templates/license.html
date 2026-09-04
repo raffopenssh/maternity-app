@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lizenz & Open Source - Geburtshilfe-Erreichbarkeit</title>
+    <meta name="description" content="Diese Anwendung ist Open Source (MIT-Lizenz). Übersicht aller verwendeten Datenquellen und Dienste.">
+    <link rel="canonical" href="https://maternity-ward-closure.exe.xyz:8000/lizenz">
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; max-width: 800px; margin: 0 auto; padding: 40px 20px; line-height: 1.6; color: #333; }
+        h1 { color: #c0392b; border-bottom: 2px solid #e74c3c; padding-bottom: 10px; }
+        h2 { color: #495057; margin-top: 30px; }
+        a { color: #e74c3c; }
+        .back-link { display: inline-block; margin-bottom: 20px; color: #6c757d; text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 10px; }
+        pre { background: #f8f9fa; border-left: 4px solid #6c757d; padding: 15px; font-size: 0.8em; white-space: pre-wrap; }
+        .site-footer { margin-top: 40px; padding-top: 15px; border-top: 1px solid #e9ecef; color: #6c757d; font-size: 0.8em; }
+        .site-footer a { color: #6c757d; }
+    </style>
+</head>
+<body>
+    <a href="/" class="back-link">← Zurück zur Karte</a>
+
+    <h1>Lizenz & Open Source</h1>
+
+    <p>Diese Anwendung ist <strong>Open Source</strong> und steht unter der
+    <a href="https://opensource.org/licenses/MIT" target="_blank" rel="noopener">MIT-Lizenz</a>.
+    Der Quellcode darf frei verwendet, verändert und weitergegeben werden – der Lizenzhinweis muss dabei erhalten bleiben.</p>
+
+    <p>Copyright © {{ year }} Raffael Hickisch</p>
+
+    <h2>Datenquellen & Dienste</h2>
+    <p>Die MIT-Lizenz gilt für den Quellcode. Die verwendeten Daten und Dienste Dritter unterliegen jeweils eigenen Lizenzbedingungen:</p>
+    <ul>
+        <li><strong>OpenStreetMap-Mitwirkende</strong> – Kartendaten, Straßennetz, Gemeindegrenzen (ODbL 1.0)<br>
+            <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">openstreetmap.org/copyright</a></li>
+        <li><strong>CARTO</strong> – Basemap-Kacheln („Voyager")<br>
+            <a href="https://carto.com/attributions" target="_blank" rel="noopener">carto.com/attributions</a></li>
+        <li><strong>OSRM (Open Source Routing Machine)</strong> – Routing-Engine zur Berechnung der Fahrzeiten<br>
+            <a href="https://project-osrm.org/" target="_blank" rel="noopener">project-osrm.org</a></li>
+        <li><strong>Statistik Austria</strong> – Gemeindeverzeichnis, Bevölkerung, Frauen 15–44, Gemeindegeometrien (CC BY 4.0)<br>
+            <a href="https://www.statistik.at/" target="_blank" rel="noopener">statistik.at</a> ·
+            <a href="https://www.statistik.at/fileadmin/publications/Gemeindeverzeichnis_Stand_1.1.2021.pdf" target="_blank" rel="noopener">Gemeindeverzeichnis 2021 (PDF)</a></li>
+        <li><strong>Österreichischer Strukturplan Gesundheit (ÖSG) / Krankenanstalten-Statistik</strong> – Standorte der Geburtshilfe-Stationen<br>
+            <a href="https://goeg.at/OESG" target="_blank" rel="noopener">goeg.at/OESG</a></li>
+        <li><strong>Leaflet</strong> – JavaScript-Kartenbibliothek (BSD-2-Clause)<br>
+            <a href="https://leafletjs.com/" target="_blank" rel="noopener">leafletjs.com</a></li>
+    </ul>
+
+    <p>Details zur Methodik: <a href="/quellen">Quellen & Methodik</a></p>
+
+    <h2>MIT-Lizenz (Volltext)</h2>
+    <pre>{{ license_text }}</pre>
+
+    <footer class="site-footer">
+        © {{ year }} Raffael Hickisch · <a href="/lizenz">Open Source · Daten</a>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,51 @@
+MIT License
+
+Copyright (c) 2026 Raffael Hickisch
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---------------------------------------------------------------------------
+
+Third-party data sources, APIs and services
+
+The MIT license above covers the source code of this project only. The data
+and services listed below are provided by third parties under their own terms:
+
+- OpenStreetMap contributors – base map data, road network and municipality
+  boundaries (ODbL 1.0)
+  https://www.openstreetmap.org/copyright
+
+- CARTO – "Voyager" raster basemap tiles
+  https://carto.com/attributions
+
+- OSRM (Open Source Routing Machine) – public demo routing server used to
+  pre-calculate driving times (data/*.json, scripts/)
+  https://project-osrm.org/  ·  http://router.project-osrm.org/
+
+- Statistik Austria – Gemeindeverzeichnis (municipality register, population,
+  women aged 15–44) and municipality geometries (CC BY 4.0)
+  https://www.statistik.at/
+  https://www.statistik.at/fileadmin/publications/Gemeindeverzeichnis_Stand_1.1.2021.pdf
+
+- Österreichischer Strukturplan Gesundheit (ÖSG) / Krankenanstalten-Statistik
+  (Gesundheit Österreich GmbH, BMSGPK) – hospital and maternity ward locations
+  https://goeg.at/OESG
+
+- Leaflet – JavaScript map library (BSD-2-Clause), loaded via unpkg
+  https://leafletjs.com/

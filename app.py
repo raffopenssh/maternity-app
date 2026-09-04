@@ -13,6 +13,11 @@ from flask import Flask, render_template, jsonify, request, send_file, Response
 import sqlite3
 
 app = Flask(__name__)
+
+@app.context_processor
+def inject_year():
+    from datetime import date
+    return {'year': date.today().year}
 DATABASE = 'data/closures.db'
 
 # Load data at startup - use pre-calculated OSRM times to multiple wards
@@ -106,6 +111,16 @@ def index():
 def sources():
     return render_template('sources.html')
 
+@app.route('/lizenz')
+@app.route('/license')
+def license_page():
+    try:
+        with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'LICENSE'), encoding='utf-8') as f:
+            license_text = f.read().split('\n---', 1)[0].strip()
+    except OSError:
+        license_text = 'MIT License'
+    return render_template('license.html', license_text=license_text)
+
 @app.route('/sitemap.xml')
 def sitemap():
     xml = '''<?xml version="1.0" encoding="UTF-8"?>
@@ -119,6 +134,11 @@ def sitemap():
     <loc>https://maternity-ward-closure.exe.xyz:8000/quellen</loc>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://maternity-ward-closure.exe.xyz:8000/lizenz</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
 </urlset>'''
     return xml, 200, {'Content-Type': 'application/xml'}

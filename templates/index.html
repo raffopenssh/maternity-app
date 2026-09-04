@@ -368,6 +368,20 @@
         .modal-body a {
             color: #e74c3c;
         }
+        .site-footer {
+            padding: 10px 20px 14px;
+            font-size: 0.7em;
+            color: #adb5bd;
+            text-align: center;
+        }
+        .site-footer a {
+            color: #adb5bd;
+            text-decoration: none;
+        }
+        .site-footer a:hover {
+            text-decoration: underline;
+            color: #6c757d;
+        }
         .critical-marker {
             background: #000;
             width: 8px;
@@ -459,6 +473,10 @@
                 <h3>📈 Schließungs-Simulationen</h3>
                 <div id="closure-stats-list"></div>
             </div>
+
+            <footer class="site-footer">
+                © {{ year }} Raffael Hickisch · <a href="/lizenz">Open Source · Daten</a>
+            </footer>
         </div>
         
         <div id="map"></div>
@@ -494,6 +512,7 @@
                 <p>74 Geburtshilfe-Stationen (Stand 2024): öffentliche Krankenhäuser und Ordensspitäler.</p>
                 
                 <p style="color:#999; font-size:0.8em; margin-top:15px;">Letzte Aktualisierung: Januar 2025</p>
+                <p style="color:#999; font-size:0.8em; margin-top:8px;">© {{ year }} Raffael Hickisch · <a href="/lizenz" style="color:#999;">Open Source · Daten</a></p>
             </div>
         </div>
     </div>
@@ -518,7 +537,7 @@
         const map = L.map('map').setView([47.5, 13.5], 7);
         
         L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png?key=cb1_2f4r_1_641ea85562265ec4220f53fc', {
-            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, &copy; <a href="https://carto.com/attributions">CARTO</a>',
+            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, &copy; <a href="https://carto.com/attributions">CARTO</a> | <a href="/lizenz">Open Source · Daten</a>',
             subdomains: 'abcd',
             maxZoom: 20
         }).addTo(map);
